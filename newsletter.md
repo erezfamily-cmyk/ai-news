@@ -1,24 +1,24 @@
-# 🤖 עדכוני AI Pulse — 29/11/2026
+# 🤖 עדכוני AI Pulse — 30/11/2026
 
 הנה 5 הכתבות החמות של היום בבינה מלאכותית:
 
-### 1. [פתיחה – חוויית ה-Agentic AI ב-Qlik Cloud](https://www.youtube.com/watch?v=GZIGwEOG3uw)
+### 1. [פתיחה – חוויית ה-Agentic AI ב-Qlik Cloud](https://www.youtube.com/watch?v=MfvazF6yOC8)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 2. [פתיח: מהם סוכני בינה מלאכותית?](https://www.youtube.com/watch?v=ILKJkTa8_0k)
+### 2. [העיקרון שמשנה הכל: תיקייה במחשב במקום ענן](https://www.youtube.com/watch?v=RYletuVrY4U)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 3. [סיכום: מתי כל מצב](https://www.youtube.com/watch?v=w5p9LrSvzTo)
+### 3. [כמה זה עולה: המנויים, ולמה לא להתקמצן](https://www.youtube.com/watch?v=zYP-GnufGgg)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 4. [המעבר לצ'אט](https://www.youtube.com/watch?v=CRR5QGpcsgE)
+### 4. [איך לא לפספס את הקורס הבא](https://www.youtube.com/watch?v=cAvebBVjoww)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 5. [סקירת ממשק של claude ai](https://www.youtube.com/watch?v=HZXJ_fTzn3Y)
+### 5. [לפני שמתחילים: כלי חזק, האחריות שלך](https://www.youtube.com/watch?v=aBb6MT0p-Nk)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
