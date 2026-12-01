@@ -1,24 +1,24 @@
-# 🤖 עדכוני AI Pulse — 30/11/2026
+# 🤖 עדכוני AI Pulse — 01/12/2026
 
 הנה 5 הכתבות החמות של היום בבינה מלאכותית:
 
-### 1. [פתיחה – חוויית ה-Agentic AI ב-Qlik Cloud](https://www.youtube.com/watch?v=MfvazF6yOC8)
+### 1. [Spherical Videos](https://www.youtube.com/watch?v=sZlB503Kr4I)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 2. [העיקרון שמשנה הכל: תיקייה במחשב במקום ענן](https://www.youtube.com/watch?v=RYletuVrY4U)
+### 2. [Subtitles and closed captions](https://www.youtube.com/watch?v=nC3TI6JWHus)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 3. [כמה זה עולה: המנויים, ולמה לא להתקמצן](https://www.youtube.com/watch?v=zYP-GnufGgg)
+### 3. [General](https://www.youtube.com/watch?v=VJP-BS_MVh0)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 4. [איך לא לפספס את הקורס הבא](https://www.youtube.com/watch?v=cAvebBVjoww)
+### 4. [Playback](https://www.youtube.com/watch?v=A50fxVXeme4)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 5. [לפני שמתחילים: כלי חזק, האחריות שלך](https://www.youtube.com/watch?v=aBb6MT0p-Nk)
+### 5. [Keyboard shortcuts](https://www.youtube.com/watch?v=ODrAcbvt5Zk)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
