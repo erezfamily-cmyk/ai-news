@@ -1,15 +1,22 @@
 {
-  "כלכליסט טק": {
-    "url": "https://www.calcalist.co.il/rss/AjaxPage,1342,L-CalculistRssList,00.xml",
-    "category": "חדשות טכנולוגיה",
-    "items": [],
-    "scraped_at": "2026-12-05T11:22:57.075511+00:00",
-    "error": "HTTP Status 404"
-  },
   "וואלה טק": {
     "url": "https://rss.walla.co.il/feed/22",
     "category": "חדשות טכנולוגיה",
     "items": [
+      {
+        "title": "שר ההגנה האמריקני דורש תקציב צבאי של 1.5 טריליון דולר",
+        "link": "https://www.walla.co.il/news/breaking-news/383964694",
+        "summary": "שר ההגנה האמריקני פיט הגסת' קרא הלילה (ראשון) לקונגרס לאשר את בקשת הנשיא דונלד טראמפ לתקציב צבאי בסך 1.5 טריליון דולר. לדבריו, מדובר בסכום המינימלי הנדרש להגדלת מלאי התחמושת, פיתוח כטב\"מים, בניית ספינות והשקעה בבינה מלאכותית, על רקע המלחמה באיראן ועימותים נוספים. לפי דיווח רויטרס, המלחמה באיראן הביאה לדלדול מלאי המיירטים והטילים של צבא ארצות הברית.",
+        "date": "2026-12-06T00:44:20+00:00",
+        "image": null
+      },
+      {
+        "title": "דיווח: מטוס ה-F-16 שהופל במצר הורמוז נפגע ככל הנראה מאש ידידותית",
+        "link": "https://www.walla.co.il/news/breaking-news/383964662",
+        "summary": "מגזין Air &amp; Space Forces של איגוד חיל האוויר האמריקני דיווח היום (שבת), מפי גורמים המכירים את התחקיר האמריקני הראשוני, כי מטוס ה-F-16 שהופל אמש במצר הורמוז נפגע ככל הנראה מירי של מטוס קרב אמריקני אחר. הדיווח מחזק את הגרסה האיראנית, שתיארה את ההתרסקות כ״התאבדות אמריקנית בשמי הורמוז״. נסיבות ההתרסקות טרם נקבעו באופן חד-משמעי.",
+        "date": "2026-12-05T17:14:50+00:00",
+        "image": null
+      },
       {
         "title": "דיווח: האקרים הקשורים לסין חשודים בפריצה לרשתות של ה-CIA וה-FBI",
         "link": "https://www.walla.co.il/news/breaking-news/383964588",
@@ -39,7 +46,85 @@
         "image": null
       }
     ],
-    "scraped_at": "2026-12-05T11:22:58.580673+00:00",
+    "scraped_at": "2026-12-06T11:14:37.339737+00:00",
+    "error": null
+  },
+  "ynet טכנולוגיה — מגזר ציבורי": {
+    "url": "http://www.ynet.co.il/Integration/StoryRss544.xml",
+    "category": "מחשוב וממשל",
+    "items": [
+      {
+        "title": "מרוץ נגד השעון: ה-AI חשף חולשות בהצפנה, ישראל מאיצה את ההיערכות",
+        "link": "https://www.ynet.co.il/digital/technews/article/s1scvjzxxg",
+        "summary": "חולשות בשיטות ההצפנה הקיימות, שהתגלו באמצעות מודלים מתקדמים של OpenAI ואנת'רופיק, מעוררות דאגה בקרב גופי הביטחון וענקיות הטכנולוגיה בעולם. אף שלא מדובר באיום מיידי, החשש מפני פיצוח עתידי של מידע רגיש שכבר נאסף בידי גורמים עוינים מוביל גם את מערך הסייבר הלאומי להאיץ את היערכות המשק הישראלי",
+        "date": "2026-12-06T09:40:58+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/06/H1UQ6ofgmg/H1UQ6ofgmg_0_0_1365_768_0_medium.jpg"
+      },
+      {
+        "title": "חשש בארה\"ב: האקרים סינים עלולים לגנוב את הטכנולוגיה שמאחורי ChatGPT וקלוד",
+        "link": "https://www.ynet.co.il/digital/technews/article/b1pvzsfxml",
+        "summary": "הערכות אבטחה חושפות כי OpenAI ואנת'רופיק אינן מוגנות מספיק מפני מתקפות סייבר מתוחכמות בחסות מדינות. גניבת המודלים שלהן עלולה לאפשר לגורמים עוינים לנצל את יכולותיהם ללא פיקוח ותוך עקיפת מנגנוני בטיחות. אלא שחיזוק האבטחה עלול לגבות מהחברות מחיר כבד",
+        "date": "2026-12-06T09:00:14+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/03/04/SkDFL2Bt11x/SkDFL2Bt11x_0_0_1137_637_0_medium.jpg"
+      },
+      {
+        "title": "לא רק טילים וכטב\"מים: איראן משדרגת את נשק הסייבר שלה באמצעות AI",
+        "link": "https://www.ynet.co.il/digital/technews/article/ryngrn0k7l",
+        "summary": "האקרים המזוהים עם משמרות המהפכה משלבים בינה מלאכותית ישירות במערך מתקפות הסייבר שלהם, וחוקרים חוששים כי הדבר יקל עליהם לפגוע בתשתיות חיוניות במערב. ניסוי שערכה חברת הסייבר הישראלית קלארוטי ממחיש את גודל האיום: באמצעות AI הצליחו החוקרים לשחזר בתוך 28 דקות בלבד עבודה מחקרית שנמשכה כחצי שנה",
+        "date": "2026-12-03T10:59:24+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2021/11/08/rkv48uUwt/rkv48uUwt_0_0_850_479_0_medium.jpg"
+      },
+      {
+        "title": "ה-AI מאיים על ההצפנה של האינטרנט: ארה\"ב יוצאת באזהרה חריגה",
+        "link": "https://www.ynet.co.il/digital/technews/article/skkgtjc1mx",
+        "summary": "גופי הסייבר והמודיעין של ארה\"ב מזהירים כי פריצות דרך מתמטיות שהתגלו באמצעות בינה מלאכותית עלולות להחליש את מנגנוני ההצפנה המגינים על המידע שלנו. אף שהאיום אינו מיידי, ענקיות הטק מצטרפות לקריאת הממשל להאיץ את המעבר לתקני אבטחה המותאמים לעידן המחשוב הקוונטי",
+        "date": "2026-12-03T08:57:58+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/14/rygk611RBKfe/rygk611RBKfe_0_0_850_479_0_medium.jpg"
+      },
+      {
+        "title": "כשהבינה המלאכותית דוהרת קדימה, מהו התפקיד של חברות התקשורת?",
+        "link": "https://www.ynet.co.il/digital/article/gki9qr73u",
+        "summary": "ה-AI משנה את הכלכלה הדיגיטלית ומגדילה את הדרישות מתשתיות האינטרנט, החשמל ומרכזי הנתונים. מדוע תשתיות מקומיות הופכות לחשובות מתמיד ואיך תיראה רשת תקשורת שמסוגלת לזהות תקלות ולתקן את עצמה?",
+        "date": "2026-12-03T04:00:00+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/06/BkscC9cTzx/BkscC9cTzx_0_0_1672_941_0_medium.jpg"
+      },
+      {
+        "title": "כולם חשבו שה-AI פיצח את ההצפנה של האינטרנט. ואז הגיעה האמת",
+        "link": "https://www.ynet.co.il/digital/technews/article/skpntf317x",
+        "summary": "אחרי ימים של בהלה בעולם הסייבר ושמועות שאפילו אילון מאסק הדהד, אנת'רופיק חשפה את המחקר שעורר את הסערה: פריצת דרך תיאורטית שאינה מסכנת את מערכות ההצפנה הקיימות. כעת החברה סופגת ביקורת חריפה על התנהלותה, ובמקביל מודיעה על האטת קצב פיתוח מודלי ה-AI שלה",
+        "date": "2026-12-01T11:03:13+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/08/02/Hy3s7OhrGg/Hy3s7OhrGg_1_18_1227_691_0_medium.jpg"
+      },
+      {
+        "title": "\"מפעלי תקיפה\" במקום האקרים: בכיר מיקרוסופט מזהיר מעידן חדש בסייבר",
+        "link": "https://www.ynet.co.il/digital/technology/article/s1tfklujmx",
+        "summary": "מאז כניסתם של מודלי AI מתקדמים לזירת הסייבר, מספר הדיווחים על חולשות אבטחה זינק, והאקרים מסוגלים לייצר כלי תקיפה ייעודיים במהירות ובעלות נמוכה. בריאיון מיוחד ל-ynet מסביר דיוויד ווסטון, מבכירי מערך האבטחה של מיקרוסופט, כיצד אפשר להפנות את אותה הטכנולוגיה נגד התוקפים, והאם מומחי הסייבר האנושיים עדיין נחוצים",
+        "date": "2026-11-28T13:20:35+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/H1ihOBF1Xx/H1ihOBF1Xx_0_221_1600_901_0_medium.jpg"
+      },
+      {
+        "title": "הולנד מזהירה מפני \"משקפי סוטים\": \"לצילום בציבור אין כמעט הצדקה\"",
+        "link": "https://www.ynet.co.il/digital/technews/article/ryjdk11q1xx",
+        "summary": "הרשות ההולנדית להגנת נתונים קוראת לציבור להימנע מרכישת משקפיים חכמים מבוססי בינה מלאכותית עם מצלמה, לאחר שבדיקות העלו שגיאות בטיחות מסוכנות, פגיעה קשה בפרטיות עוברי אורח ושימוש לרעה להטרדות",
+        "date": "2026-11-24T13:05:04+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/09/18/HkSnrjBtixl/HkSnrjBtixl_0_0_1600_901_0_medium.jpg"
+      }
+    ],
+    "scraped_at": "2026-12-06T11:14:38.262987+00:00",
+    "error": null
+  },
+  "TheMarker טכנולוגיה": {
+    "url": "https://www.themarker.com/cmlink/1.4658981",
+    "category": "חדשות טכנולוגיה",
+    "items": [],
+    "scraped_at": "2026-12-06T11:14:36.815164+00:00",
+    "error": null
+  },
+  "ICT Israel": {
+    "url": "https://ictisrael.com/feed/",
+    "category": "AI ישראל",
+    "items": [],
+    "scraped_at": "2026-12-06T11:14:37.854902+00:00",
     "error": null
   },
   "גיקטיים — מגזר ציבורי": {
@@ -122,496 +207,10 @@
         "summary": "שבעה ימי עבודה &#8211; זה הזמן שלקח לנו להעביר את הקוד הפעיל שלנו בפרודקשן מ-Python ל-Go, באמצעות AI. התוצאה? ירידה של 80 אחוז בעלויות הענן ושיפור ביצועים של עד פי 11 בפונקציות מסוימות. עלות הטוקנים הסתכמה בכ-5% בלבד מהחיסכון שהשגנו. עד לאחרונה, פרויקט כזה היה דורש השקעה משמעותית של זמן ומשאבי פיתוח, אבל השימוש ב-AI [&#8230;] The post 9 שנות קוד ב-7 ימי עבודה: כך העברנו בעזרת AI מערכת בפרודקשן מ-P",
         "date": "2026-11-22T16:07:00+00:00",
         "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/GO-PROGRAMMING-GEEKTIME-1024x568.jpg"
-      },
-      {
-        "title": "בואו ללמוד בלייב איך מביאים סוכנים לפרודקשן (בלי לאבד שנה מהחיים)",
-        "link": "https://www.geektime.co.il/agents-at-work-meetup-7122026/",
-        "summary": "מנהלי IT ואבטחת מידע עומדים היום מול דילמה דחופה: מצד אחד, קיים לחץ עסקי לאמץ סוכני AI ולהפיק מהם ערך במהירות. מצד שני, האימוץ הזה מגיע עם סכנות אבטחה משמעותיות &#8211; סוכנים שפועלים בלי פיקוח, חשיפת מידע רגיש וקושי לנטר את הפעילות. בארגונים רבים חסרה מסגרת Governance ברורה, ולכן הם תקועים באמצע הדרך שבין פיילוט [&#8230;] The post בואו ללמוד בלייב איך מביאים סוכנים לפרודקשן (בלי לאבד שנה מהחיים) ",
-        "date": "2026-11-22T09:32:36+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/dreamstime_m_453126363-1024x576.jpg"
       }
     ],
-    "scraped_at": "2026-12-05T11:23:02.149357+00:00",
-    "error": null
-  },
-  "ICT Israel": {
-    "url": "https://ictisrael.com/feed/",
-    "category": "AI ישראל",
-    "items": [],
-    "scraped_at": "2026-12-05T11:22:59.747088+00:00",
-    "error": null
-  },
-  "ynet טכנולוגיה — מגזר ציבורי": {
-    "url": "http://www.ynet.co.il/Integration/StoryRss544.xml",
-    "category": "מחשוב וממשל",
-    "items": [
-      {
-        "title": "לא רק טילים וכטב\"מים: איראן משדרגת את נשק הסייבר שלה באמצעות AI",
-        "link": "https://www.ynet.co.il/digital/technews/article/ryngrn0k7l",
-        "summary": "האקרים המזוהים עם משמרות המהפכה משלבים בינה מלאכותית ישירות במערך מתקפות הסייבר שלהם, וחוקרים חוששים כי הדבר יקל עליהם לפגוע בתשתיות חיוניות במערב. ניסוי שערכה חברת הסייבר הישראלית קלארוטי ממחיש את גודל האיום: באמצעות AI הצליחו החוקרים לשחזר בתוך 28 דקות בלבד עבודה מחקרית שנמשכה כחצי שנה",
-        "date": "2026-12-03T10:59:24+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2021/11/08/rkv48uUwt/rkv48uUwt_0_0_850_479_0_medium.jpg"
-      },
-      {
-        "title": "ה-AI מאיים על ההצפנה של האינטרנט: ארה\"ב יוצאת באזהרה חריגה",
-        "link": "https://www.ynet.co.il/digital/technews/article/skkgtjc1mx",
-        "summary": "גופי הסייבר והמודיעין של ארה\"ב מזהירים כי פריצות דרך מתמטיות שהתגלו באמצעות בינה מלאכותית עלולות להחליש את מנגנוני ההצפנה המגינים על המידע שלנו. אף שהאיום אינו מיידי, ענקיות הטק מצטרפות לקריאת הממשל להאיץ את המעבר לתקני אבטחה המותאמים לעידן המחשוב הקוונטי",
-        "date": "2026-12-03T08:57:58+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/14/rygk611RBKfe/rygk611RBKfe_0_0_850_479_0_medium.jpg"
-      },
-      {
-        "title": "כשהבינה המלאכותית דוהרת קדימה, מהו התפקיד של חברות התקשורת?",
-        "link": "https://www.ynet.co.il/digital/article/gki9qr73u",
-        "summary": "ה-AI משנה את הכלכלה הדיגיטלית ומגדילה את הדרישות מתשתיות האינטרנט, החשמל ומרכזי הנתונים. מדוע תשתיות מקומיות הופכות לחשובות מתמיד ואיך תיראה רשת תקשורת שמסוגלת לזהות תקלות ולתקן את עצמה?",
-        "date": "2026-12-03T04:00:00+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/06/BkscC9cTzx/BkscC9cTzx_0_0_1672_941_0_medium.jpg"
-      },
-      {
-        "title": "כולם חשבו שה-AI פיצח את ההצפנה של האינטרנט. ואז הגיעה האמת",
-        "link": "https://www.ynet.co.il/digital/technews/article/skpntf317x",
-        "summary": "אחרי ימים של בהלה בעולם הסייבר ושמועות שאפילו אילון מאסק הדהד, אנת'רופיק חשפה את המחקר שעורר את הסערה: פריצת דרך תיאורטית שאינה מסכנת את מערכות ההצפנה הקיימות. כעת החברה סופגת ביקורת חריפה על התנהלותה, ובמקביל מודיעה על האטת קצב פיתוח מודלי ה-AI שלה",
-        "date": "2026-12-01T11:03:13+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/08/02/Hy3s7OhrGg/Hy3s7OhrGg_1_18_1227_691_0_medium.jpg"
-      },
-      {
-        "title": "\"מפעלי תקיפה\" במקום האקרים: בכיר מיקרוסופט מזהיר מעידן חדש בסייבר",
-        "link": "https://www.ynet.co.il/digital/technology/article/s1tfklujmx",
-        "summary": "מאז כניסתם של מודלי AI מתקדמים לזירת הסייבר, מספר הדיווחים על חולשות אבטחה זינק, והאקרים מסוגלים לייצר כלי תקיפה ייעודיים במהירות ובעלות נמוכה. בריאיון מיוחד ל-ynet מסביר דיוויד ווסטון, מבכירי מערך האבטחה של מיקרוסופט, כיצד אפשר להפנות את אותה הטכנולוגיה נגד התוקפים, והאם מומחי הסייבר האנושיים עדיין נחוצים",
-        "date": "2026-11-28T13:20:35+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/H1ihOBF1Xx/H1ihOBF1Xx_0_221_1600_901_0_medium.jpg"
-      },
-      {
-        "title": "הולנד מזהירה מפני \"משקפי סוטים\": \"לצילום בציבור אין כמעט הצדקה\"",
-        "link": "https://www.ynet.co.il/digital/technews/article/ryjdk11q1xx",
-        "summary": "הרשות ההולנדית להגנת נתונים קוראת לציבור להימנע מרכישת משקפיים חכמים מבוססי בינה מלאכותית עם מצלמה, לאחר שבדיקות העלו שגיאות בטיחות מסוכנות, פגיעה קשה בפרטיות עוברי אורח ושימוש לרעה להטרדות",
-        "date": "2026-11-24T13:05:04+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/09/18/HkSnrjBtixl/HkSnrjBtixl_0_0_1600_901_0_medium.jpg"
-      }
-    ],
-    "scraped_at": "2026-12-05T11:23:02.730261+00:00",
-    "error": null
-  },
-  "ynet כללי — מגזר ציבורי": {
-    "url": "http://www.ynet.co.il/Integration/StoryRss2.xml",
-    "category": "מחשוב וממשל",
-    "items": [
-      {
-        "title": "\"מקלדת אל מקלדת\": AI שולב לראשונה בתרגיל הסייבר בבסיס ליד וושינגטון",
-        "link": "https://www.ynet.co.il/news/article/h1kf9q2kxx",
-        "summary": "צה\"ל וצבא ארה\"ב קיימו בפעם ה-11 את תרגיל ה\"סייברדום\" המשותף, שבו לקחו חלק יותר מ-100 מומחי סייבר משני הצבאות. צוותים מעורבים תרגלו הגנה על תשתיות ומערכות אמל\"ח מפני מתקפות אויב, בהשראת \"איומים עכשוויים\". גורם בכיר בצה\"ל: \"יש לנו בהחלט במה להתגאות\"",
-        "date": "2026-12-01T12:26:31+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/BJgsIc73yQe/BJgsIc73yQe_1_70_1601_901_0_medium.jpg"
-      },
-      {
-        "title": "פריצות הדרך והחשש הדרמטי: \"מעבדות AI יושבות על פצצה\" שתגרום לכאוס עולמי",
-        "link": "https://www.ynet.co.il/news/article/bk00zjf001ml",
-        "summary": "לפי הגרדיאן הבריטי, ייתכן שבינה מלאכותית פיצחה בעיות מתמטיות בנות עשרות שנים העומדות בבסיס ההצפנה של בנקים וסוכנויות ממשלתיות. מתמטיקאי מוביל הסביר שייתכן ש\"כולם שומרים על שקט\" בגלל ההשלכות העצומות, אחר הוסיף: \"צריכים להיות מוכנים לכך שמשהו יצוץ פתאום\". עד כמה הסכנה מיידית?",
-        "date": "2026-11-28T08:48:41+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/06/BkscC9cTzx/BkscC9cTzx_0_0_1672_941_0_medium.jpg"
-      },
-      {
-        "title": "חשד למתקפת סייבר סינית על ה-CIA: האקרים חדרו למערכות המודיעין בעזרת AI",
-        "link": "https://www.ynet.co.il/news/article/bjp4qsmkme",
-        "summary": "אחרי הפריצה למאגר המידע של ה-FBI וקריסת רשת התקשורת המסווגת של הסוכנות לביטחון לאומי, \"ניו יורק טיימס\" חושף כי האקרים חדרו למערכת שמשמשת לפחות 3 סוכנויות מודיעין אמריקניות. לפי החשד, הפורצים השתמשו בכלי בינה מלאכותית שפיתח מהנדס סיני ושנקשר לעשרות מתקפות ברחבי העולם. מידע מסווג לא נפגע, אך בוושינגטון גוברת הדאגה בצל רצף התקלות",
-        "date": "2026-11-25T01:06:51+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/25/H1kHG3myQe/H1kHG3myQe_0_0_850_479_0_medium.jpg"
-      }
-    ],
-    "scraped_at": "2026-12-05T11:23:02.798698+00:00",
-    "error": null
-  },
-  "ספארקס — בינה מלאכותית": {
-    "url": "https://sparks.news/feed/",
-    "category": "AI ישראל",
-    "items": [],
-    "scraped_at": "2026-12-05T11:22:59.672567+00:00",
-    "error": null
-  },
-  "הארץ טכנולוגיה": {
-    "url": "https://www.haaretz.co.il/srv/haaretz-main-rss",
-    "category": "חדשות טכנולוגיה",
-    "items": [],
-    "scraped_at": "2026-12-05T11:22:59.653524+00:00",
-    "error": "HTTP Status 404"
-  },
-  "TheMarker טכנולוגיה": {
-    "url": "https://www.themarker.com/cmlink/1.4658981",
-    "category": "חדשות טכנולוגיה",
-    "items": [],
-    "scraped_at": "2026-12-05T11:22:57.791050+00:00",
-    "error": null
-  },
-  "YouTube — הדרכות": {
-    "url": "https://www.youtube.com",
-    "category": "הדרכות",
-    "items": [
-      {
-        "title": "סדרת המודלים Gemini 4: Hydrogen, Neon ו-Carbon",
-        "link": "https://www.youtube.com/watch?v=MfvazF6yOC8",
-        "summary": "",
-        "date": "2026-12-05T11:23:06.153211+00:00",
-        "image": "https://img.youtube.com/vi/MfvazF6yOC8/mqdefault.jpg"
-      },
-      {
-        "title": "פתיחה: Gemini Academy לסטודנטים",
-        "link": "https://www.youtube.com/watch?v=GZIGwEOG3uw",
-        "summary": "",
-        "date": "2026-12-05T11:23:06.153191+00:00",
-        "image": "https://img.youtube.com/vi/GZIGwEOG3uw/mqdefault.jpg"
-      },
-      {
-        "title": "הגדרת סוכן ידנית: שם, תיאור והנחיות (Instructions)",
-        "link": "https://www.youtube.com/watch?v=QLsumfMB3Bs",
-        "summary": "",
-        "date": "2026-12-05T11:23:05.574529+00:00",
-        "image": "https://img.youtube.com/vi/QLsumfMB3Bs/mqdefault.jpg"
-      },
-      {
-        "title": "איך מתחילים? כניסה לממשק ה-GPTs",
-        "link": "https://www.youtube.com/watch?v=jCf9FvrXNMI",
-        "summary": "",
-        "date": "2026-12-05T11:23:05.574525+00:00",
-        "image": "https://img.youtube.com/vi/jCf9FvrXNMI/mqdefault.jpg"
-      },
-      {
-        "title": "3 סוגי הסוכנים: מובנה, API ואוטונומי",
-        "link": "https://www.youtube.com/watch?v=CRR5QGpcsgE",
-        "summary": "",
-        "date": "2026-12-05T11:23:05.574522+00:00",
-        "image": "https://img.youtube.com/vi/CRR5QGpcsgE/mqdefault.jpg"
-      },
-      {
-        "title": "5 דברים מטורפים שרק Gemini יודע לעשות",
-        "link": "https://www.youtube.com/watch?v=qFFrDVqCAF0",
-        "summary": "",
-        "date": "2026-12-05T11:23:04.970342+00:00",
-        "image": "https://img.youtube.com/vi/qFFrDVqCAF0/mqdefault.jpg"
-      },
-      {
-        "title": "התחברות מהירה - 30 שניות וסיימתם",
-        "link": "https://www.youtube.com/watch?v=ultqhPpEaao",
-        "summary": "",
-        "date": "2026-12-05T11:23:04.970339+00:00",
-        "image": "https://img.youtube.com/vi/ultqhPpEaao/mqdefault.jpg"
-      },
-      {
-        "title": "הצ׳אטבוט שמנצח את ChatGPT? (ועוד בחינם!)",
-        "link": "https://www.youtube.com/watch?v=MfyyUxBtOS0",
-        "summary": "",
-        "date": "2026-12-05T11:23:04.970325+00:00",
-        "image": "https://img.youtube.com/vi/MfyyUxBtOS0/mqdefault.jpg"
-      },
-      {
-        "title": "Use big prompts",
-        "link": "https://www.youtube.com/watch?v=YsJz00qVyRc",
-        "summary": "",
-        "date": "2026-12-05T11:23:04.970321+00:00",
-        "image": "https://img.youtube.com/vi/YsJz00qVyRc/mqdefault.jpg"
-      },
-      {
-        "title": "Not a tool",
-        "link": "https://www.youtube.com/watch?v=Vqhy3VD-34U",
-        "summary": "",
-        "date": "2026-12-05T11:23:04.970302+00:00",
-        "image": "https://img.youtube.com/vi/Vqhy3VD-34U/mqdefault.jpg"
-      },
-      {
-        "title": "הוספת ידע (Knowledge) וקבצים לסוכן שלכם",
-        "link": "https://www.youtube.com/watch?v=G0FLdVbrfNQ",
-        "summary": "",
-        "date": "2026-12-04T17:35:50.203942+00:00",
-        "image": "https://img.youtube.com/vi/G0FLdVbrfNQ/mqdefault.jpg"
-      },
-      {
-        "title": "הגדרת סוכן ידנית: שם, תיאור והנחיות (Instructions)",
-        "link": "https://www.youtube.com/watch?v=8m5LbJ8Nnaw",
-        "summary": "",
-        "date": "2026-12-04T17:35:50.203940+00:00",
-        "image": "https://img.youtube.com/vi/8m5LbJ8Nnaw/mqdefault.jpg"
-      },
-      {
-        "title": "שתי דרכים ליצירת סוכן: שיחה (Create) מול הגדרה ידנית (Configure)",
-        "link": "https://www.youtube.com/watch?v=w5p9LrSvzTo",
-        "summary": "",
-        "date": "2026-12-04T17:35:50.203938+00:00",
-        "image": "https://img.youtube.com/vi/w5p9LrSvzTo/mqdefault.jpg"
-      },
-      {
-        "title": "איך מתחילים? כניסה לממשק ה-GPTs",
-        "link": "https://www.youtube.com/watch?v=RYletuVrY4U",
-        "summary": "",
-        "date": "2026-12-04T17:35:50.203936+00:00",
-        "image": "https://img.youtube.com/vi/RYletuVrY4U/mqdefault.jpg"
-      },
-      {
-        "title": "Not a tool",
-        "link": "https://www.youtube.com/watch?v=fwANhfjQt9E",
-        "summary": "",
-        "date": "2026-12-04T17:35:49.325954+00:00",
-        "image": "https://img.youtube.com/vi/fwANhfjQt9E/mqdefault.jpg"
-      },
-      {
-        "title": "סדרת המודלים Gemini 4: Hydrogen, Neon ו-Carbon",
-        "link": "https://www.youtube.com/watch?v=h4CLUZIGR2Q",
-        "summary": "",
-        "date": "2026-12-04T03:46:34.224061+00:00",
-        "image": "https://img.youtube.com/vi/h4CLUZIGR2Q/mqdefault.jpg"
-      },
-      {
-        "title": "חדש: משימות ברקע ב-Gemini",
-        "link": "https://www.youtube.com/watch?v=MnHlzhJMfIA",
-        "summary": "",
-        "date": "2026-12-03T01:23:21.964788+00:00",
-        "image": "https://img.youtube.com/vi/MnHlzhJMfIA/mqdefault.jpg"
-      },
-      {
-        "title": "סדרת המודלים Gemini 4: Hydrogen, Neon ו-Carbon",
-        "link": "https://www.youtube.com/watch?v=VJP-BS_MVh0",
-        "summary": "",
-        "date": "2026-12-03T01:23:21.964785+00:00",
-        "image": "https://img.youtube.com/vi/VJP-BS_MVh0/mqdefault.jpg"
-      },
-      {
-        "title": "Spherical Videos",
-        "link": "https://www.youtube.com/watch?v=sZlB503Kr4I",
-        "summary": "",
-        "date": "2026-12-01T20:12:44.165702+00:00",
-        "image": "https://img.youtube.com/vi/sZlB503Kr4I/mqdefault.jpg"
-      },
-      {
-        "title": "Subtitles and closed captions",
-        "link": "https://www.youtube.com/watch?v=nC3TI6JWHus",
-        "summary": "",
-        "date": "2026-12-01T20:12:44.165700+00:00",
-        "image": "https://img.youtube.com/vi/nC3TI6JWHus/mqdefault.jpg"
-      },
-      {
-        "title": "Playback",
-        "link": "https://www.youtube.com/watch?v=A50fxVXeme4",
-        "summary": "",
-        "date": "2026-12-01T20:12:44.165695+00:00",
-        "image": "https://img.youtube.com/vi/A50fxVXeme4/mqdefault.jpg"
-      },
-      {
-        "title": "Keyboard shortcuts",
-        "link": "https://www.youtube.com/watch?v=ODrAcbvt5Zk",
-        "summary": "",
-        "date": "2026-12-01T20:12:44.165692+00:00",
-        "image": "https://img.youtube.com/vi/ODrAcbvt5Zk/mqdefault.jpg"
-      },
-      {
-        "title": "כמה זה עולה: המנויים, ולמה לא להתקמצן",
-        "link": "https://www.youtube.com/watch?v=zYP-GnufGgg",
-        "summary": "",
-        "date": "2026-11-30T12:44:15.333940+00:00",
-        "image": "https://img.youtube.com/vi/zYP-GnufGgg/mqdefault.jpg"
-      },
-      {
-        "title": "איך לא לפספס את הקורס הבא",
-        "link": "https://www.youtube.com/watch?v=cAvebBVjoww",
-        "summary": "",
-        "date": "2026-11-30T12:44:15.333936+00:00",
-        "image": "https://img.youtube.com/vi/cAvebBVjoww/mqdefault.jpg"
-      },
-      {
-        "title": "לפני שמתחילים: כלי חזק, האחריות שלך",
-        "link": "https://www.youtube.com/watch?v=aBb6MT0p-Nk",
-        "summary": "",
-        "date": "2026-11-30T12:44:15.333933+00:00",
-        "image": "https://img.youtube.com/vi/aBb6MT0p-Nk/mqdefault.jpg"
-      },
-      {
-        "title": "פתיחה: למה קורס שלם ביוטיוב, ומה נלמד היום",
-        "link": "https://www.youtube.com/watch?v=PyG0mV69K34",
-        "summary": "",
-        "date": "2026-11-30T12:44:15.333916+00:00",
-        "image": "https://img.youtube.com/vi/PyG0mV69K34/mqdefault.jpg"
-      },
-      {
-        "title": "פתיח: מהם סוכני בינה מלאכותית?",
-        "link": "https://www.youtube.com/watch?v=ILKJkTa8_0k",
-        "summary": "",
-        "date": "2026-11-29T11:17:59.487536+00:00",
-        "image": "https://img.youtube.com/vi/ILKJkTa8_0k/mqdefault.jpg"
-      },
-      {
-        "title": "סקירת ממשק של claude ai",
-        "link": "https://www.youtube.com/watch?v=HZXJ_fTzn3Y",
-        "summary": "",
-        "date": "2026-11-29T11:17:58.831087+00:00",
-        "image": "https://img.youtube.com/vi/HZXJ_fTzn3Y/mqdefault.jpg"
-      },
-      {
-        "title": "הרשמה לקלוד",
-        "link": "https://www.youtube.com/watch?v=QYjwSajjf8o",
-        "summary": "",
-        "date": "2026-11-29T11:17:58.831084+00:00",
-        "image": "https://img.youtube.com/vi/QYjwSajjf8o/mqdefault.jpg"
-      },
-      {
-        "title": "האם AI מחליף את האנליטיקה וה-BI?",
-        "link": "https://www.youtube.com/watch?v=fIOh2s33P74",
-        "summary": "",
-        "date": "2026-11-28T11:12:54.748478+00:00",
-        "image": "https://img.youtube.com/vi/fIOh2s33P74/mqdefault.jpg"
-      },
-      {
-        "title": "ארבעת השלבים בתהליך עסקי מבוסס AI",
-        "link": "https://www.youtube.com/watch?v=g2OyuGPUaDc",
-        "summary": "",
-        "date": "2026-11-28T11:12:54.748474+00:00",
-        "image": "https://img.youtube.com/vi/g2OyuGPUaDc/mqdefault.jpg"
-      },
-      {
-        "title": "Playback",
-        "link": "https://www.youtube.com/watch?v=S5lWOPAS_E4",
-        "summary": "",
-        "date": "2026-11-27T11:38:27.695043+00:00",
-        "image": "https://img.youtube.com/vi/S5lWOPAS_E4/mqdefault.jpg"
-      },
-      {
-        "title": "Keyboard shortcuts",
-        "link": "https://www.youtube.com/watch?v=TE5NjMgnASo",
-        "summary": "",
-        "date": "2026-11-27T11:38:27.695040+00:00",
-        "image": "https://img.youtube.com/vi/TE5NjMgnASo/mqdefault.jpg"
-      },
-      {
-        "title": "פתיח: מהם סוכני בינה מלאכותית?",
-        "link": "https://www.youtube.com/watch?v=MrxfffxrXkA",
-        "summary": "",
-        "date": "2026-11-27T11:38:26.965253+00:00",
-        "image": "https://img.youtube.com/vi/MrxfffxrXkA/mqdefault.jpg"
-      },
-      {
-        "title": "הרשמה לקלוד",
-        "link": "https://www.youtube.com/watch?v=vWSkr3Q78IQ",
-        "summary": "",
-        "date": "2026-11-27T11:38:26.139874+00:00",
-        "image": "https://img.youtube.com/vi/vWSkr3Q78IQ/mqdefault.jpg"
-      },
-      {
-        "title": "ארבעת השלבים בתהליך עסקי מבוסס AI",
-        "link": "https://www.youtube.com/watch?v=30ieacRh5Hs",
-        "summary": "",
-        "date": "2026-11-26T11:44:50.809708+00:00",
-        "image": "https://img.youtube.com/vi/30ieacRh5Hs/mqdefault.jpg"
-      },
-      {
-        "title": "פתיחה – חוויית ה-Agentic AI ב-Qlik Cloud",
-        "link": "https://www.youtube.com/watch?v=h1Y0yeHJNyc",
-        "summary": "",
-        "date": "2026-11-26T11:44:50.809693+00:00",
-        "image": "https://img.youtube.com/vi/h1Y0yeHJNyc/mqdefault.jpg"
-      },
-      {
-        "title": "האם AI מחליף את האנליטיקה וה-BI?",
-        "link": "https://www.youtube.com/watch?v=79S33NKY-gw",
-        "summary": "",
-        "date": "2026-11-25T11:56:38.487383+00:00",
-        "image": "https://img.youtube.com/vi/79S33NKY-gw/mqdefault.jpg"
-      },
-      {
-        "title": "ארבעת השלבים בתהליך עסקי מבוסס AI",
-        "link": "https://www.youtube.com/watch?v=mBuUesZkWiA",
-        "summary": "",
-        "date": "2026-11-24T13:08:33.940608+00:00",
-        "image": "https://img.youtube.com/vi/mBuUesZkWiA/mqdefault.jpg"
-      },
-      {
-        "title": "פתיח: מהם סוכני בינה מלאכותית?",
-        "link": "https://www.youtube.com/watch?v=1pmcbqOO6YM",
-        "summary": "",
-        "date": "2026-11-24T13:08:33.200735+00:00",
-        "image": "https://img.youtube.com/vi/1pmcbqOO6YM/mqdefault.jpg"
-      },
-      {
-        "title": "הכנה לפגישות",
-        "link": "https://www.youtube.com/watch?v=kLCwzx-Rev4",
-        "summary": "",
-        "date": "2026-11-24T13:08:32.434880+00:00",
-        "image": "https://img.youtube.com/vi/kLCwzx-Rev4/mqdefault.jpg"
-      },
-      {
-        "title": "שיתוף והורדה",
-        "link": "https://www.youtube.com/watch?v=IckwSMn70zg",
-        "summary": "",
-        "date": "2026-11-24T13:08:32.434878+00:00",
-        "image": "https://img.youtube.com/vi/IckwSMn70zg/mqdefault.jpg"
-      },
-      {
-        "title": "יצירת סקיל משלכם",
-        "link": "https://www.youtube.com/watch?v=bSfyhL3BZ3U",
-        "summary": "",
-        "date": "2026-11-24T13:08:32.434876+00:00",
-        "image": "https://img.youtube.com/vi/bSfyhL3BZ3U/mqdefault.jpg"
-      },
-      {
-        "title": "סגנון ואנרגיה",
-        "link": "https://www.youtube.com/watch?v=CMKkX-Dfn7Q",
-        "summary": "",
-        "date": "2026-11-24T13:08:32.434873+00:00",
-        "image": "https://img.youtube.com/vi/CMKkX-Dfn7Q/mqdefault.jpg"
-      },
-      {
-        "title": "מה זה סקילים",
-        "link": "https://www.youtube.com/watch?v=sJPytLUIUOw",
-        "summary": "",
-        "date": "2026-11-24T13:08:32.434870+00:00",
-        "image": "https://img.youtube.com/vi/sJPytLUIUOw/mqdefault.jpg"
-      },
-      {
-        "title": "פתיח",
-        "link": "https://www.youtube.com/watch?v=20fKDMaonng",
-        "summary": "",
-        "date": "2026-11-24T13:08:32.434854+00:00",
-        "image": "https://img.youtube.com/vi/20fKDMaonng/mqdefault.jpg"
-      },
-      {
-        "title": "מצב קודקס",
-        "link": "https://www.youtube.com/watch?v=IAs3e6H2qPg",
-        "summary": "",
-        "date": "2026-11-23T11:34:58.531641+00:00",
-        "image": "https://img.youtube.com/vi/IAs3e6H2qPg/mqdefault.jpg"
-      },
-      {
-        "title": "Playback",
-        "link": "https://www.youtube.com/watch?v=8BJEr0UfVZE",
-        "summary": "",
-        "date": "2026-11-23T11:34:57.774154+00:00",
-        "image": "https://img.youtube.com/vi/8BJEr0UfVZE/mqdefault.jpg"
-      },
-      {
-        "title": "פתיח",
-        "link": "https://www.youtube.com/watch?v=tq5KmXWRNYU",
-        "summary": "",
-        "date": "2026-11-22T10:34:49.719403+00:00",
-        "image": "https://img.youtube.com/vi/tq5KmXWRNYU/mqdefault.jpg"
-      },
-      {
-        "title": "הגדרת סוכן ידנית: שם, תיאור והנחיות (Instructions)",
-        "link": "https://www.youtube.com/watch?v=lSM4rt9_qZc",
-        "summary": "",
-        "date": "2026-11-22T10:34:49.007944+00:00",
-        "image": "https://img.youtube.com/vi/lSM4rt9_qZc/mqdefault.jpg"
-      },
-      {
-        "title": "שתי דרכים ליצירת סוכן: שיחה (Create) מול הגדרה ידנית (Configure)",
-        "link": "https://www.youtube.com/watch?v=6nuyCZ2ZlcE",
-        "summary": "",
-        "date": "2026-11-22T10:34:49.007942+00:00",
-        "image": "https://img.youtube.com/vi/6nuyCZ2ZlcE/mqdefault.jpg"
-      }
-    ],
-    "scraped_at": "2026-12-05T11:23:06.153255+00:00",
-    "error": null
-  },
-  "קמפוס GOV": {
-    "url": "https://campus.gov.il",
-    "category": "קמפוס GOV",
-    "items": [],
-    "scraped_at": "2026-12-05T11:23:03.081797+00:00",
-    "error": null
+    "scraped_at": "2026-12-06T11:14:37.892140+00:00",
+    "error": "HTTP Status 403"
   },
   "גיקטיים": {
     "url": "https://www.geektime.co.il/feed/",
@@ -840,345 +439,86 @@
         "summary": "שבעה ימי עבודה &#8211; זה הזמן שלקח לנו להעביר את הקוד הפעיל שלנו בפרודקשן מ-Python ל-Go, באמצעות AI. התוצאה? ירידה של 80 אחוז בעלויות הענן ושיפור ביצועים של עד פי 11 בפונקציות מסוימות. עלות הטוקנים הסתכמה בכ-5% בלבד מהחיסכון שהשגנו. עד לאחרונה, פרויקט כזה היה דורש השקעה משמעותית של זמן ומשאבי פיתוח, אבל השימוש ב-AI [&#8230;] The post 9 שנות קוד ב-7 ימי עבודה: כך העברנו בעזרת AI מערכת בפרודקשן מ-P",
         "date": "2026-11-22T16:07:00+00:00",
         "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/GO-PROGRAMMING-GEEKTIME-1024x568.jpg"
-      },
-      {
-        "title": "בואו ללמוד בלייב איך מביאים סוכנים לפרודקשן (בלי לאבד שנה מהחיים)",
-        "link": "https://www.geektime.co.il/agents-at-work-meetup-7122026/",
-        "summary": "מנהלי IT ואבטחת מידע עומדים היום מול דילמה דחופה: מצד אחד, קיים לחץ עסקי לאמץ סוכני AI ולהפיק מהם ערך במהירות. מצד שני, האימוץ הזה מגיע עם סכנות אבטחה משמעותיות &#8211; סוכנים שפועלים בלי פיקוח, חשיפת מידע רגיש וקושי לנטר את הפעילות. בארגונים רבים חסרה מסגרת Governance ברורה, ולכן הם תקועים באמצע הדרך שבין פיילוט [&#8230;] The post בואו ללמוד בלייב איך מביאים סוכנים לפרודקשן (בלי לאבד שנה מהחיים) ",
-        "date": "2026-11-22T09:32:36+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/dreamstime_m_453126363-1024x576.jpg"
-      },
-      {
-        "title": "אפילו עמוד החיפוש הקלאסי של Google נכנע ל-AI",
-        "link": "https://www.geektime.co.il/google-changes-search-again/",
-        "summary": "גם העמוד המוכר ביותר באינטרנט לא חסין בפני השפעות ה-AI והוא בדרך למתיחת פנים נדירה למדי. אחרי שגוגל נתפסה לא מוכנה במירוץ ה-AI, ואחרי הקאמבק, ואחרי שהיא שוב נתפסת כמפגרת אחרי המתחרות &#8211; היא מתחילה להטמיע את Gemini עמוק גם לתוך מוצר הדגל שלה, עמוד החיפוש. היכונו לעוד שינוי השינוי המשמעותי הראשון לעמוד הבית של [&#8230;] The post אפילו עמוד החיפוש הקלאסי של Google נכנע ל-AI appeared first on גיק",
-        "date": "2026-11-22T08:49:11+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/05/GOOGLE-ALPHABET-Unsplash-1024x683.jpg"
-      },
-      {
-        "title": "טריליוני דולרים נמחקו אחרי שאנבידיה ושאר מניות הטכנולוגיה התרסקו",
-        "link": "https://www.geektime.co.il/wall-street-tech-stocks-ai-nvidia-crash-november-2026/",
-        "summary": "אחרי חודשים ארוכים שבהם מניות ה-AI סחבו את וול סטריט על הגב, נראה שלשוק ההון מתחילה להיגמר הסבלנות. ביום שישי האחרון ננעל שבוע מסחר מדמם במיוחד עבור ענקיות הטכנולוגיה, עם ירידות חדות במדדים המובילים בארה\"ב, מחיקה של טריליוני דולרים משווי החברות, והצלילה הגדולה ביותר של מניית אנבידיה (NVIDIA) מאז התפטרות ג'נסן הואנג. מה בעצם קרה [&#8230;] The post טריליוני דולרים נמחקו אחרי שאנבידיה ושאר מניות הטכנ",
-        "date": "2026-11-22T08:16:54+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2024/10/NVIDIA-BY-GEEKTIME-1024x653-1.jpg"
-      },
-      {
-        "title": "ה-AI הפך את כולם לבילדרים. וזו בדיוק הבעיה",
-        "link": "https://www.geektime.co.il/ai-coding-agents-market-saturation/",
-        "summary": "כמה התרגשנו כשהבינה המלאכותית הגיעה לחיינו. כל מי שחלם על מיזם יכול היה פתאום לבנות אותו במו ידיו. וכולם אכן בונים. כל אחד מרים לעצמו את הכלי שהוא צריך בלי לחכות שמישהו אחר יעשה את זה בשבילו. אבל לחלום הזה יש צד שני: הביקוש נגמר. אף אחד לא מעוניין יותר בכלים של אחרים. זה כמו [&#8230;] The post ה-AI הפך את כולם לבילדרים. וזו בדיוק הבעיה appeared first on גיקטיים .",
-        "date": "2026-11-21T13:33:44+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/LOVABLE-GEEKTIME-1024x565.jpg"
       }
     ],
-    "scraped_at": "2026-12-05T11:22:56.170051+00:00",
-    "error": null
-  },
-  "YouTube — סרטונים": {
-    "url": "https://www.youtube.com",
-    "category": "סרטונים",
-    "items": [
-      {
-        "title": "מה זה Codex, ולמה 2026 היא שנת הסוכנים",
-        "link": "https://www.youtube.com/watch?v=PyG0mV69K34",
-        "summary": "",
-        "date": "2026-12-05T11:23:04.336844+00:00",
-        "image": "https://img.youtube.com/vi/PyG0mV69K34/mqdefault.jpg"
-      },
-      {
-        "title": "איך לא לפספס את הקורס הבא",
-        "link": "https://www.youtube.com/watch?v=Twz13lSDot0",
-        "summary": "",
-        "date": "2026-12-05T11:23:04.336842+00:00",
-        "image": "https://img.youtube.com/vi/Twz13lSDot0/mqdefault.jpg"
-      },
-      {
-        "title": "לפני שמתחילים: כלי חזק, האחריות שלך",
-        "link": "https://www.youtube.com/watch?v=fwANhfjQt9E",
-        "summary": "",
-        "date": "2026-12-05T11:23:04.336839+00:00",
-        "image": "https://img.youtube.com/vi/fwANhfjQt9E/mqdefault.jpg"
-      },
-      {
-        "title": "פתיחה: למה קורס שלם ביוטיוב, ומה נלמד היום",
-        "link": "https://www.youtube.com/watch?v=G0FLdVbrfNQ",
-        "summary": "",
-        "date": "2026-12-05T11:23:04.336819+00:00",
-        "image": "https://img.youtube.com/vi/G0FLdVbrfNQ/mqdefault.jpg"
-      },
-      {
-        "title": "מורה פרטי AI - הסוד ללמידה מהירה",
-        "link": "https://www.youtube.com/watch?v=g2BigYYKJeM",
-        "summary": "",
-        "date": "2026-12-05T11:23:03.688790+00:00",
-        "image": "https://img.youtube.com/vi/g2BigYYKJeM/mqdefault.jpg"
-      },
-      {
-        "title": "העלאת קבצים - הפיצ׳ר שישנה לכם את החיים",
-        "link": "https://www.youtube.com/watch?v=JON8g64fMGo",
-        "summary": "",
-        "date": "2026-12-05T11:23:03.688788+00:00",
-        "image": "https://img.youtube.com/vi/JON8g64fMGo/mqdefault.jpg"
-      },
-      {
-        "title": "הטריק הסודי להקלדה חכמה יותר",
-        "link": "https://www.youtube.com/watch?v=Zsf5kTvmf8U",
-        "summary": "",
-        "date": "2026-12-05T11:23:03.688786+00:00",
-        "image": "https://img.youtube.com/vi/Zsf5kTvmf8U/mqdefault.jpg"
-      },
-      {
-        "title": "5 דברים מטורפים שרק Gemini יודע לעשות",
-        "link": "https://www.youtube.com/watch?v=uYC44fRSc-o",
-        "summary": "",
-        "date": "2026-12-05T11:23:03.688784+00:00",
-        "image": "https://img.youtube.com/vi/uYC44fRSc-o/mqdefault.jpg"
-      },
-      {
-        "title": "התחברות מהירה - 30 שניות וסיימתם",
-        "link": "https://www.youtube.com/watch?v=imfjHXvCpVI",
-        "summary": "",
-        "date": "2026-12-05T11:23:03.688781+00:00",
-        "image": "https://img.youtube.com/vi/imfjHXvCpVI/mqdefault.jpg"
-      },
-      {
-        "title": "הצ׳אטבוט שמנצח את ChatGPT? (ועוד בחינם!)",
-        "link": "https://www.youtube.com/watch?v=c0SxYc_LRYI",
-        "summary": "",
-        "date": "2026-12-05T11:23:03.688763+00:00",
-        "image": "https://img.youtube.com/vi/c0SxYc_LRYI/mqdefault.jpg"
-      },
-      {
-        "title": "General",
-        "link": "https://www.youtube.com/watch?v=DpRDlP386VY",
-        "summary": "",
-        "date": "2026-12-04T17:35:48.735771+00:00",
-        "image": "https://img.youtube.com/vi/DpRDlP386VY/mqdefault.jpg"
-      },
-      {
-        "title": "Playback",
-        "link": "https://www.youtube.com/watch?v=YZr03kwIFvE",
-        "summary": "",
-        "date": "2026-12-04T17:35:48.735768+00:00",
-        "image": "https://img.youtube.com/vi/YZr03kwIFvE/mqdefault.jpg"
-      },
-      {
-        "title": "Keyboard shortcuts",
-        "link": "https://www.youtube.com/watch?v=_z7JhDAnNYE",
-        "summary": "",
-        "date": "2026-12-04T17:35:48.735765+00:00",
-        "image": "https://img.youtube.com/vi/_z7JhDAnNYE/mqdefault.jpg"
-      },
-      {
-        "title": "מורה פרטי AI - הסוד ללמידה מהירה",
-        "link": "https://www.youtube.com/watch?v=hEzDhFnRRGE",
-        "summary": "",
-        "date": "2026-12-04T17:35:47.781601+00:00",
-        "image": "https://img.youtube.com/vi/hEzDhFnRRGE/mqdefault.jpg"
-      },
-      {
-        "title": "התחברות מהירה - 30 שניות וסיימתם",
-        "link": "https://www.youtube.com/watch?v=qFFrDVqCAF0",
-        "summary": "",
-        "date": "2026-12-04T17:35:47.781592+00:00",
-        "image": "https://img.youtube.com/vi/qFFrDVqCAF0/mqdefault.jpg"
-      },
-      {
-        "title": "הצ׳אטבוט שמנצח את ChatGPT? (ועוד בחינם!)",
-        "link": "https://www.youtube.com/watch?v=ultqhPpEaao",
-        "summary": "",
-        "date": "2026-12-04T17:35:47.781577+00:00",
-        "image": "https://img.youtube.com/vi/ultqhPpEaao/mqdefault.jpg"
-      },
-      {
-        "title": "איך לא לפספס את הקורס הבא",
-        "link": "https://www.youtube.com/watch?v=42i6v--p-vk",
-        "summary": "",
-        "date": "2026-12-04T03:46:31.902147+00:00",
-        "image": "https://img.youtube.com/vi/42i6v--p-vk/mqdefault.jpg"
-      },
-      {
-        "title": "לפני שמתחילים: כלי חזק, האחריות שלך",
-        "link": "https://www.youtube.com/watch?v=cAvebBVjoww",
-        "summary": "",
-        "date": "2026-12-04T03:46:31.902142+00:00",
-        "image": "https://img.youtube.com/vi/cAvebBVjoww/mqdefault.jpg"
-      },
-      {
-        "title": "מורה פרטי AI - הסוד ללמידה מהירה",
-        "link": "https://www.youtube.com/watch?v=CF6C-DwxAhI",
-        "summary": "",
-        "date": "2026-12-04T03:46:31.156660+00:00",
-        "image": "https://img.youtube.com/vi/CF6C-DwxAhI/mqdefault.jpg"
-      },
-      {
-        "title": "5 דברים מטורפים שרק Gemini יודע לעשות",
-        "link": "https://www.youtube.com/watch?v=OPjcyx_uVdo",
-        "summary": "",
-        "date": "2026-12-04T03:46:31.156653+00:00",
-        "image": "https://img.youtube.com/vi/OPjcyx_uVdo/mqdefault.jpg"
-      },
-      {
-        "title": "General",
-        "link": "https://www.youtube.com/watch?v=lR0hDRT2e88",
-        "summary": "",
-        "date": "2026-12-03T01:23:19.805369+00:00",
-        "image": "https://img.youtube.com/vi/lR0hDRT2e88/mqdefault.jpg"
-      },
-      {
-        "title": "כניסה לטבלת הכלים",
-        "link": "https://www.youtube.com/watch?v=NQ3vLK299cM",
-        "summary": "",
-        "date": "2026-12-03T01:23:18.953992+00:00",
-        "image": "https://img.youtube.com/vi/NQ3vLK299cM/mqdefault.jpg"
-      },
-      {
-        "title": "סקירת דף התוכן של הקהילה",
-        "link": "https://www.youtube.com/watch?v=iYu4sa26K1M",
-        "summary": "",
-        "date": "2026-12-03T01:23:18.953990+00:00",
-        "image": "https://img.youtube.com/vi/iYu4sa26K1M/mqdefault.jpg"
-      },
-      {
-        "title": "תצוגת טבלה",
-        "link": "https://www.youtube.com/watch?v=ObqzF1V1m8I",
-        "summary": "",
-        "date": "2026-12-01T20:12:40.836607+00:00",
-        "image": "https://img.youtube.com/vi/ObqzF1V1m8I/mqdefault.jpg"
-      },
-      {
-        "title": "תצוגה לפי תגיות",
-        "link": "https://www.youtube.com/watch?v=dsULPW19wDk",
-        "summary": "",
-        "date": "2026-12-01T20:12:40.836604+00:00",
-        "image": "https://img.youtube.com/vi/dsULPW19wDk/mqdefault.jpg"
-      },
-      {
-        "title": "General",
-        "link": "https://www.youtube.com/watch?v=CRR5QGpcsgE",
-        "summary": "",
-        "date": "2026-11-30T12:44:13.884687+00:00",
-        "image": "https://img.youtube.com/vi/CRR5QGpcsgE/mqdefault.jpg"
-      },
-      {
-        "title": "מצב קודקס",
-        "link": "https://www.youtube.com/watch?v=rEkdgzS_e4g",
-        "summary": "",
-        "date": "2026-11-29T11:17:58.250615+00:00",
-        "image": "https://img.youtube.com/vi/rEkdgzS_e4g/mqdefault.jpg"
-      },
-      {
-        "title": "שאלה ותשובה בצ'אט",
-        "link": "https://www.youtube.com/watch?v=_gfj-LntD14",
-        "summary": "",
-        "date": "2026-11-29T11:17:58.250613+00:00",
-        "image": "https://img.youtube.com/vi/_gfj-LntD14/mqdefault.jpg"
-      },
-      {
-        "title": "העלאת קבצים - הפיצ׳ר שישנה לכם את החיים",
-        "link": "https://www.youtube.com/watch?v=Gn1X-LqXcH8",
-        "summary": "",
-        "date": "2026-11-29T11:17:57.614528+00:00",
-        "image": "https://img.youtube.com/vi/Gn1X-LqXcH8/mqdefault.jpg"
-      },
-      {
-        "title": "מצב קודקס",
-        "link": "https://www.youtube.com/watch?v=jCf9FvrXNMI",
-        "summary": "",
-        "date": "2026-11-28T11:12:52.719661+00:00",
-        "image": "https://img.youtube.com/vi/jCf9FvrXNMI/mqdefault.jpg"
-      },
-      {
-        "title": "Subtitles and closed captions",
-        "link": "https://www.youtube.com/watch?v=uleaHfle9T4",
-        "summary": "",
-        "date": "2026-11-28T11:12:52.159735+00:00",
-        "image": "https://img.youtube.com/vi/uleaHfle9T4/mqdefault.jpg"
-      },
-      {
-        "title": "מצב קודקס",
-        "link": "https://www.youtube.com/watch?v=jqWRNfgdJqQ",
-        "summary": "",
-        "date": "2026-11-27T11:38:25.496104+00:00",
-        "image": "https://img.youtube.com/vi/jqWRNfgdJqQ/mqdefault.jpg"
-      },
-      {
-        "title": "תצוגה לפי תגיות",
-        "link": "https://www.youtube.com/watch?v=lGYveg3Hl3A",
-        "summary": "",
-        "date": "2026-11-27T11:38:24.580272+00:00",
-        "image": "https://img.youtube.com/vi/lGYveg3Hl3A/mqdefault.jpg"
-      },
-      {
-        "title": "הצ׳אטבוט שמנצח את ChatGPT? (ועוד בחינם!)",
-        "link": "https://www.youtube.com/watch?v=yfPjacI9K5o",
-        "summary": "",
-        "date": "2026-11-25T11:56:35.421597+00:00",
-        "image": "https://img.youtube.com/vi/yfPjacI9K5o/mqdefault.jpg"
-      },
-      {
-        "title": "הטריק הסודי להקלדה חכמה יותר",
-        "link": "https://www.youtube.com/watch?v=XpPssJwqEvs",
-        "summary": "",
-        "date": "2026-11-24T13:08:31.154510+00:00",
-        "image": "https://img.youtube.com/vi/XpPssJwqEvs/mqdefault.jpg"
-      },
-      {
-        "title": "העלאת קבצים - הפיצ׳ר שישנה לכם את החיים",
-        "link": "https://www.youtube.com/watch?v=dN1mxtP_oXo",
-        "summary": "",
-        "date": "2026-11-23T11:34:56.261657+00:00",
-        "image": "https://img.youtube.com/vi/dN1mxtP_oXo/mqdefault.jpg"
-      },
-      {
-        "title": "שלוש רמות האישור",
-        "link": "https://www.youtube.com/watch?v=iYZWHtDWHbA",
-        "summary": "",
-        "date": "2026-11-22T10:34:47.728070+00:00",
-        "image": "https://img.youtube.com/vi/iYZWHtDWHbA/mqdefault.jpg"
-      },
-      {
-        "title": "מה החזק בסקילים",
-        "link": "https://www.youtube.com/watch?v=6uLT4DLjd94",
-        "summary": "",
-        "date": "2026-11-22T10:34:47.036416+00:00",
-        "image": "https://img.youtube.com/vi/6uLT4DLjd94/mqdefault.jpg"
-      },
-      {
-        "title": "באילו כלים יש סקילים",
-        "link": "https://www.youtube.com/watch?v=QJQdprIw-gE",
-        "summary": "",
-        "date": "2026-11-22T10:34:47.036415+00:00",
-        "image": "https://img.youtube.com/vi/QJQdprIw-gE/mqdefault.jpg"
-      },
-      {
-        "title": "מה זה סקיל: מסמך, ממש כמו מתכון",
-        "link": "https://www.youtube.com/watch?v=knjL1ZalLkY",
-        "summary": "",
-        "date": "2026-11-22T10:34:47.036412+00:00",
-        "image": "https://img.youtube.com/vi/knjL1ZalLkY/mqdefault.jpg"
-      },
-      {
-        "title": "איך לא חוזרים על עצמנו בכל שיחה",
-        "link": "https://www.youtube.com/watch?v=AZpgKAQSsNU",
-        "summary": "",
-        "date": "2026-11-22T10:34:47.036392+00:00",
-        "image": "https://img.youtube.com/vi/AZpgKAQSsNU/mqdefault.jpg"
-      }
-    ],
-    "scraped_at": "2026-12-05T11:23:04.337276+00:00",
-    "error": null
+    "scraped_at": "2026-12-06T11:14:35.149127+00:00",
+    "error": "HTTP Status 403"
   },
   "כלכליסט — מגזר ציבורי": {
     "url": "https://www.calcalist.co.il/rss/AjaxPage,1342,L-CalculistRssList,00.xml",
     "category": "מחשוב וממשל",
     "items": [],
-    "scraped_at": "2026-12-05T11:23:02.225904+00:00",
+    "scraped_at": "2026-12-06T11:14:38.199126+00:00",
+    "error": "HTTP Status 404"
+  },
+  "ynet כללי — מגזר ציבורי": {
+    "url": "http://www.ynet.co.il/Integration/StoryRss2.xml",
+    "category": "מחשוב וממשל",
+    "items": [
+      {
+        "title": "\"מקלדת אל מקלדת\": AI שולב לראשונה בתרגיל הסייבר בבסיס ליד וושינגטון",
+        "link": "https://www.ynet.co.il/news/article/h1kf9q2kxx",
+        "summary": "צה\"ל וצבא ארה\"ב קיימו בפעם ה-11 את תרגיל ה\"סייברדום\" המשותף, שבו לקחו חלק יותר מ-100 מומחי סייבר משני הצבאות. צוותים מעורבים תרגלו הגנה על תשתיות ומערכות אמל\"ח מפני מתקפות אויב, בהשראת \"איומים עכשוויים\". גורם בכיר בצה\"ל: \"יש לנו בהחלט במה להתגאות\"",
+        "date": "2026-12-01T12:26:31+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/BJgsIc73yQe/BJgsIc73yQe_1_70_1601_901_0_medium.jpg"
+      },
+      {
+        "title": "פריצות הדרך והחשש הדרמטי: \"מעבדות AI יושבות על פצצה\" שתגרום לכאוס עולמי",
+        "link": "https://www.ynet.co.il/news/article/bk00zjf001ml",
+        "summary": "לפי הגרדיאן הבריטי, ייתכן שבינה מלאכותית פיצחה בעיות מתמטיות בנות עשרות שנים העומדות בבסיס ההצפנה של בנקים וסוכנויות ממשלתיות. מתמטיקאי מוביל הסביר שייתכן ש\"כולם שומרים על שקט\" בגלל ההשלכות העצומות, אחר הוסיף: \"צריכים להיות מוכנים לכך שמשהו יצוץ פתאום\". עד כמה הסכנה מיידית?",
+        "date": "2026-11-28T08:48:41+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/06/BkscC9cTzx/BkscC9cTzx_0_0_1672_941_0_medium.jpg"
+      },
+      {
+        "title": "חשד למתקפת סייבר סינית על ה-CIA: האקרים חדרו למערכות המודיעין בעזרת AI",
+        "link": "https://www.ynet.co.il/news/article/bjp4qsmkme",
+        "summary": "אחרי הפריצה למאגר המידע של ה-FBI וקריסת רשת התקשורת המסווגת של הסוכנות לביטחון לאומי, \"ניו יורק טיימס\" חושף כי האקרים חדרו למערכת שמשמשת לפחות 3 סוכנויות מודיעין אמריקניות. לפי החשד, הפורצים השתמשו בכלי בינה מלאכותית שפיתח מהנדס סיני ושנקשר לעשרות מתקפות ברחבי העולם. מידע מסווג לא נפגע, אך בוושינגטון גוברת הדאגה בצל רצף התקלות",
+        "date": "2026-11-25T01:06:51+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/25/H1kHG3myQe/H1kHG3myQe_0_0_850_479_0_medium.jpg"
+      }
+    ],
+    "scraped_at": "2026-12-06T11:14:38.315214+00:00",
+    "error": null
+  },
+  "ספארקס — בינה מלאכותית": {
+    "url": "https://sparks.news/feed/",
+    "category": "AI ישראל",
+    "items": [],
+    "scraped_at": "2026-12-06T11:14:37.802434+00:00",
+    "error": null
+  },
+  "קמפוס GOV": {
+    "url": "https://campus.gov.il",
+    "category": "קמפוס GOV",
+    "items": [],
+    "scraped_at": "2026-12-06T11:14:38.535475+00:00",
+    "error": null
+  },
+  "הארץ טכנולוגיה": {
+    "url": "https://www.haaretz.co.il/srv/haaretz-main-rss",
+    "category": "חדשות טכנולוגיה",
+    "items": [],
+    "scraped_at": "2026-12-06T11:14:37.790671+00:00",
     "error": "HTTP Status 404"
   },
   "ynet טכנולוגיה": {
     "url": "http://www.ynet.co.il/Integration/StoryRss544.xml",
     "category": "חדשות טכנולוגיה",
     "items": [
+      {
+        "title": "מרוץ נגד השעון: ה-AI חשף חולשות בהצפנה, ישראל מאיצה את ההיערכות",
+        "link": "https://www.ynet.co.il/digital/technews/article/s1scvjzxxg",
+        "summary": "חולשות בשיטות ההצפנה הקיימות, שהתגלו באמצעות מודלים מתקדמים של OpenAI ואנת'רופיק, מעוררות דאגה בקרב גופי הביטחון וענקיות הטכנולוגיה בעולם. אף שלא מדובר באיום מיידי, החשש מפני פיצוח עתידי של מידע רגיש שכבר נאסף בידי גורמים עוינים מוביל גם את מערך הסייבר הלאומי להאיץ את היערכות המשק הישראלי",
+        "date": "2026-12-06T09:40:58+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/06/H1UQ6ofgmg/H1UQ6ofgmg_0_0_1365_768_0_medium.jpg"
+      },
+      {
+        "title": "חשש בארה\"ב: האקרים סינים עלולים לגנוב את הטכנולוגיה שמאחורי ChatGPT וקלוד",
+        "link": "https://www.ynet.co.il/digital/technews/article/b1pvzsfxml",
+        "summary": "הערכות אבטחה חושפות כי OpenAI ואנת'רופיק אינן מוגנות מספיק מפני מתקפות סייבר מתוחכמות בחסות מדינות. גניבת המודלים שלהן עלולה לאפשר לגורמים עוינים לנצל את יכולותיהם ללא פיקוח ותוך עקיפת מנגנוני בטיחות. אלא שחיזוק האבטחה עלול לגבות מהחברות מחיר כבד",
+        "date": "2026-12-06T09:00:14+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/03/04/SkDFL2Bt11x/SkDFL2Bt11x_0_0_1137_637_0_medium.jpg"
+      },
       {
         "title": "לא רק טילים וכטב\"מים: איראן משדרגת את נשק הסייבר שלה באמצעות AI",
         "link": "https://www.ynet.co.il/digital/technews/article/ryngrn0k7l",
@@ -1318,16 +658,641 @@
         "summary": "פרצה שמאפשרת להשתלט על שרתים, עשרות אלפי אפליקציות חשופות למידע רגיש וסוכני AI שניסו לגשת למיילים וליומנים גם אחרי שהמשתמשים סירבו: שלושה מחקרים חדשים חושפים שורת כשלי אבטחה ופרטיות בגרוק, ומעלים שאלות קשות על המחיר של פיתוח מהיר מדי",
         "date": "2026-11-23T07:59:07+00:00",
         "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/01/13/ryYDSdmBZg/ryYDSdmBZg_0_0_1207_673_0_medium.jpg"
-      },
-      {
-        "title": "המרד נגד גוגל מתרחב: בתי הספר בארה\"ב מאיימים לעבור למתחרות",
-        "link": "https://www.ynet.co.il/digital/technews/article/s1k717gjmx",
-        "summary": "ניו יורק, לוס אנג'לס ושיקגו בוחנות לנטוש את מנוע החיפוש של גוגל, בעקבות סירובה לאפשר לתלמידים להשתמש בו ללא בינה מלאכותית. ההורים יצאו להפגין, מנהלי החינוך מאיימים לעבור לבינג ול-DuckDuckGo, ותביעה שהגישו הורים לילדה בת 13 רק מוסיפה שמן למדורה",
-        "date": "2026-11-22T08:41:02+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/06/15/S1MUlDTWfg/S1MUlDTWfg_0_0_1500_844_0_medium.jpg"
       }
     ],
-    "scraped_at": "2026-12-05T11:22:59.317219+00:00",
+    "scraped_at": "2026-12-06T11:14:37.542905+00:00",
+    "error": null
+  },
+  "כלכליסט טק": {
+    "url": "https://www.calcalist.co.il/rss/AjaxPage,1342,L-CalculistRssList,00.xml",
+    "category": "חדשות טכנולוגיה",
+    "items": [],
+    "scraped_at": "2026-12-06T11:14:36.147815+00:00",
+    "error": "HTTP Status 404"
+  },
+  "YouTube — סרטונים": {
+    "url": "https://www.youtube.com",
+    "category": "סרטונים",
+    "items": [
+      {
+        "title": "General",
+        "link": "https://www.youtube.com/watch?v=DpRDlP386VY",
+        "summary": "",
+        "date": "2026-12-06T11:14:39.861272+00:00",
+        "image": "https://img.youtube.com/vi/DpRDlP386VY/mqdefault.jpg"
+      },
+      {
+        "title": "Playback",
+        "link": "https://www.youtube.com/watch?v=rEkdgzS_e4g",
+        "summary": "",
+        "date": "2026-12-06T11:14:39.861269+00:00",
+        "image": "https://img.youtube.com/vi/rEkdgzS_e4g/mqdefault.jpg"
+      },
+      {
+        "title": "Keyboard shortcuts",
+        "link": "https://www.youtube.com/watch?v=JSBrKCFhnzc",
+        "summary": "",
+        "date": "2026-12-06T11:14:39.861266+00:00",
+        "image": "https://img.youtube.com/vi/JSBrKCFhnzc/mqdefault.jpg"
+      },
+      {
+        "title": "Search filters",
+        "link": "https://www.youtube.com/watch?v=G0FLdVbrfNQ",
+        "summary": "",
+        "date": "2026-12-06T11:14:39.861248+00:00",
+        "image": "https://img.youtube.com/vi/G0FLdVbrfNQ/mqdefault.jpg"
+      },
+      {
+        "title": "מורה פרטי AI - הסוד ללמידה מהירה",
+        "link": "https://www.youtube.com/watch?v=ultqhPpEaao",
+        "summary": "",
+        "date": "2026-12-06T11:14:39.275868+00:00",
+        "image": "https://img.youtube.com/vi/ultqhPpEaao/mqdefault.jpg"
+      },
+      {
+        "title": "העלאת קבצים - הפיצ׳ר שישנה לכם את החיים",
+        "link": "https://www.youtube.com/watch?v=CF6C-DwxAhI",
+        "summary": "",
+        "date": "2026-12-06T11:14:39.275866+00:00",
+        "image": "https://img.youtube.com/vi/CF6C-DwxAhI/mqdefault.jpg"
+      },
+      {
+        "title": "הטריק הסודי להקלדה חכמה יותר",
+        "link": "https://www.youtube.com/watch?v=uYC44fRSc-o",
+        "summary": "",
+        "date": "2026-12-06T11:14:39.275864+00:00",
+        "image": "https://img.youtube.com/vi/uYC44fRSc-o/mqdefault.jpg"
+      },
+      {
+        "title": "5 דברים מטורפים שרק Gemini יודע לעשות",
+        "link": "https://www.youtube.com/watch?v=ObqzF1V1m8I",
+        "summary": "",
+        "date": "2026-12-06T11:14:39.275861+00:00",
+        "image": "https://img.youtube.com/vi/ObqzF1V1m8I/mqdefault.jpg"
+      },
+      {
+        "title": "התחברות מהירה - 30 שניות וסיימתם",
+        "link": "https://www.youtube.com/watch?v=c0SxYc_LRYI",
+        "summary": "",
+        "date": "2026-12-06T11:14:39.275858+00:00",
+        "image": "https://img.youtube.com/vi/c0SxYc_LRYI/mqdefault.jpg"
+      },
+      {
+        "title": "הצ׳אטבוט שמנצח את ChatGPT? (ועוד בחינם!)",
+        "link": "https://www.youtube.com/watch?v=yVpgSu4rarY",
+        "summary": "",
+        "date": "2026-12-06T11:14:39.275841+00:00",
+        "image": "https://img.youtube.com/vi/yVpgSu4rarY/mqdefault.jpg"
+      },
+      {
+        "title": "מה זה Codex, ולמה 2026 היא שנת הסוכנים",
+        "link": "https://www.youtube.com/watch?v=PyG0mV69K34",
+        "summary": "",
+        "date": "2026-12-05T11:23:04.336844+00:00",
+        "image": "https://img.youtube.com/vi/PyG0mV69K34/mqdefault.jpg"
+      },
+      {
+        "title": "איך לא לפספס את הקורס הבא",
+        "link": "https://www.youtube.com/watch?v=Twz13lSDot0",
+        "summary": "",
+        "date": "2026-12-05T11:23:04.336842+00:00",
+        "image": "https://img.youtube.com/vi/Twz13lSDot0/mqdefault.jpg"
+      },
+      {
+        "title": "לפני שמתחילים: כלי חזק, האחריות שלך",
+        "link": "https://www.youtube.com/watch?v=fwANhfjQt9E",
+        "summary": "",
+        "date": "2026-12-05T11:23:04.336839+00:00",
+        "image": "https://img.youtube.com/vi/fwANhfjQt9E/mqdefault.jpg"
+      },
+      {
+        "title": "מורה פרטי AI - הסוד ללמידה מהירה",
+        "link": "https://www.youtube.com/watch?v=g2BigYYKJeM",
+        "summary": "",
+        "date": "2026-12-05T11:23:03.688790+00:00",
+        "image": "https://img.youtube.com/vi/g2BigYYKJeM/mqdefault.jpg"
+      },
+      {
+        "title": "העלאת קבצים - הפיצ׳ר שישנה לכם את החיים",
+        "link": "https://www.youtube.com/watch?v=JON8g64fMGo",
+        "summary": "",
+        "date": "2026-12-05T11:23:03.688788+00:00",
+        "image": "https://img.youtube.com/vi/JON8g64fMGo/mqdefault.jpg"
+      },
+      {
+        "title": "הטריק הסודי להקלדה חכמה יותר",
+        "link": "https://www.youtube.com/watch?v=Zsf5kTvmf8U",
+        "summary": "",
+        "date": "2026-12-05T11:23:03.688786+00:00",
+        "image": "https://img.youtube.com/vi/Zsf5kTvmf8U/mqdefault.jpg"
+      },
+      {
+        "title": "התחברות מהירה - 30 שניות וסיימתם",
+        "link": "https://www.youtube.com/watch?v=imfjHXvCpVI",
+        "summary": "",
+        "date": "2026-12-05T11:23:03.688781+00:00",
+        "image": "https://img.youtube.com/vi/imfjHXvCpVI/mqdefault.jpg"
+      },
+      {
+        "title": "Playback",
+        "link": "https://www.youtube.com/watch?v=YZr03kwIFvE",
+        "summary": "",
+        "date": "2026-12-04T17:35:48.735768+00:00",
+        "image": "https://img.youtube.com/vi/YZr03kwIFvE/mqdefault.jpg"
+      },
+      {
+        "title": "Keyboard shortcuts",
+        "link": "https://www.youtube.com/watch?v=_z7JhDAnNYE",
+        "summary": "",
+        "date": "2026-12-04T17:35:48.735765+00:00",
+        "image": "https://img.youtube.com/vi/_z7JhDAnNYE/mqdefault.jpg"
+      },
+      {
+        "title": "מורה פרטי AI - הסוד ללמידה מהירה",
+        "link": "https://www.youtube.com/watch?v=hEzDhFnRRGE",
+        "summary": "",
+        "date": "2026-12-04T17:35:47.781601+00:00",
+        "image": "https://img.youtube.com/vi/hEzDhFnRRGE/mqdefault.jpg"
+      },
+      {
+        "title": "התחברות מהירה - 30 שניות וסיימתם",
+        "link": "https://www.youtube.com/watch?v=qFFrDVqCAF0",
+        "summary": "",
+        "date": "2026-12-04T17:35:47.781592+00:00",
+        "image": "https://img.youtube.com/vi/qFFrDVqCAF0/mqdefault.jpg"
+      },
+      {
+        "title": "איך לא לפספס את הקורס הבא",
+        "link": "https://www.youtube.com/watch?v=42i6v--p-vk",
+        "summary": "",
+        "date": "2026-12-04T03:46:31.902147+00:00",
+        "image": "https://img.youtube.com/vi/42i6v--p-vk/mqdefault.jpg"
+      },
+      {
+        "title": "לפני שמתחילים: כלי חזק, האחריות שלך",
+        "link": "https://www.youtube.com/watch?v=cAvebBVjoww",
+        "summary": "",
+        "date": "2026-12-04T03:46:31.902142+00:00",
+        "image": "https://img.youtube.com/vi/cAvebBVjoww/mqdefault.jpg"
+      },
+      {
+        "title": "5 דברים מטורפים שרק Gemini יודע לעשות",
+        "link": "https://www.youtube.com/watch?v=OPjcyx_uVdo",
+        "summary": "",
+        "date": "2026-12-04T03:46:31.156653+00:00",
+        "image": "https://img.youtube.com/vi/OPjcyx_uVdo/mqdefault.jpg"
+      },
+      {
+        "title": "General",
+        "link": "https://www.youtube.com/watch?v=lR0hDRT2e88",
+        "summary": "",
+        "date": "2026-12-03T01:23:19.805369+00:00",
+        "image": "https://img.youtube.com/vi/lR0hDRT2e88/mqdefault.jpg"
+      },
+      {
+        "title": "כניסה לטבלת הכלים",
+        "link": "https://www.youtube.com/watch?v=NQ3vLK299cM",
+        "summary": "",
+        "date": "2026-12-03T01:23:18.953992+00:00",
+        "image": "https://img.youtube.com/vi/NQ3vLK299cM/mqdefault.jpg"
+      },
+      {
+        "title": "סקירת דף התוכן של הקהילה",
+        "link": "https://www.youtube.com/watch?v=iYu4sa26K1M",
+        "summary": "",
+        "date": "2026-12-03T01:23:18.953990+00:00",
+        "image": "https://img.youtube.com/vi/iYu4sa26K1M/mqdefault.jpg"
+      },
+      {
+        "title": "תצוגה לפי תגיות",
+        "link": "https://www.youtube.com/watch?v=dsULPW19wDk",
+        "summary": "",
+        "date": "2026-12-01T20:12:40.836604+00:00",
+        "image": "https://img.youtube.com/vi/dsULPW19wDk/mqdefault.jpg"
+      },
+      {
+        "title": "General",
+        "link": "https://www.youtube.com/watch?v=CRR5QGpcsgE",
+        "summary": "",
+        "date": "2026-11-30T12:44:13.884687+00:00",
+        "image": "https://img.youtube.com/vi/CRR5QGpcsgE/mqdefault.jpg"
+      },
+      {
+        "title": "שאלה ותשובה בצ'אט",
+        "link": "https://www.youtube.com/watch?v=_gfj-LntD14",
+        "summary": "",
+        "date": "2026-11-29T11:17:58.250613+00:00",
+        "image": "https://img.youtube.com/vi/_gfj-LntD14/mqdefault.jpg"
+      },
+      {
+        "title": "העלאת קבצים - הפיצ׳ר שישנה לכם את החיים",
+        "link": "https://www.youtube.com/watch?v=Gn1X-LqXcH8",
+        "summary": "",
+        "date": "2026-11-29T11:17:57.614528+00:00",
+        "image": "https://img.youtube.com/vi/Gn1X-LqXcH8/mqdefault.jpg"
+      },
+      {
+        "title": "מצב קודקס",
+        "link": "https://www.youtube.com/watch?v=jCf9FvrXNMI",
+        "summary": "",
+        "date": "2026-11-28T11:12:52.719661+00:00",
+        "image": "https://img.youtube.com/vi/jCf9FvrXNMI/mqdefault.jpg"
+      },
+      {
+        "title": "Subtitles and closed captions",
+        "link": "https://www.youtube.com/watch?v=uleaHfle9T4",
+        "summary": "",
+        "date": "2026-11-28T11:12:52.159735+00:00",
+        "image": "https://img.youtube.com/vi/uleaHfle9T4/mqdefault.jpg"
+      },
+      {
+        "title": "מצב קודקס",
+        "link": "https://www.youtube.com/watch?v=jqWRNfgdJqQ",
+        "summary": "",
+        "date": "2026-11-27T11:38:25.496104+00:00",
+        "image": "https://img.youtube.com/vi/jqWRNfgdJqQ/mqdefault.jpg"
+      },
+      {
+        "title": "תצוגה לפי תגיות",
+        "link": "https://www.youtube.com/watch?v=lGYveg3Hl3A",
+        "summary": "",
+        "date": "2026-11-27T11:38:24.580272+00:00",
+        "image": "https://img.youtube.com/vi/lGYveg3Hl3A/mqdefault.jpg"
+      },
+      {
+        "title": "הצ׳אטבוט שמנצח את ChatGPT? (ועוד בחינם!)",
+        "link": "https://www.youtube.com/watch?v=yfPjacI9K5o",
+        "summary": "",
+        "date": "2026-11-25T11:56:35.421597+00:00",
+        "image": "https://img.youtube.com/vi/yfPjacI9K5o/mqdefault.jpg"
+      },
+      {
+        "title": "הטריק הסודי להקלדה חכמה יותר",
+        "link": "https://www.youtube.com/watch?v=XpPssJwqEvs",
+        "summary": "",
+        "date": "2026-11-24T13:08:31.154510+00:00",
+        "image": "https://img.youtube.com/vi/XpPssJwqEvs/mqdefault.jpg"
+      },
+      {
+        "title": "העלאת קבצים - הפיצ׳ר שישנה לכם את החיים",
+        "link": "https://www.youtube.com/watch?v=dN1mxtP_oXo",
+        "summary": "",
+        "date": "2026-11-23T11:34:56.261657+00:00",
+        "image": "https://img.youtube.com/vi/dN1mxtP_oXo/mqdefault.jpg"
+      }
+    ],
+    "scraped_at": "2026-12-06T11:14:39.861813+00:00",
+    "error": null
+  },
+  "YouTube — הדרכות": {
+    "url": "https://www.youtube.com",
+    "category": "הדרכות",
+    "items": [
+      {
+        "title": "חדש: משימות ברקע ב-Gemini",
+        "link": "https://www.youtube.com/watch?v=MfvazF6yOC8",
+        "summary": "",
+        "date": "2026-12-06T11:14:42.106199+00:00",
+        "image": "https://img.youtube.com/vi/MfvazF6yOC8/mqdefault.jpg"
+      },
+      {
+        "title": "סדרת המודלים Gemini 4: Hydrogen, Neon ו-Carbon",
+        "link": "https://www.youtube.com/watch?v=79S33NKY-gw",
+        "summary": "",
+        "date": "2026-12-06T11:14:42.106195+00:00",
+        "image": "https://img.youtube.com/vi/79S33NKY-gw/mqdefault.jpg"
+      },
+      {
+        "title": "פתיחה: Gemini Academy לסטודנטים",
+        "link": "https://www.youtube.com/watch?v=GZIGwEOG3uw",
+        "summary": "",
+        "date": "2026-12-06T11:14:42.106177+00:00",
+        "image": "https://img.youtube.com/vi/GZIGwEOG3uw/mqdefault.jpg"
+      },
+      {
+        "title": "איך מתחילים? כניסה לממשק ה-GPTs",
+        "link": "https://www.youtube.com/watch?v=lR0hDRT2e88",
+        "summary": "",
+        "date": "2026-12-06T11:14:41.298471+00:00",
+        "image": "https://img.youtube.com/vi/lR0hDRT2e88/mqdefault.jpg"
+      },
+      {
+        "title": "3 סוגי הסוכנים: מובנה, API ואוטונומי",
+        "link": "https://www.youtube.com/watch?v=CRR5QGpcsgE",
+        "summary": "",
+        "date": "2026-12-06T11:14:41.298467+00:00",
+        "image": "https://img.youtube.com/vi/CRR5QGpcsgE/mqdefault.jpg"
+      },
+      {
+        "title": "איך לא לפספס את הקורס הבא",
+        "link": "https://www.youtube.com/watch?v=qFFrDVqCAF0",
+        "summary": "",
+        "date": "2026-12-06T11:14:40.573549+00:00",
+        "image": "https://img.youtube.com/vi/qFFrDVqCAF0/mqdefault.jpg"
+      },
+      {
+        "title": "פתיחה: למה קורס שלם ביוטיוב, ומה נלמד היום",
+        "link": "https://www.youtube.com/watch?v=MfyyUxBtOS0",
+        "summary": "",
+        "date": "2026-12-06T11:14:40.573544+00:00",
+        "image": "https://img.youtube.com/vi/MfyyUxBtOS0/mqdefault.jpg"
+      },
+      {
+        "title": "New Projects",
+        "link": "https://www.youtube.com/watch?v=fwANhfjQt9E",
+        "summary": "",
+        "date": "2026-12-06T11:14:40.573541+00:00",
+        "image": "https://img.youtube.com/vi/fwANhfjQt9E/mqdefault.jpg"
+      },
+      {
+        "title": "Use big prompts",
+        "link": "https://www.youtube.com/watch?v=YsJz00qVyRc",
+        "summary": "",
+        "date": "2026-12-06T11:14:40.573537+00:00",
+        "image": "https://img.youtube.com/vi/YsJz00qVyRc/mqdefault.jpg"
+      },
+      {
+        "title": "Not a tool",
+        "link": "https://www.youtube.com/watch?v=Vqhy3VD-34U",
+        "summary": "",
+        "date": "2026-12-06T11:14:40.573518+00:00",
+        "image": "https://img.youtube.com/vi/Vqhy3VD-34U/mqdefault.jpg"
+      },
+      {
+        "title": "הגדרת סוכן ידנית: שם, תיאור והנחיות (Instructions)",
+        "link": "https://www.youtube.com/watch?v=QLsumfMB3Bs",
+        "summary": "",
+        "date": "2026-12-05T11:23:05.574529+00:00",
+        "image": "https://img.youtube.com/vi/QLsumfMB3Bs/mqdefault.jpg"
+      },
+      {
+        "title": "איך מתחילים? כניסה לממשק ה-GPTs",
+        "link": "https://www.youtube.com/watch?v=jCf9FvrXNMI",
+        "summary": "",
+        "date": "2026-12-05T11:23:05.574525+00:00",
+        "image": "https://img.youtube.com/vi/jCf9FvrXNMI/mqdefault.jpg"
+      },
+      {
+        "title": "התחברות מהירה - 30 שניות וסיימתם",
+        "link": "https://www.youtube.com/watch?v=ultqhPpEaao",
+        "summary": "",
+        "date": "2026-12-05T11:23:04.970339+00:00",
+        "image": "https://img.youtube.com/vi/ultqhPpEaao/mqdefault.jpg"
+      },
+      {
+        "title": "הוספת ידע (Knowledge) וקבצים לסוכן שלכם",
+        "link": "https://www.youtube.com/watch?v=G0FLdVbrfNQ",
+        "summary": "",
+        "date": "2026-12-04T17:35:50.203942+00:00",
+        "image": "https://img.youtube.com/vi/G0FLdVbrfNQ/mqdefault.jpg"
+      },
+      {
+        "title": "הגדרת סוכן ידנית: שם, תיאור והנחיות (Instructions)",
+        "link": "https://www.youtube.com/watch?v=8m5LbJ8Nnaw",
+        "summary": "",
+        "date": "2026-12-04T17:35:50.203940+00:00",
+        "image": "https://img.youtube.com/vi/8m5LbJ8Nnaw/mqdefault.jpg"
+      },
+      {
+        "title": "שתי דרכים ליצירת סוכן: שיחה (Create) מול הגדרה ידנית (Configure)",
+        "link": "https://www.youtube.com/watch?v=w5p9LrSvzTo",
+        "summary": "",
+        "date": "2026-12-04T17:35:50.203938+00:00",
+        "image": "https://img.youtube.com/vi/w5p9LrSvzTo/mqdefault.jpg"
+      },
+      {
+        "title": "איך מתחילים? כניסה לממשק ה-GPTs",
+        "link": "https://www.youtube.com/watch?v=RYletuVrY4U",
+        "summary": "",
+        "date": "2026-12-04T17:35:50.203936+00:00",
+        "image": "https://img.youtube.com/vi/RYletuVrY4U/mqdefault.jpg"
+      },
+      {
+        "title": "סדרת המודלים Gemini 4: Hydrogen, Neon ו-Carbon",
+        "link": "https://www.youtube.com/watch?v=h4CLUZIGR2Q",
+        "summary": "",
+        "date": "2026-12-04T03:46:34.224061+00:00",
+        "image": "https://img.youtube.com/vi/h4CLUZIGR2Q/mqdefault.jpg"
+      },
+      {
+        "title": "חדש: משימות ברקע ב-Gemini",
+        "link": "https://www.youtube.com/watch?v=MnHlzhJMfIA",
+        "summary": "",
+        "date": "2026-12-03T01:23:21.964788+00:00",
+        "image": "https://img.youtube.com/vi/MnHlzhJMfIA/mqdefault.jpg"
+      },
+      {
+        "title": "סדרת המודלים Gemini 4: Hydrogen, Neon ו-Carbon",
+        "link": "https://www.youtube.com/watch?v=VJP-BS_MVh0",
+        "summary": "",
+        "date": "2026-12-03T01:23:21.964785+00:00",
+        "image": "https://img.youtube.com/vi/VJP-BS_MVh0/mqdefault.jpg"
+      },
+      {
+        "title": "Spherical Videos",
+        "link": "https://www.youtube.com/watch?v=sZlB503Kr4I",
+        "summary": "",
+        "date": "2026-12-01T20:12:44.165702+00:00",
+        "image": "https://img.youtube.com/vi/sZlB503Kr4I/mqdefault.jpg"
+      },
+      {
+        "title": "Subtitles and closed captions",
+        "link": "https://www.youtube.com/watch?v=nC3TI6JWHus",
+        "summary": "",
+        "date": "2026-12-01T20:12:44.165700+00:00",
+        "image": "https://img.youtube.com/vi/nC3TI6JWHus/mqdefault.jpg"
+      },
+      {
+        "title": "Playback",
+        "link": "https://www.youtube.com/watch?v=A50fxVXeme4",
+        "summary": "",
+        "date": "2026-12-01T20:12:44.165695+00:00",
+        "image": "https://img.youtube.com/vi/A50fxVXeme4/mqdefault.jpg"
+      },
+      {
+        "title": "Keyboard shortcuts",
+        "link": "https://www.youtube.com/watch?v=ODrAcbvt5Zk",
+        "summary": "",
+        "date": "2026-12-01T20:12:44.165692+00:00",
+        "image": "https://img.youtube.com/vi/ODrAcbvt5Zk/mqdefault.jpg"
+      },
+      {
+        "title": "כמה זה עולה: המנויים, ולמה לא להתקמצן",
+        "link": "https://www.youtube.com/watch?v=zYP-GnufGgg",
+        "summary": "",
+        "date": "2026-11-30T12:44:15.333940+00:00",
+        "image": "https://img.youtube.com/vi/zYP-GnufGgg/mqdefault.jpg"
+      },
+      {
+        "title": "איך לא לפספס את הקורס הבא",
+        "link": "https://www.youtube.com/watch?v=cAvebBVjoww",
+        "summary": "",
+        "date": "2026-11-30T12:44:15.333936+00:00",
+        "image": "https://img.youtube.com/vi/cAvebBVjoww/mqdefault.jpg"
+      },
+      {
+        "title": "לפני שמתחילים: כלי חזק, האחריות שלך",
+        "link": "https://www.youtube.com/watch?v=aBb6MT0p-Nk",
+        "summary": "",
+        "date": "2026-11-30T12:44:15.333933+00:00",
+        "image": "https://img.youtube.com/vi/aBb6MT0p-Nk/mqdefault.jpg"
+      },
+      {
+        "title": "פתיחה: למה קורס שלם ביוטיוב, ומה נלמד היום",
+        "link": "https://www.youtube.com/watch?v=PyG0mV69K34",
+        "summary": "",
+        "date": "2026-11-30T12:44:15.333916+00:00",
+        "image": "https://img.youtube.com/vi/PyG0mV69K34/mqdefault.jpg"
+      },
+      {
+        "title": "פתיח: מהם סוכני בינה מלאכותית?",
+        "link": "https://www.youtube.com/watch?v=ILKJkTa8_0k",
+        "summary": "",
+        "date": "2026-11-29T11:17:59.487536+00:00",
+        "image": "https://img.youtube.com/vi/ILKJkTa8_0k/mqdefault.jpg"
+      },
+      {
+        "title": "סקירת ממשק של claude ai",
+        "link": "https://www.youtube.com/watch?v=HZXJ_fTzn3Y",
+        "summary": "",
+        "date": "2026-11-29T11:17:58.831087+00:00",
+        "image": "https://img.youtube.com/vi/HZXJ_fTzn3Y/mqdefault.jpg"
+      },
+      {
+        "title": "הרשמה לקלוד",
+        "link": "https://www.youtube.com/watch?v=QYjwSajjf8o",
+        "summary": "",
+        "date": "2026-11-29T11:17:58.831084+00:00",
+        "image": "https://img.youtube.com/vi/QYjwSajjf8o/mqdefault.jpg"
+      },
+      {
+        "title": "האם AI מחליף את האנליטיקה וה-BI?",
+        "link": "https://www.youtube.com/watch?v=fIOh2s33P74",
+        "summary": "",
+        "date": "2026-11-28T11:12:54.748478+00:00",
+        "image": "https://img.youtube.com/vi/fIOh2s33P74/mqdefault.jpg"
+      },
+      {
+        "title": "ארבעת השלבים בתהליך עסקי מבוסס AI",
+        "link": "https://www.youtube.com/watch?v=g2OyuGPUaDc",
+        "summary": "",
+        "date": "2026-11-28T11:12:54.748474+00:00",
+        "image": "https://img.youtube.com/vi/g2OyuGPUaDc/mqdefault.jpg"
+      },
+      {
+        "title": "Playback",
+        "link": "https://www.youtube.com/watch?v=S5lWOPAS_E4",
+        "summary": "",
+        "date": "2026-11-27T11:38:27.695043+00:00",
+        "image": "https://img.youtube.com/vi/S5lWOPAS_E4/mqdefault.jpg"
+      },
+      {
+        "title": "Keyboard shortcuts",
+        "link": "https://www.youtube.com/watch?v=TE5NjMgnASo",
+        "summary": "",
+        "date": "2026-11-27T11:38:27.695040+00:00",
+        "image": "https://img.youtube.com/vi/TE5NjMgnASo/mqdefault.jpg"
+      },
+      {
+        "title": "פתיח: מהם סוכני בינה מלאכותית?",
+        "link": "https://www.youtube.com/watch?v=MrxfffxrXkA",
+        "summary": "",
+        "date": "2026-11-27T11:38:26.965253+00:00",
+        "image": "https://img.youtube.com/vi/MrxfffxrXkA/mqdefault.jpg"
+      },
+      {
+        "title": "הרשמה לקלוד",
+        "link": "https://www.youtube.com/watch?v=vWSkr3Q78IQ",
+        "summary": "",
+        "date": "2026-11-27T11:38:26.139874+00:00",
+        "image": "https://img.youtube.com/vi/vWSkr3Q78IQ/mqdefault.jpg"
+      },
+      {
+        "title": "ארבעת השלבים בתהליך עסקי מבוסס AI",
+        "link": "https://www.youtube.com/watch?v=30ieacRh5Hs",
+        "summary": "",
+        "date": "2026-11-26T11:44:50.809708+00:00",
+        "image": "https://img.youtube.com/vi/30ieacRh5Hs/mqdefault.jpg"
+      },
+      {
+        "title": "פתיחה – חוויית ה-Agentic AI ב-Qlik Cloud",
+        "link": "https://www.youtube.com/watch?v=h1Y0yeHJNyc",
+        "summary": "",
+        "date": "2026-11-26T11:44:50.809693+00:00",
+        "image": "https://img.youtube.com/vi/h1Y0yeHJNyc/mqdefault.jpg"
+      },
+      {
+        "title": "ארבעת השלבים בתהליך עסקי מבוסס AI",
+        "link": "https://www.youtube.com/watch?v=mBuUesZkWiA",
+        "summary": "",
+        "date": "2026-11-24T13:08:33.940608+00:00",
+        "image": "https://img.youtube.com/vi/mBuUesZkWiA/mqdefault.jpg"
+      },
+      {
+        "title": "פתיח: מהם סוכני בינה מלאכותית?",
+        "link": "https://www.youtube.com/watch?v=1pmcbqOO6YM",
+        "summary": "",
+        "date": "2026-11-24T13:08:33.200735+00:00",
+        "image": "https://img.youtube.com/vi/1pmcbqOO6YM/mqdefault.jpg"
+      },
+      {
+        "title": "הכנה לפגישות",
+        "link": "https://www.youtube.com/watch?v=kLCwzx-Rev4",
+        "summary": "",
+        "date": "2026-11-24T13:08:32.434880+00:00",
+        "image": "https://img.youtube.com/vi/kLCwzx-Rev4/mqdefault.jpg"
+      },
+      {
+        "title": "שיתוף והורדה",
+        "link": "https://www.youtube.com/watch?v=IckwSMn70zg",
+        "summary": "",
+        "date": "2026-11-24T13:08:32.434878+00:00",
+        "image": "https://img.youtube.com/vi/IckwSMn70zg/mqdefault.jpg"
+      },
+      {
+        "title": "יצירת סקיל משלכם",
+        "link": "https://www.youtube.com/watch?v=bSfyhL3BZ3U",
+        "summary": "",
+        "date": "2026-11-24T13:08:32.434876+00:00",
+        "image": "https://img.youtube.com/vi/bSfyhL3BZ3U/mqdefault.jpg"
+      },
+      {
+        "title": "סגנון ואנרגיה",
+        "link": "https://www.youtube.com/watch?v=CMKkX-Dfn7Q",
+        "summary": "",
+        "date": "2026-11-24T13:08:32.434873+00:00",
+        "image": "https://img.youtube.com/vi/CMKkX-Dfn7Q/mqdefault.jpg"
+      },
+      {
+        "title": "מה זה סקילים",
+        "link": "https://www.youtube.com/watch?v=sJPytLUIUOw",
+        "summary": "",
+        "date": "2026-11-24T13:08:32.434870+00:00",
+        "image": "https://img.youtube.com/vi/sJPytLUIUOw/mqdefault.jpg"
+      },
+      {
+        "title": "פתיח",
+        "link": "https://www.youtube.com/watch?v=20fKDMaonng",
+        "summary": "",
+        "date": "2026-11-24T13:08:32.434854+00:00",
+        "image": "https://img.youtube.com/vi/20fKDMaonng/mqdefault.jpg"
+      },
+      {
+        "title": "מצב קודקס",
+        "link": "https://www.youtube.com/watch?v=IAs3e6H2qPg",
+        "summary": "",
+        "date": "2026-11-23T11:34:58.531641+00:00",
+        "image": "https://img.youtube.com/vi/IAs3e6H2qPg/mqdefault.jpg"
+      },
+      {
+        "title": "Playback",
+        "link": "https://www.youtube.com/watch?v=8BJEr0UfVZE",
+        "summary": "",
+        "date": "2026-11-23T11:34:57.774154+00:00",
+        "image": "https://img.youtube.com/vi/8BJEr0UfVZE/mqdefault.jpg"
+      }
+    ],
+    "scraped_at": "2026-12-06T11:14:42.107683+00:00",
     "error": null
   }
 }
