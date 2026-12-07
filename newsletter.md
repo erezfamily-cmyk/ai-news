@@ -1,24 +1,24 @@
-# 🤖 עדכוני AI Pulse — 06/12/2026
+# 🤖 עדכוני AI Pulse — 07/12/2026
 
 הנה 5 הכתבות החמות של היום בבינה מלאכותית:
 
-### 1. [חדש: משימות ברקע ב-Gemini](https://www.youtube.com/watch?v=MfvazF6yOC8)
+### 1. [מי אנחנו: בני פרבר ודניאל נחמיה](https://www.youtube.com/watch?v=JDuRdEEvHlk)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 2. [סדרת המודלים Gemini 4: Hydrogen, Neon ו-Carbon](https://www.youtube.com/watch?v=79S33NKY-gw)
+### 2. [שאלון האבחון: איפה אתם עומדים עם AI?](https://www.youtube.com/watch?v=h4CLUZIGR2Q)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 3. [פתיחה: Gemini Academy לסטודנטים](https://www.youtube.com/watch?v=GZIGwEOG3uw)
+### 3. [פתיחה: על מה הוובינר ואיך זה יעבוד](https://www.youtube.com/watch?v=GZIGwEOG3uw)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 4. [איך מתחילים? כניסה לממשק ה-GPTs](https://www.youtube.com/watch?v=lR0hDRT2e88)
+### 4. [שתי דרכים ליצירת סוכן: שיחה (Create) מול הגדרה ידנית (Configure)](https://www.youtube.com/watch?v=8m5LbJ8Nnaw)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 5. [3 סוגי הסוכנים: מובנה, API ואוטונומי](https://www.youtube.com/watch?v=CRR5QGpcsgE)
+### 5. [העיקרון שמשנה הכל: תיקייה במחשב במקום ענן](https://www.youtube.com/watch?v=QYjwSajjf8o)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
