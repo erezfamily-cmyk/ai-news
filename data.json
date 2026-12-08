@@ -1,30 +1,243 @@
 {
-  "כלכליסט טק": {
-    "url": "https://www.calcalist.co.il/rss/AjaxPage,1342,L-CalculistRssList,00.xml",
-    "category": "חדשות טכנולוגיה",
-    "items": [],
-    "scraped_at": "2026-12-07T12:27:27.626824+00:00",
-    "error": "HTTP Status 404"
-  },
   "ICT Israel": {
     "url": "https://ictisrael.com/feed/",
     "category": "AI ישראל",
     "items": [],
-    "scraped_at": "2026-12-07T12:27:29.627915+00:00",
+    "scraped_at": "2026-12-08T13:50:35.210407+00:00",
     "error": null
   },
-  "הארץ טכנולוגיה": {
-    "url": "https://www.haaretz.co.il/srv/haaretz-main-rss",
+  "וואלה טק": {
+    "url": "https://rss.walla.co.il/feed/22",
+    "category": "חדשות טכנולוגיה",
+    "items": [
+      {
+        "title": "ראש ממשלת פולין ביקש מסין לסייע בייצוב המצב באוקראינה",
+        "link": "https://www.walla.co.il/news/breaking-news/383965127",
+        "summary": "ראש ממשלת פולין, דונלד טוסק, אמר היום (שלישי) במהלך ביקורו בבייג'ינג כי ביקש מסין למלא תפקיד בייצוב המצב באוקראינה. לדבריו, סין סבורה כי פולין צריכה להיות מעורבת בשיחות השלום. עוד הוסיף כי בייג'ינג פתוחה לשיתוף פעולה עם ורשה בתחום הבינה המלאכותית.",
+        "date": "2026-12-08T12:54:39+00:00",
+        "image": null
+      },
+      {
+        "title": "הפדרציות היהודיות בצפון אמריקה בירכו את איזנקוט על הכרזתו",
+        "link": "https://www.walla.co.il/news/breaking-news/383964853",
+        "summary": "הפדרציות היהודיות בצפון אמריקה בירכו הלילה (שני) את יו\"ר ישר גדי איזנקוט ואת שותפיו לקואליציה על הודעתם כי בכוונתם להקים ממשלה חדשה. בארגון אמרו כי אם הכנסת תאשר את הממשלה המוצעת, הם יפעלו עמה לחיזוק מדינת ישראל ולהעמקת הקשרים בינה לבין הקהילה היהודית בצפון אמריקה.",
+        "date": "2026-12-06T23:12:14+00:00",
+        "image": null
+      },
+      {
+        "title": "שר ההגנה האמריקני דורש תקציב צבאי של 1.5 טריליון דולר",
+        "link": "https://www.walla.co.il/news/breaking-news/383964694",
+        "summary": "שר ההגנה האמריקני פיט הגסת' קרא הלילה (ראשון) לקונגרס לאשר את בקשת הנשיא דונלד טראמפ לתקציב צבאי בסך 1.5 טריליון דולר. לדבריו, מדובר בסכום המינימלי הנדרש להגדלת מלאי התחמושת, פיתוח כטב\"מים, בניית ספינות והשקעה בבינה מלאכותית, על רקע המלחמה באיראן ועימותים נוספים. לפי דיווח רויטרס, המלחמה באיראן הביאה לדלדול מלאי המיירטים והטילים של צבא ארצות הברית.",
+        "date": "2026-12-06T00:44:20+00:00",
+        "image": null
+      },
+      {
+        "title": "דיווח: מטוס ה-F-16 שהופל במצר הורמוז נפגע ככל הנראה מאש ידידותית",
+        "link": "https://www.walla.co.il/news/breaking-news/383964662",
+        "summary": "מגזין Air &amp; Space Forces של איגוד חיל האוויר האמריקני דיווח היום (שבת), מפי גורמים המכירים את התחקיר האמריקני הראשוני, כי מטוס ה-F-16 שהופל אמש במצר הורמוז נפגע ככל הנראה מירי של מטוס קרב אמריקני אחר. הדיווח מחזק את הגרסה האיראנית, שתיארה את ההתרסקות כ״התאבדות אמריקנית בשמי הורמוז״. נסיבות ההתרסקות טרם נקבעו באופן חד-משמעי.",
+        "date": "2026-12-05T17:14:50+00:00",
+        "image": null
+      },
+      {
+        "title": "דיווח: האקרים הקשורים לסין חשודים בפריצה לרשתות של ה-CIA וה-FBI",
+        "link": "https://www.walla.co.il/news/breaking-news/383964588",
+        "summary": "בכירים אמריקנים מעריכים כי האקרים הקשורים לסין עומדים ככל הנראה מאחורי כמה פריצות שאירעו לאחרונה למערכות מחשוב של ממשלת ארצות הברית, בהן רשתות רגישות המשמשות את ה-CIA וה-FBI. כך דיווח הניו יורק טיימס. לפי הבכירים, התוקפים השתמשו בכלי פריצה מתקדם המבוסס על בינה מלאכותית.",
+        "date": "2026-12-04T22:39:35+00:00",
+        "image": null
+      },
+      {
+        "title": "ראשי גוש השינוי צפויים להיפגש הערב ב-21:00",
+        "link": "https://www.walla.co.il/news/breaking-news/383964026",
+        "summary": "ראשי גוש השינוי ייפגשו הערב (שלישי) בשעה 21:00, כאשר ראשי המפלגות צפויים לתאם מהלכים לקראת הרכבת ממשלה חדשה. הפגישה מגיעה על רקע הודעת מפלגת ישר כי הושגו הבנות בינה לבין מפלגת ביחד של נפתלי בנט בנוגע להסכם קואליציוני.",
+        "date": "2026-12-01T15:12:04+00:00",
+        "image": null
+      },
+      {
+        "title": "שיתף את הבינה המלאכותית בכוונה לרצוח את אשתו: כתב אישום נגד תושב קצרין",
+        "link": "https://www.walla.co.il/news/breaking-news/383963736",
+        "summary": "כתב אישום הוגש אתמול (ראשון) נגד תושב קצרין בן 41, שלפי המשטרה שיתף אפליקציית בינה מלאכותית בכוונתו לרצוח את אשתו על רקע סכסוך בין השניים. בעקבות קבלת המידע פתחה המשטרה בחקירה ועצרה את החשוד. בחיפוש בביתו נתפסו מכשירי מדיה ואקדח שהחזיק ברישיון. אשתו מסרה בעדותה כי בעלה איים לרצוח אותה. על פי ממצאי החקירה, החשוד שלח לאפליקציה הודעות שבהן איים להרוג את אשתו ואף ביקש ממנה למחוק את השיחה ביניהם. מעצרו",
+        "date": "2026-11-30T07:12:29+00:00",
+        "image": null
+      },
+      {
+        "title": "מאפרת מוכרת נעצרה בחשד למעורבות בירי ובהשלכת רימון ביפו",
+        "link": "https://www.walla.co.il/news/breaking-news/383963528",
+        "summary": "מאפרת מוכרת בשנות ה-30 לחייה, תושבת בת ים, תובא הבוקר (ראשון) לדיון בהארכת מעצרה בחשד למעורבות בירי ובהשלכת רימון הלם ביפו. לוואלה נודע כי ברקע לאירוע עומד סכסוך גירושין בינה לבין בעלה לשעבר. באירוע לא היו נפגעים.",
+        "date": "2026-11-29T06:53:32+00:00",
+        "image": null
+      }
+    ],
+    "scraped_at": "2026-12-08T13:50:34.699972+00:00",
+    "error": null
+  },
+  "כלכליסט טק": {
+    "url": "https://www.calcalist.co.il/rss/AjaxPage,1342,L-CalculistRssList,00.xml",
     "category": "חדשות טכנולוגיה",
     "items": [],
-    "scraped_at": "2026-12-07T12:27:29.494420+00:00",
+    "scraped_at": "2026-12-08T13:50:33.529976+00:00",
     "error": "HTTP Status 404"
+  },
+  "ynet טכנולוגיה — מגזר ציבורי": {
+    "url": "http://www.ynet.co.il/Integration/StoryRss544.xml",
+    "category": "מחשוב וממשל",
+    "items": [
+      {
+        "title": "מרוץ נגד השעון: ה-AI חשף חולשות בהצפנה, ישראל מאיצה את ההיערכות",
+        "link": "https://www.ynet.co.il/digital/technews/article/s1scvjzxxg",
+        "summary": "חולשות בשיטות ההצפנה הקיימות, שהתגלו באמצעות מודלים מתקדמים של OpenAI ואנת'רופיק, מעוררות דאגה בקרב גופי הביטחון וענקיות הטכנולוגיה בעולם. אף שלא מדובר באיום מיידי, החשש מפני פיצוח עתידי של מידע רגיש שכבר נאסף בידי גורמים עוינים מוביל גם את מערך הסייבר הלאומי להאיץ את היערכות המשק הישראלי",
+        "date": "2026-12-06T09:40:58+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/06/H1UQ6ofgmg/H1UQ6ofgmg_0_0_1365_768_0_medium.jpg"
+      },
+      {
+        "title": "חשש בארה\"ב: האקרים סינים עלולים לגנוב את הטכנולוגיה שמאחורי ChatGPT וקלוד",
+        "link": "https://www.ynet.co.il/digital/technews/article/b1pvzsfxml",
+        "summary": "הערכות אבטחה חושפות כי OpenAI ואנת'רופיק אינן מוגנות מספיק מפני מתקפות סייבר מתוחכמות בחסות מדינות. גניבת המודלים שלהן עלולה לאפשר לגורמים עוינים לנצל את יכולותיהם ללא פיקוח ותוך עקיפת מנגנוני בטיחות. אלא שחיזוק האבטחה עלול לגבות מהחברות מחיר כבד",
+        "date": "2026-12-06T09:00:14+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/03/04/SkDFL2Bt11x/SkDFL2Bt11x_0_0_1137_637_0_medium.jpg"
+      },
+      {
+        "title": "לא רק טילים וכטב\"מים: איראן משדרגת את נשק הסייבר שלה באמצעות AI",
+        "link": "https://www.ynet.co.il/digital/technews/article/ryngrn0k7l",
+        "summary": "האקרים המזוהים עם משמרות המהפכה משלבים בינה מלאכותית ישירות במערך מתקפות הסייבר שלהם, וחוקרים חוששים כי הדבר יקל עליהם לפגוע בתשתיות חיוניות במערב. ניסוי שערכה חברת הסייבר הישראלית קלארוטי ממחיש את גודל האיום: באמצעות AI הצליחו החוקרים לשחזר בתוך 28 דקות בלבד עבודה מחקרית שנמשכה כחצי שנה",
+        "date": "2026-12-03T10:59:24+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2021/11/08/rkv48uUwt/rkv48uUwt_0_0_850_479_0_medium.jpg"
+      },
+      {
+        "title": "ה-AI מאיים על ההצפנה של האינטרנט: ארה\"ב יוצאת באזהרה חריגה",
+        "link": "https://www.ynet.co.il/digital/technews/article/skkgtjc1mx",
+        "summary": "גופי הסייבר והמודיעין של ארה\"ב מזהירים כי פריצות דרך מתמטיות שהתגלו באמצעות בינה מלאכותית עלולות להחליש את מנגנוני ההצפנה המגינים על המידע שלנו. אף שהאיום אינו מיידי, ענקיות הטק מצטרפות לקריאת הממשל להאיץ את המעבר לתקני אבטחה המותאמים לעידן המחשוב הקוונטי",
+        "date": "2026-12-03T08:57:58+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/14/rygk611RBKfe/rygk611RBKfe_0_0_850_479_0_medium.jpg"
+      },
+      {
+        "title": "כשהבינה המלאכותית דוהרת קדימה, מהו התפקיד של חברות התקשורת?",
+        "link": "https://www.ynet.co.il/digital/article/gki9qr73u",
+        "summary": "ה-AI משנה את הכלכלה הדיגיטלית ומגדילה את הדרישות מתשתיות האינטרנט, החשמל ומרכזי הנתונים. מדוע תשתיות מקומיות הופכות לחשובות מתמיד ואיך תיראה רשת תקשורת שמסוגלת לזהות תקלות ולתקן את עצמה?",
+        "date": "2026-12-03T04:00:00+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/06/BkscC9cTzx/BkscC9cTzx_0_0_1672_941_0_medium.jpg"
+      },
+      {
+        "title": "כולם חשבו שה-AI פיצח את ההצפנה של האינטרנט. ואז הגיעה האמת",
+        "link": "https://www.ynet.co.il/digital/technews/article/skpntf317x",
+        "summary": "אחרי ימים של בהלה בעולם הסייבר ושמועות שאפילו אילון מאסק הדהד, אנת'רופיק חשפה את המחקר שעורר את הסערה: פריצת דרך תיאורטית שאינה מסכנת את מערכות ההצפנה הקיימות. כעת החברה סופגת ביקורת חריפה על התנהלותה, ובמקביל מודיעה על האטת קצב פיתוח מודלי ה-AI שלה",
+        "date": "2026-12-01T11:03:13+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/08/02/Hy3s7OhrGg/Hy3s7OhrGg_1_18_1227_691_0_medium.jpg"
+      },
+      {
+        "title": "\"מפעלי תקיפה\" במקום האקרים: בכיר מיקרוסופט מזהיר מעידן חדש בסייבר",
+        "link": "https://www.ynet.co.il/digital/technology/article/s1tfklujmx",
+        "summary": "מאז כניסתם של מודלי AI מתקדמים לזירת הסייבר, מספר הדיווחים על חולשות אבטחה זינק, והאקרים מסוגלים לייצר כלי תקיפה ייעודיים במהירות ובעלות נמוכה. בריאיון מיוחד ל-ynet מסביר דיוויד ווסטון, מבכירי מערך האבטחה של מיקרוסופט, כיצד אפשר להפנות את אותה הטכנולוגיה נגד התוקפים, והאם מומחי הסייבר האנושיים עדיין נחוצים",
+        "date": "2026-11-28T13:20:35+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/H1ihOBF1Xx/H1ihOBF1Xx_0_221_1600_901_0_medium.jpg"
+      }
+    ],
+    "scraped_at": "2026-12-08T13:50:38.062108+00:00",
+    "error": null
   },
   "TheMarker טכנולוגיה": {
     "url": "https://www.themarker.com/cmlink/1.4658981",
     "category": "חדשות טכנולוגיה",
     "items": [],
-    "scraped_at": "2026-12-07T12:27:28.396032+00:00",
+    "scraped_at": "2026-12-08T13:50:34.140438+00:00",
+    "error": null
+  },
+  "גיקטיים — מגזר ציבורי": {
+    "url": "https://www.geektime.co.il/feed/",
+    "category": "מחשוב וממשל",
+    "items": [
+      {
+        "title": "בואו לפגוש את הישראלים שאחראים על הפיתוחים החשובים ביותר של מיקרוסופט",
+        "link": "https://www.geektime.co.il/after-ignite-il-2026/",
+        "summary": "הנה משהו שלא ידעתם: כמה מההכרזות המרכזיות בכנס Ignite האחרון של מיקרוסופט נבנו בישראל: Microsoft IQ, שמעניקה לסוכני AI את ההקשר הארגוני; Perception, מערכת אבטחת סייבר מבוססת סוכני AI; והיכולות החדשות בענן הריבוני, שמאפשרות להריץ מודלי AI וסוכנים גם בלי חיבור לאינטרנט. כולן פותחו במרכז המחקר והפיתוח של מיקרוסופט בישראל, יחד עם צוותי החברה בעולם. [&#8230;] The post בואו לפגוש את הישראלים שאחראים על ",
+        "date": "2026-12-08T12:59:02+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/dreamstime_m_444045866-1024x682.jpg"
+      },
+      {
+        "title": "מהסדנה החדשה של AWS תצאו עם MVP של סוכן המבוסס על הדאטה שלכם",
+        "link": "https://www.geektime.co.il/build-smarter-ai-agents-with-your-data-workshop-22122026/",
+        "summary": "ארגונים רבים גילו בשנה האחרונה מכשול מרכזי בדרך לפרודקשן: הפער בין דמו מוצלח של סוכן AI לבין מערכת שבאמת מחוברת לדאטה העסקי, ופועלת בצורה מאובטחת. זאת כבר לא אפשרות תיאורטית, אלא דרישה עסקית מיידית למערכת סוכנים שמבינה את ההקשר הארגוני, משתמשת בכלים מותאמים אישית ושומרת על חיבוריות מאובטחת. כדי לגשר על הפער הזה, חברת Commit [&#8230;] The post מהסדנה החדשה של AWS תצאו עם MVP של סוכן המבוסס על הדאטה",
+        "date": "2026-12-08T09:38:02+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2025-11-18-at-10.10.03-1024x461.jpeg"
+      },
+      {
+        "title": "חצי שנה אחרי שנחשף: A Security רוכש סטארטאפ ישראלי",
+        "link": "https://www.geektime.co.il/a-security-acquires-kritt-ai-vulnerability-research/",
+        "summary": "חברת הסייבר הישראלית A Security, שיצאה מ-Stealth רק ביוני האחרון, מודיעה על רכישת Kritt. סכום העסקה לא פורסם רשמית, אך מוערך במיליוני דולרים בודדים במזומן ובמניות בעסקת acquihire. הטכנולוגיה של Kritt נועדה לפתור בעיה מוכרת בעולמות אבטחת המידע: כלי AI יודעים למצוא המון חולשות בקוד מקור ובקוד בינארי, אבל מציפים את צוותי האבטחה ב-False positives, [&#8230;] The post חצי שנה אחרי שנחשף: A Security רוכש",
+        "date": "2026-12-08T09:12:23+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1024x592.jpg"
+      },
+      {
+        "title": "האם הסטארטאפ הישראלי הזה ירוויח ממשבר ההצפנה שמפחיד את העולם?",
+        "link": "https://www.geektime.co.il/qiz-security-raises-19m-series-a/",
+        "summary": "האזהרות של ה-NSA, OpenAI ומערך הסייבר הלאומי השבוע הבהירו דבר אחד: שיטות ההצפנה שמגינות על האינטרנט נמצאות על זמן שאול. אבל בזמן שארגונים נכנסים לפאניקה ומנסים להבין מאיפה בכלל מתחילים לעדכן מערכות, סטארטאפ ישראלי שהוקם על ידי יזמים סדרתיים חושף גיוס של 19 מיליון דולר &#8211; ומסביר כיצד ניתן להיערך לתקופה המאתגרת הזו כבר עכשיו. [&#8230;] The post האם הסטארטאפ הישראלי הזה ירוויח ממשבר ההצפנה שמפחי",
+        "date": "2026-12-07T13:05:34+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/dreamstime_l_238478766-1024x671.jpg"
+      },
+      {
+        "title": "גיוס ענק 4 חודשים מההקמה: Kora גורמת לקרנות ולבכירי הסייבר לפתוח את הארנק",
+        "link": "https://www.geektime.co.il/kora-security-raises-20m-seed-ai-cybersecurity-agents/",
+        "summary": "להרים היום דמו לא רע בכלל של אייג'נט AI לסקיוריטי לוקח כמה שעות וקצת קפה. הבעיה מתחילה כשצריך להכניס אותו לפרודקשן בארגון גדול, לחבר אותו למערכות הקיימות ולוודא שהוא לא קורס בעדכון הראשון. על הפער הזה רוצה לענות הסטארטאפ הישראלי Kora Security, שנחשף היום (ב') עם גיוס Seed של 20 מיליון דולר, ארבעה חודשים בלבד [&#8230;] The post גיוס ענק 4 חודשים מההקמה: Kora גורמת לקרנות ולבכירי הסייבר לפתוח את האר",
+        "date": "2026-12-07T13:00:00+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/KORA-1024x678.jpeg"
+      },
+      {
+        "title": "חוות שרתים על השולחן: כך הופכים ארבעה מחשבי Mac לתשתית AI",
+        "link": "https://www.geektime.co.il/mac-studio-cluster-local-ai-infrastructure/",
+        "summary": "מאת עומר ניניו ארבעה מחשבים קומפקטיים על השולחן במשרד, כמה כבלים ביניהם &#8211; וזהו, יש לכם תשתית AI ארגונית. בלי להקים חדר שרתים, בלי לשלוח כל פיסת קוד לענן (ולשבור את הראש על אבטחה מורכבת) ובלי לחשוש מחשבונית שמנה בסוף החודש. נשמע קצת כמו פנטזיה? אז זהו, שזה בדיוק הרעיון מאחורי ה-Mac Studio Cluster. נניח [&#8230;] The post חוות שרתים על השולחן: כך הופכים ארבעה מחשבי Mac לתשתית AI appeared first",
+        "date": "2026-12-06T09:37:41+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/cluster-4-1024x576.jpg"
+      },
+      {
+        "title": "יום הדין של ההצפנה: המצב כל-כך חמור שאנת'רופיק ו-OpenAI מתריעות ביחד שגילו חולשות קריטיות",
+        "link": "https://www.geektime.co.il/anthropic-openai-joined-statement/",
+        "summary": "בשבוע שעבר התפרסמה הודעה משותפת חריגה מאוד, כאשר אנת'רופיק חברה לגוגל, OpenAI, אפל, Cloudflare, אמזון, מיקרוסופט ואורקל, כדי להזהיר את העולם כולו מפני סכנה הנמצאת בדרכה אלינו. עם זאת, ההצהרה הזאת הייתה מאוד מעורפלת. כעת, OpenAI ואנת'רופיק יוצאות בהצהרה משותפת נוספת &#8211; חריגה שוב &#8211; עם קצת יותר מידע, ובישראל כבר מתחילים להיערך למשבר שעומד [&#8230;] The post יום הדין של ההצפנה: המצב כל-כך ח",
+        "date": "2026-12-06T07:56:35+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/OPENAIANTHROPIC-1024x572.jpg"
+      },
+      {
+        "title": "אקזיט: Zenity הישראלית נמכרת ב-900 מיליון דולר",
+        "link": "https://www.geektime.co.il/f5-acquires-zenity-ai-agent-security-900-million/",
+        "summary": "ענקית הסייבר האמריקאית F5 הודיעה היום (ו') שתרכוש את הסטארטאפ הישראלי Zenity ב-900 מיליון דולר בעסקה שכוללת מזומן, מניות, מענקי שימור ורכיבים נוספים. אם אכן זה יהיה הסכום הסופי מדובר יהיה ברכישה הגדולה ביותר שנרשמה אי פעם בתחום אבטחת ה-AI בישראל. זניטי, שהוקמה ב-2021 על ידי בן קליגר ומיכאל ברגורי, מפתחת פלטפורמה לאבטחת סוכני ה-AI [&#8230;] The post אקזיט: Zenity הישראלית נמכרת ב-900 מיליון דולר ap",
+        "date": "2026-12-04T00:17:25+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/08/zenity-crew-1024x576.jpeg"
+      },
+      {
+        "title": "עצרו הכל וקראו את ההצהרה המשותפת של אפל, גוגל, OpenAI, אנת'רופיק ועוד",
+        "link": "https://www.geektime.co.il/big-tech-nsa-urge-post-quantum-cryptography-migration/",
+        "summary": "רק בתחילת השבוע ניסתה אנת'רופיק להרגיע את עולם הטכנולוגיה ולהבהיר כי הגילויים שלה בתחום ההצפנה לא היו מסוכנים, אלא תיאורטיים בלבד &#8211; אחרי החשש ששברה את ההצפנה שעליה נבנה האינטרנט. הלילה (ה') היא פרסמה יחד עם גוגל, OpenAI, אפל, Cloudflare, אמזון, מיקרוסופט ואורקל קריאה חריגה ביותר לשנות את האופן שבו אנחנו מצפינים מידע. הרבה טיזרים, [&#8230;] The post עצרו הכל וקראו את ההצהרה המשותפת של אפל, גו",
+        "date": "2026-12-03T06:49:22+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/sasun-bughdaryan-WUJmdr8pNwk-unsplash-1024x683.jpg"
+      },
+      {
+        "title": "כל ההרצאות מ-Google Cloud AI Day זמינות עכשיו לצפייה בחינם",
+        "link": "https://www.geektime.co.il/google-cloud-ai-day-2026-vod/",
+        "summary": "כנס Google Cloud AI Day Tel Aviv, שהתקיים ממש בחודש שעבר, הוקדש למעבר של ארגונים ומפתחים משלב הניסויים להרצת סוכני AI בסביבת פרודקשן אמיתית. לא הספקתם להגיע, או שהייתם שם אבל בא לכם להשלים הרצאות שפספסתם? רוצים לשתף דמו ספציפי עם הצוות שלכם? עכשיו אתם יכולים לצפות בהרצאות המלאות מתי שנוח לכם וללא עלות. הסשנים [&#8230;] The post כל ההרצאות מ-Google Cloud AI Day זמינות עכשיו לצפייה בחינם appeared fi",
+        "date": "2026-12-01T10:18:53+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-16-at-10.31.40-1024x543.jpeg"
+      },
+      {
+        "title": "סטארטאפ ישראלי שנחשף עכשיו רוצה לחסוך לצוותי הסייבר הרבה זמן",
+        "link": "https://www.geektime.co.il/rival-security-raises-10m-seed/",
+        "summary": "כלי האבטחה שיש לכם בארגון כבר שלח התראה על חולשה. אבל עכשיו מה? לכו תבינו אם היא בכלל מסכנת את הארגון, מי אחראי על הקוד ואיך מתקנים את הבעיה. בדיוק את העבודה הזאת רוצה הסטארטאפ הישראלי Rival להעביר לסוכני ה-AI, והוא נחשף היום (ב') עם גיוס חדש כדי לעשות זאת. \"יש פער עצום בין בניית [&#8230;] The post סטארטאפ ישראלי שנחשף עכשיו רוצה לחסוך לצוותי הסייבר הרבה זמן appeared first on גיקטיים .",
+        "date": "2026-11-30T13:52:08+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/rival-startup-team-1024x683.jpg"
+      },
+      {
+        "title": "דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI",
+        "link": "https://www.geektime.co.il/ai-impact-israeli-tech-jobs-labor-ministry-report/",
+        "summary": "אם אתם עובדים בפיתוח תוכנה, ברשתות או באבטחת מידע, במשרד העבודה מעריכים שה-AI עלול לפגוע משמעותית בביקוש לתפקידים שלכם. אבל זה לא עוצר רק בהייטק הישראלי, וההשפעה עלולה להתרחב הרבה מעבר לכך. פחות משרות פתוחות, וגם השכר עלול להיפגע דוח חדש של משרד העבודה טוען כי כ-290 אלף מתוך 476 אלף המשרות במקצועות ההייטק בישראל [&#8230;] The post דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI ap",
+        "date": "2026-11-29T10:08:40+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/job-interview-startup-tech-1024x767.jpg"
+      },
+      {
+        "title": "דוח ה-AI של שירות התעסוקה: 211% יותר מתכנתים דורשי עבודה",
+        "link": "https://www.geektime.co.il/israeli-employment-service-ai-replaces-software-developers/",
+        "summary": "פעם אמרו שכלי AI לא יחליפו מתכנתים, אלא רק \"יהפכו אותם ליעילים יותר\" או \"יחליפו את מי שלא משתמש ב-AI\". ובכן, דוח חדש שמפרסם היום (ד') שירות התעסוקה מצייר תמונה קצת יותר מורכבת לעובדים בתעשיית ההייטק המקומית. לפי הנתונים, 56% מהשימוש שנבדק ב-Claude במקצוע \"פיתוח התוכנה וניתוח היישומים\" מוגדר כ\"אוטומציה\", כלומר האצלת ביצוע המשימה למערכת, [&#8230;] The post דוח ה-AI של שירות התעסוקה: 211% יותר מתכנתי",
+        "date": "2026-11-25T09:06:53+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/Laptop-Startup-Tech-Unsplash-1024x767.jpg"
+      }
+    ],
+    "scraped_at": "2026-12-08T13:50:37.824785+00:00",
     "error": null
   },
   "YouTube — הדרכות": {
@@ -32,11 +245,74 @@
     "category": "הדרכות",
     "items": [
       {
+        "title": "למה רוב העסקים תקועים עם AI",
+        "link": "https://www.youtube.com/watch?v=MfvazF6yOC8",
+        "summary": "",
+        "date": "2026-12-08T13:50:42.360389+00:00",
+        "image": "https://img.youtube.com/vi/MfvazF6yOC8/mqdefault.jpg"
+      },
+      {
         "title": "מי אנחנו: בני פרבר ודניאל נחמיה",
+        "link": "https://www.youtube.com/watch?v=-Z9DP6eF9kw",
+        "summary": "",
+        "date": "2026-12-08T13:50:42.360387+00:00",
+        "image": "https://img.youtube.com/vi/-Z9DP6eF9kw/mqdefault.jpg"
+      },
+      {
+        "title": "שאלון האבחון: איפה אתם עומדים עם AI?",
+        "link": "https://www.youtube.com/watch?v=BQpnumFXCyo",
+        "summary": "",
+        "date": "2026-12-08T13:50:42.360383+00:00",
+        "image": "https://img.youtube.com/vi/BQpnumFXCyo/mqdefault.jpg"
+      },
+      {
+        "title": "פתיחה: על מה הוובינר ואיך זה יעבוד",
         "link": "https://www.youtube.com/watch?v=JDuRdEEvHlk",
         "summary": "",
-        "date": "2026-12-07T12:27:36.356064+00:00",
+        "date": "2026-12-08T13:50:42.360367+00:00",
         "image": "https://img.youtube.com/vi/JDuRdEEvHlk/mqdefault.jpg"
+      },
+      {
+        "title": "מצב קודקס",
+        "link": "https://www.youtube.com/watch?v=QLsumfMB3Bs",
+        "summary": "",
+        "date": "2026-12-08T13:50:41.613587+00:00",
+        "image": "https://img.youtube.com/vi/QLsumfMB3Bs/mqdefault.jpg"
+      },
+      {
+        "title": "שאלה ותשובה בצ'אט",
+        "link": "https://www.youtube.com/watch?v=rEkdgzS_e4g",
+        "summary": "",
+        "date": "2026-12-08T13:50:41.613585+00:00",
+        "image": "https://img.youtube.com/vi/rEkdgzS_e4g/mqdefault.jpg"
+      },
+      {
+        "title": "העיקרון שמשנה הכל: תיקייה במחשב במקום ענן",
+        "link": "https://www.youtube.com/watch?v=qFFrDVqCAF0",
+        "summary": "",
+        "date": "2026-12-08T13:50:40.861859+00:00",
+        "image": "https://img.youtube.com/vi/qFFrDVqCAF0/mqdefault.jpg"
+      },
+      {
+        "title": "מה זה Codex, ולמה 2026 היא שנת הסוכנים",
+        "link": "https://www.youtube.com/watch?v=MfyyUxBtOS0",
+        "summary": "",
+        "date": "2026-12-08T13:50:40.861855+00:00",
+        "image": "https://img.youtube.com/vi/MfyyUxBtOS0/mqdefault.jpg"
+      },
+      {
+        "title": "לפני שמתחילים: כלי חזק, האחריות שלך",
+        "link": "https://www.youtube.com/watch?v=YsJz00qVyRc",
+        "summary": "",
+        "date": "2026-12-08T13:50:40.861849+00:00",
+        "image": "https://img.youtube.com/vi/YsJz00qVyRc/mqdefault.jpg"
+      },
+      {
+        "title": "פתיחה: למה קורס שלם ביוטיוב, ומה נלמד היום",
+        "link": "https://www.youtube.com/watch?v=Vqhy3VD-34U",
+        "summary": "",
+        "date": "2026-12-08T13:50:40.861834+00:00",
+        "image": "https://img.youtube.com/vi/Vqhy3VD-34U/mqdefault.jpg"
       },
       {
         "title": "שאלון האבחון: איפה אתם עומדים עם AI?",
@@ -74,39 +350,11 @@
         "image": "https://img.youtube.com/vi/kLCwzx-Rev4/mqdefault.jpg"
       },
       {
-        "title": "מה זה Codex, ולמה 2026 היא שנת הסוכנים",
-        "link": "https://www.youtube.com/watch?v=MfyyUxBtOS0",
-        "summary": "",
-        "date": "2026-12-07T12:27:34.969527+00:00",
-        "image": "https://img.youtube.com/vi/MfyyUxBtOS0/mqdefault.jpg"
-      },
-      {
         "title": "איך לא לפספס את הקורס הבא",
         "link": "https://www.youtube.com/watch?v=fwANhfjQt9E",
         "summary": "",
         "date": "2026-12-07T12:27:34.969525+00:00",
         "image": "https://img.youtube.com/vi/fwANhfjQt9E/mqdefault.jpg"
-      },
-      {
-        "title": "לפני שמתחילים: כלי חזק, האחריות שלך",
-        "link": "https://www.youtube.com/watch?v=YsJz00qVyRc",
-        "summary": "",
-        "date": "2026-12-07T12:27:34.969522+00:00",
-        "image": "https://img.youtube.com/vi/YsJz00qVyRc/mqdefault.jpg"
-      },
-      {
-        "title": "פתיחה: למה קורס שלם ביוטיוב, ומה נלמד היום",
-        "link": "https://www.youtube.com/watch?v=Vqhy3VD-34U",
-        "summary": "",
-        "date": "2026-12-07T12:27:34.969504+00:00",
-        "image": "https://img.youtube.com/vi/Vqhy3VD-34U/mqdefault.jpg"
-      },
-      {
-        "title": "חדש: משימות ברקע ב-Gemini",
-        "link": "https://www.youtube.com/watch?v=MfvazF6yOC8",
-        "summary": "",
-        "date": "2026-12-06T11:14:42.106199+00:00",
-        "image": "https://img.youtube.com/vi/MfvazF6yOC8/mqdefault.jpg"
       },
       {
         "title": "סדרת המודלים Gemini 4: Hydrogen, Neon ו-Carbon",
@@ -128,20 +376,6 @@
         "summary": "",
         "date": "2026-12-06T11:14:41.298467+00:00",
         "image": "https://img.youtube.com/vi/CRR5QGpcsgE/mqdefault.jpg"
-      },
-      {
-        "title": "איך לא לפספס את הקורס הבא",
-        "link": "https://www.youtube.com/watch?v=qFFrDVqCAF0",
-        "summary": "",
-        "date": "2026-12-06T11:14:40.573549+00:00",
-        "image": "https://img.youtube.com/vi/qFFrDVqCAF0/mqdefault.jpg"
-      },
-      {
-        "title": "הגדרת סוכן ידנית: שם, תיאור והנחיות (Instructions)",
-        "link": "https://www.youtube.com/watch?v=QLsumfMB3Bs",
-        "summary": "",
-        "date": "2026-12-05T11:23:05.574529+00:00",
-        "image": "https://img.youtube.com/vi/QLsumfMB3Bs/mqdefault.jpg"
       },
       {
         "title": "איך מתחילים? כניסה לממשק ה-GPTs",
@@ -317,64 +551,114 @@
         "summary": "",
         "date": "2026-11-26T11:44:50.809693+00:00",
         "image": "https://img.youtube.com/vi/h1Y0yeHJNyc/mqdefault.jpg"
-      },
-      {
-        "title": "ארבעת השלבים בתהליך עסקי מבוסס AI",
-        "link": "https://www.youtube.com/watch?v=mBuUesZkWiA",
-        "summary": "",
-        "date": "2026-11-24T13:08:33.940608+00:00",
-        "image": "https://img.youtube.com/vi/mBuUesZkWiA/mqdefault.jpg"
-      },
-      {
-        "title": "פתיח: מהם סוכני בינה מלאכותית?",
-        "link": "https://www.youtube.com/watch?v=1pmcbqOO6YM",
-        "summary": "",
-        "date": "2026-11-24T13:08:33.200735+00:00",
-        "image": "https://img.youtube.com/vi/1pmcbqOO6YM/mqdefault.jpg"
-      },
-      {
-        "title": "שיתוף והורדה",
-        "link": "https://www.youtube.com/watch?v=IckwSMn70zg",
-        "summary": "",
-        "date": "2026-11-24T13:08:32.434878+00:00",
-        "image": "https://img.youtube.com/vi/IckwSMn70zg/mqdefault.jpg"
-      },
-      {
-        "title": "יצירת סקיל משלכם",
-        "link": "https://www.youtube.com/watch?v=bSfyhL3BZ3U",
-        "summary": "",
-        "date": "2026-11-24T13:08:32.434876+00:00",
-        "image": "https://img.youtube.com/vi/bSfyhL3BZ3U/mqdefault.jpg"
-      },
-      {
-        "title": "סגנון ואנרגיה",
-        "link": "https://www.youtube.com/watch?v=CMKkX-Dfn7Q",
-        "summary": "",
-        "date": "2026-11-24T13:08:32.434873+00:00",
-        "image": "https://img.youtube.com/vi/CMKkX-Dfn7Q/mqdefault.jpg"
-      },
-      {
-        "title": "מה זה סקילים",
-        "link": "https://www.youtube.com/watch?v=sJPytLUIUOw",
-        "summary": "",
-        "date": "2026-11-24T13:08:32.434870+00:00",
-        "image": "https://img.youtube.com/vi/sJPytLUIUOw/mqdefault.jpg"
-      },
-      {
-        "title": "פתיח",
-        "link": "https://www.youtube.com/watch?v=20fKDMaonng",
-        "summary": "",
-        "date": "2026-11-24T13:08:32.434854+00:00",
-        "image": "https://img.youtube.com/vi/20fKDMaonng/mqdefault.jpg"
       }
     ],
-    "scraped_at": "2026-12-07T12:27:36.356739+00:00",
+    "scraped_at": "2026-12-08T13:50:42.361358+00:00",
+    "error": null
+  },
+  "ynet כללי — מגזר ציבורי": {
+    "url": "http://www.ynet.co.il/Integration/StoryRss2.xml",
+    "category": "מחשוב וממשל",
+    "items": [
+      {
+        "title": "\"מקלדת אל מקלדת\": AI שולב לראשונה בתרגיל הסייבר בבסיס ליד וושינגטון",
+        "link": "https://www.ynet.co.il/news/article/h1kf9q2kxx",
+        "summary": "צה\"ל וצבא ארה\"ב קיימו בפעם ה-11 את תרגיל ה\"סייברדום\" המשותף, שבו לקחו חלק יותר מ-100 מומחי סייבר משני הצבאות. צוותים מעורבים תרגלו הגנה על תשתיות ומערכות אמל\"ח מפני מתקפות אויב, בהשראת \"איומים עכשוויים\". גורם בכיר בצה\"ל: \"יש לנו בהחלט במה להתגאות\"",
+        "date": "2026-12-01T12:26:31+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/BJgsIc73yQe/BJgsIc73yQe_1_70_1601_901_0_medium.jpg"
+      },
+      {
+        "title": "פריצות הדרך והחשש הדרמטי: \"מעבדות AI יושבות על פצצה\" שתגרום לכאוס עולמי",
+        "link": "https://www.ynet.co.il/news/article/bk00zjf001ml",
+        "summary": "לפי הגרדיאן הבריטי, ייתכן שבינה מלאכותית פיצחה בעיות מתמטיות בנות עשרות שנים העומדות בבסיס ההצפנה של בנקים וסוכנויות ממשלתיות. מתמטיקאי מוביל הסביר שייתכן ש\"כולם שומרים על שקט\" בגלל ההשלכות העצומות, אחר הוסיף: \"צריכים להיות מוכנים לכך שמשהו יצוץ פתאום\". עד כמה הסכנה מיידית?",
+        "date": "2026-11-28T08:48:41+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/06/BkscC9cTzx/BkscC9cTzx_0_0_1672_941_0_medium.jpg"
+      },
+      {
+        "title": "חשד למתקפת סייבר סינית על ה-CIA: האקרים חדרו למערכות המודיעין בעזרת AI",
+        "link": "https://www.ynet.co.il/news/article/bjp4qsmkme",
+        "summary": "אחרי הפריצה למאגר המידע של ה-FBI וקריסת רשת התקשורת המסווגת של הסוכנות לביטחון לאומי, \"ניו יורק טיימס\" חושף כי האקרים חדרו למערכת שמשמשת לפחות 3 סוכנויות מודיעין אמריקניות. לפי החשד, הפורצים השתמשו בכלי בינה מלאכותית שפיתח מהנדס סיני ושנקשר לעשרות מתקפות ברחבי העולם. מידע מסווג לא נפגע, אך בוושינגטון גוברת הדאגה בצל רצף התקלות",
+        "date": "2026-11-25T01:06:51+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/25/H1kHG3myQe/H1kHG3myQe_0_0_850_479_0_medium.jpg"
+      }
+    ],
+    "scraped_at": "2026-12-08T13:50:38.140606+00:00",
     "error": null
   },
   "YouTube — סרטונים": {
     "url": "https://www.youtube.com",
     "category": "סרטונים",
     "items": [
+      {
+        "title": "General",
+        "link": "https://www.youtube.com/watch?v=DpRDlP386VY",
+        "summary": "",
+        "date": "2026-12-08T13:50:40.090615+00:00",
+        "image": "https://img.youtube.com/vi/DpRDlP386VY/mqdefault.jpg"
+      },
+      {
+        "title": "Playback",
+        "link": "https://www.youtube.com/watch?v=Twz13lSDot0",
+        "summary": "",
+        "date": "2026-12-08T13:50:40.090613+00:00",
+        "image": "https://img.youtube.com/vi/Twz13lSDot0/mqdefault.jpg"
+      },
+      {
+        "title": "Keyboard shortcuts",
+        "link": "https://www.youtube.com/watch?v=fwANhfjQt9E",
+        "summary": "",
+        "date": "2026-12-08T13:50:40.090610+00:00",
+        "image": "https://img.youtube.com/vi/fwANhfjQt9E/mqdefault.jpg"
+      },
+      {
+        "title": "Search filters",
+        "link": "https://www.youtube.com/watch?v=G0FLdVbrfNQ",
+        "summary": "",
+        "date": "2026-12-08T13:50:40.090593+00:00",
+        "image": "https://img.youtube.com/vi/G0FLdVbrfNQ/mqdefault.jpg"
+      },
+      {
+        "title": "מורה פרטי AI - הסוד ללמידה מהירה",
+        "link": "https://www.youtube.com/watch?v=ultqhPpEaao",
+        "summary": "",
+        "date": "2026-12-08T13:50:39.383392+00:00",
+        "image": "https://img.youtube.com/vi/ultqhPpEaao/mqdefault.jpg"
+      },
+      {
+        "title": "העלאת קבצים - הפיצ׳ר שישנה לכם את החיים",
+        "link": "https://www.youtube.com/watch?v=mYBjJWwmDnA",
+        "summary": "",
+        "date": "2026-12-08T13:50:39.383389+00:00",
+        "image": "https://img.youtube.com/vi/mYBjJWwmDnA/mqdefault.jpg"
+      },
+      {
+        "title": "הטריק הסודי להקלדה חכמה יותר",
+        "link": "https://www.youtube.com/watch?v=uYC44fRSc-o",
+        "summary": "",
+        "date": "2026-12-08T13:50:39.383388+00:00",
+        "image": "https://img.youtube.com/vi/uYC44fRSc-o/mqdefault.jpg"
+      },
+      {
+        "title": "5 דברים מטורפים שרק Gemini יודע לעשות",
+        "link": "https://www.youtube.com/watch?v=CF6C-DwxAhI",
+        "summary": "",
+        "date": "2026-12-08T13:50:39.383386+00:00",
+        "image": "https://img.youtube.com/vi/CF6C-DwxAhI/mqdefault.jpg"
+      },
+      {
+        "title": "התחברות מהירה - 30 שניות וסיימתם",
+        "link": "https://www.youtube.com/watch?v=fWTm_K1w9JQ",
+        "summary": "",
+        "date": "2026-12-08T13:50:39.383383+00:00",
+        "image": "https://img.youtube.com/vi/fWTm_K1w9JQ/mqdefault.jpg"
+      },
+      {
+        "title": "הצ׳אטבוט שמנצח את ChatGPT? (ועוד בחינם!)",
+        "link": "https://www.youtube.com/watch?v=Y32fPtInmyY",
+        "summary": "",
+        "date": "2026-12-08T13:50:39.383366+00:00",
+        "image": "https://img.youtube.com/vi/Y32fPtInmyY/mqdefault.jpg"
+      },
       {
         "title": "מה זה Codex, ולמה 2026 היא שנת הסוכנים",
         "link": "https://www.youtube.com/watch?v=1wqmo0D6XWc",
@@ -397,13 +681,6 @@
         "image": "https://img.youtube.com/vi/4buYIIeBGA8/mqdefault.jpg"
       },
       {
-        "title": "פתיחה: למה קורס שלם ביוטיוב, ומה נלמד היום",
-        "link": "https://www.youtube.com/watch?v=DpRDlP386VY",
-        "summary": "",
-        "date": "2026-12-07T12:27:34.243704+00:00",
-        "image": "https://img.youtube.com/vi/DpRDlP386VY/mqdefault.jpg"
-      },
-      {
         "title": "מורה פרטי AI - הסוד ללמידה מהירה",
         "link": "https://www.youtube.com/watch?v=g2BigYYKJeM",
         "summary": "",
@@ -411,25 +688,11 @@
         "image": "https://img.youtube.com/vi/g2BigYYKJeM/mqdefault.jpg"
       },
       {
-        "title": "העלאת קבצים - הפיצ׳ר שישנה לכם את החיים",
-        "link": "https://www.youtube.com/watch?v=CF6C-DwxAhI",
-        "summary": "",
-        "date": "2026-12-07T12:27:33.604235+00:00",
-        "image": "https://img.youtube.com/vi/CF6C-DwxAhI/mqdefault.jpg"
-      },
-      {
         "title": "הטריק הסודי להקלדה חכמה יותר",
         "link": "https://www.youtube.com/watch?v=imfjHXvCpVI",
         "summary": "",
         "date": "2026-12-07T12:27:33.604233+00:00",
         "image": "https://img.youtube.com/vi/imfjHXvCpVI/mqdefault.jpg"
-      },
-      {
-        "title": "5 דברים מטורפים שרק Gemini יודע לעשות",
-        "link": "https://www.youtube.com/watch?v=uYC44fRSc-o",
-        "summary": "",
-        "date": "2026-12-07T12:27:33.604231+00:00",
-        "image": "https://img.youtube.com/vi/uYC44fRSc-o/mqdefault.jpg"
       },
       {
         "title": "התחברות מהירה - 30 שניות וסיימתם",
@@ -460,20 +723,6 @@
         "image": "https://img.youtube.com/vi/JSBrKCFhnzc/mqdefault.jpg"
       },
       {
-        "title": "Search filters",
-        "link": "https://www.youtube.com/watch?v=G0FLdVbrfNQ",
-        "summary": "",
-        "date": "2026-12-06T11:14:39.861248+00:00",
-        "image": "https://img.youtube.com/vi/G0FLdVbrfNQ/mqdefault.jpg"
-      },
-      {
-        "title": "מורה פרטי AI - הסוד ללמידה מהירה",
-        "link": "https://www.youtube.com/watch?v=ultqhPpEaao",
-        "summary": "",
-        "date": "2026-12-06T11:14:39.275868+00:00",
-        "image": "https://img.youtube.com/vi/ultqhPpEaao/mqdefault.jpg"
-      },
-      {
         "title": "5 דברים מטורפים שרק Gemini יודע לעשות",
         "link": "https://www.youtube.com/watch?v=ObqzF1V1m8I",
         "summary": "",
@@ -493,20 +742,6 @@
         "summary": "",
         "date": "2026-12-05T11:23:04.336844+00:00",
         "image": "https://img.youtube.com/vi/PyG0mV69K34/mqdefault.jpg"
-      },
-      {
-        "title": "איך לא לפספס את הקורס הבא",
-        "link": "https://www.youtube.com/watch?v=Twz13lSDot0",
-        "summary": "",
-        "date": "2026-12-05T11:23:04.336842+00:00",
-        "image": "https://img.youtube.com/vi/Twz13lSDot0/mqdefault.jpg"
-      },
-      {
-        "title": "לפני שמתחילים: כלי חזק, האחריות שלך",
-        "link": "https://www.youtube.com/watch?v=fwANhfjQt9E",
-        "summary": "",
-        "date": "2026-12-05T11:23:04.336839+00:00",
-        "image": "https://img.youtube.com/vi/fwANhfjQt9E/mqdefault.jpg"
       },
       {
         "title": "העלאת קבצים - הפיצ׳ר שישנה לכם את החיים",
@@ -654,33 +889,61 @@
         "summary": "",
         "date": "2026-11-25T11:56:35.421597+00:00",
         "image": "https://img.youtube.com/vi/yfPjacI9K5o/mqdefault.jpg"
-      },
-      {
-        "title": "הטריק הסודי להקלדה חכמה יותר",
-        "link": "https://www.youtube.com/watch?v=XpPssJwqEvs",
-        "summary": "",
-        "date": "2026-11-24T13:08:31.154510+00:00",
-        "image": "https://img.youtube.com/vi/XpPssJwqEvs/mqdefault.jpg"
       }
     ],
-    "scraped_at": "2026-12-07T12:27:34.244112+00:00",
+    "scraped_at": "2026-12-08T13:50:40.091158+00:00",
     "error": null
+  },
+  "ספארקס — בינה מלאכותית": {
+    "url": "https://sparks.news/feed/",
+    "category": "AI ישראל",
+    "items": [],
+    "scraped_at": "2026-12-08T13:50:35.152816+00:00",
+    "error": null
+  },
+  "כלכליסט — מגזר ציבורי": {
+    "url": "https://www.calcalist.co.il/rss/AjaxPage,1342,L-CalculistRssList,00.xml",
+    "category": "מחשוב וממשל",
+    "items": [],
+    "scraped_at": "2026-12-08T13:50:37.983669+00:00",
+    "error": "HTTP Status 404"
   },
   "קמפוס GOV": {
     "url": "https://campus.gov.il",
     "category": "קמפוס GOV",
     "items": [],
-    "scraped_at": "2026-12-07T12:27:32.851662+00:00",
+    "scraped_at": "2026-12-08T13:50:38.480070+00:00",
     "error": null
+  },
+  "הארץ טכנולוגיה": {
+    "url": "https://www.haaretz.co.il/srv/haaretz-main-rss",
+    "category": "חדשות טכנולוגיה",
+    "items": [],
+    "scraped_at": "2026-12-08T13:50:35.071760+00:00",
+    "error": "HTTP Status 404"
   },
   "ynet טכנולוגיה": {
     "url": "http://www.ynet.co.il/Integration/StoryRss544.xml",
     "category": "חדשות טכנולוגיה",
     "items": [
       {
+        "title": "כך הפכו צ'אטבוטי ה-AI לחלק ממאגר הנשק של הטרור האיסלמי",
+        "link": "https://www.ynet.co.il/digital/technews/article/rjiyddsxxg",
+        "summary": "מחקר של אוניברסיטת קיימברידג' ודו\"ח של מבקר המדינה האמריקני חושפים כי בוקו חראם, החות'ים וקבוצות נוספות עקפו מנגנוני בטיחות והפעילו מודלי שפה מתקדמים לייצור אמל\"ח, תכנון פיגועים והפעלת ציוד צבאי – בזמן שהפיקוח נותר מאחור",
+        "date": "2026-12-08T11:33:46+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2014/10/02/5620005/5620005_0_0_1000_563_0_medium.jpg"
+      },
+      {
+        "title": "בלי יד אדם: ה-AI נכנס לתא הטייס בארה\"ב",
+        "link": "https://www.ynet.co.il/digital/technews/article/bkteqbvlqx",
+        "summary": "אם הבינה המלאכותית כבר מסיעה מכוניות ללא נהג — למה שלא תטיס מטוסי נוסעים ללא טייס ותנהל את התעבורה בשחקים? באירופה עדיין מסתייגים, אבל בארה\"ב החלו טיסות הניסוי, וה־AI כבר משתלבת בעבודת בקרי התעופה. המתנגדים מזהירים: מתכון בטוח לאסון",
+        "date": "2026-12-07T14:46:48+00:00",
+        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/07/SyeeXS4eQe/SyeeXS4eQe_177_0_2811_1583_0_medium.jpg"
+      },
+      {
         "title": "ה-NSA שוקלת הגבלות חסרות תקדים על מחקר מבוסס AI",
         "link": "https://www.ynet.co.il/digital/technews/article/bj11vvf4xqx",
-        "summary": "בעקבות חולשות שאיתרו OpenAI ואנתרופיק במנגנוני הצפנה, הסוכנות לביטחון לאומי בוחנת דרישת סיווג ביטחוני לחוקרים וקבלת גישה ראשונית לממצאים. בתעשייה מזהירים מפגיעה בתחרותיות מול מעבדות בסין",
+        "summary": "בעקבות חולשות שאיתרו OpenAI ואנתרופיק במנגנוני הצפנה, הסוכנות לביטחון לאומי בוחנת דרישת סיווג ביטחוני לחוקרים וקבלת גישה ראשונית לממצאים. בתעשייה מזהירים מפגיעה בתחרותיות מול מעבדות בסין.",
         "date": "2026-12-07T11:25:50+00:00",
         "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2019/05/30/9278046/9278046_1_238_4500_2534_0_medium.jpg"
       },
@@ -802,292 +1065,71 @@
         "summary": "המערכת, שזכתה לשם \"מעיין החוכמה\" ופותחה באוניברסיטת קים איל סונג, הוצגה בתערוכת טכנולוגיה בפיונגיאנג. הממשק מזכיר את ChatGPT, המנוע מבוסס ככל הנראה על מודלים פתוחים מערביים או סיניים – והמשתמשים מוזהרים לבל ישאלו שאלות בעלות \"תוכן חברתי-פוליטי\"",
         "date": "2026-11-25T12:15:19+00:00",
         "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/02/B1Rg11mLTze/B1Rg11mLTze_0_0_3000_1689_0_medium.jpg"
-      },
-      {
-        "title": "הולנד מזהירה מפני \"משקפי סוטים\": \"לצילום בציבור אין כמעט הצדקה\"",
-        "link": "https://www.ynet.co.il/digital/technews/article/ryjdk11q1xx",
-        "summary": "הרשות ההולנדית להגנת נתונים קוראת לציבור להימנע מרכישת משקפיים חכמים מבוססי בינה מלאכותית עם מצלמה, לאחר שבדיקות העלו שגיאות בטיחות מסוכנות, פגיעה קשה בפרטיות עוברי אורח ושימוש לרעה להטרדות",
-        "date": "2026-11-24T13:05:04+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/09/18/HkSnrjBtixl/HkSnrjBtixl_0_0_1600_901_0_medium.jpg"
-      },
-      {
-        "title": "מנכ\"ל ענקית התרופות מצנן את ההתלהבות: \"AI לא ירפא סרטן תוך עשור\"",
-        "link": "https://www.ynet.co.il/digital/technews/article/hyvbheq17g",
-        "summary": "בעוד שבכירי עמק הסיליקון מבטיחים פריצות דרך רפואיות בזק בעזרת מודלי שפה ובינה מלאכותית, ואס נאראסימהן – העומד בראש ענקית התרופות השוויצרית נוברטיס וחבר בדירקטוריון אנתרופיק – מציג תמונת מצב מפוכחת בהרבה: \"אנחנו מבינים רק כ-5% ממה שקורה בגוף האדם\"",
-        "date": "2026-11-24T12:41:44+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/24/rJQaTYz5Me/rJQaTYz5Me_0_0_1000_567_0_medium.jpg"
-      },
-      {
-        "title": "בלי מסך, עם כפתור הקלטה: Nothing תחשוף מכשיר AI ראשון",
-        "link": "https://www.ynet.co.il/digital/technews/article/sjenw2bkme",
-        "summary": "מנכ\"ל החברה הבריטית, קארל פיי, אישר כי הגאדג'ט החדש יגיע למדפים עוד החודש. בניגוד לניסיונות הכושלים בעמק הסיליקון להחליף את הסמארטפון, ב-Nothing מכוונים לכלי עבודה ייעודי שנועד לגשר על \"פער הקונטקסט\" של ה-AI",
-        "date": "2026-11-23T13:06:14+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/23/BkTZKhby7g/BkTZKhby7g_1_0_1200_675_0_medium.jpg"
       }
     ],
-    "scraped_at": "2026-12-07T12:27:29.194359+00:00",
+    "scraped_at": "2026-12-08T13:50:34.794564+00:00",
     "error": null
-  },
-  "וואלה טק": {
-    "url": "https://rss.walla.co.il/feed/22",
-    "category": "חדשות טכנולוגיה",
-    "items": [
-      {
-        "title": "הפדרציות היהודיות בצפון אמריקה בירכו את איזנקוט על הכרזתו",
-        "link": "https://www.walla.co.il/news/breaking-news/383964853",
-        "summary": "הפדרציות היהודיות בצפון אמריקה בירכו הלילה (שני) את יו\"ר ישר גדי איזנקוט ואת שותפיו לקואליציה על הודעתם כי בכוונתם להקים ממשלה חדשה. בארגון אמרו כי אם הכנסת תאשר את הממשלה המוצעת, הם יפעלו עמה לחיזוק מדינת ישראל ולהעמקת הקשרים בינה לבין הקהילה היהודית בצפון אמריקה.",
-        "date": "2026-12-06T23:12:14+00:00",
-        "image": null
-      },
-      {
-        "title": "שר ההגנה האמריקני דורש תקציב צבאי של 1.5 טריליון דולר",
-        "link": "https://www.walla.co.il/news/breaking-news/383964694",
-        "summary": "שר ההגנה האמריקני פיט הגסת' קרא הלילה (ראשון) לקונגרס לאשר את בקשת הנשיא דונלד טראמפ לתקציב צבאי בסך 1.5 טריליון דולר. לדבריו, מדובר בסכום המינימלי הנדרש להגדלת מלאי התחמושת, פיתוח כטב\"מים, בניית ספינות והשקעה בבינה מלאכותית, על רקע המלחמה באיראן ועימותים נוספים. לפי דיווח רויטרס, המלחמה באיראן הביאה לדלדול מלאי המיירטים והטילים של צבא ארצות הברית.",
-        "date": "2026-12-06T00:44:20+00:00",
-        "image": null
-      },
-      {
-        "title": "דיווח: מטוס ה-F-16 שהופל במצר הורמוז נפגע ככל הנראה מאש ידידותית",
-        "link": "https://www.walla.co.il/news/breaking-news/383964662",
-        "summary": "מגזין Air &amp; Space Forces של איגוד חיל האוויר האמריקני דיווח היום (שבת), מפי גורמים המכירים את התחקיר האמריקני הראשוני, כי מטוס ה-F-16 שהופל אמש במצר הורמוז נפגע ככל הנראה מירי של מטוס קרב אמריקני אחר. הדיווח מחזק את הגרסה האיראנית, שתיארה את ההתרסקות כ״התאבדות אמריקנית בשמי הורמוז״. נסיבות ההתרסקות טרם נקבעו באופן חד-משמעי.",
-        "date": "2026-12-05T17:14:50+00:00",
-        "image": null
-      },
-      {
-        "title": "דיווח: האקרים הקשורים לסין חשודים בפריצה לרשתות של ה-CIA וה-FBI",
-        "link": "https://www.walla.co.il/news/breaking-news/383964588",
-        "summary": "בכירים אמריקנים מעריכים כי האקרים הקשורים לסין עומדים ככל הנראה מאחורי כמה פריצות שאירעו לאחרונה למערכות מחשוב של ממשלת ארצות הברית, בהן רשתות רגישות המשמשות את ה-CIA וה-FBI. כך דיווח הניו יורק טיימס. לפי הבכירים, התוקפים השתמשו בכלי פריצה מתקדם המבוסס על בינה מלאכותית.",
-        "date": "2026-12-04T22:39:35+00:00",
-        "image": null
-      },
-      {
-        "title": "ראשי גוש השינוי צפויים להיפגש הערב ב-21:00",
-        "link": "https://www.walla.co.il/news/breaking-news/383964026",
-        "summary": "ראשי גוש השינוי ייפגשו הערב (שלישי) בשעה 21:00, כאשר ראשי המפלגות צפויים לתאם מהלכים לקראת הרכבת ממשלה חדשה. הפגישה מגיעה על רקע הודעת מפלגת ישר כי הושגו הבנות בינה לבין מפלגת ביחד של נפתלי בנט בנוגע להסכם קואליציוני.",
-        "date": "2026-12-01T15:12:04+00:00",
-        "image": null
-      },
-      {
-        "title": "שיתף את הבינה המלאכותית בכוונה לרצוח את אשתו: כתב אישום נגד תושב קצרין",
-        "link": "https://www.walla.co.il/news/breaking-news/383963736",
-        "summary": "כתב אישום הוגש אתמול (ראשון) נגד תושב קצרין בן 41, שלפי המשטרה שיתף אפליקציית בינה מלאכותית בכוונתו לרצוח את אשתו על רקע סכסוך בין השניים. בעקבות קבלת המידע פתחה המשטרה בחקירה ועצרה את החשוד. בחיפוש בביתו נתפסו מכשירי מדיה ואקדח שהחזיק ברישיון. אשתו מסרה בעדותה כי בעלה איים לרצוח אותה. על פי ממצאי החקירה, החשוד שלח לאפליקציה הודעות שבהן איים להרוג את אשתו ואף ביקש ממנה למחוק את השיחה ביניהם. מעצרו",
-        "date": "2026-11-30T07:12:29+00:00",
-        "image": null
-      },
-      {
-        "title": "מאפרת מוכרת נעצרה בחשד למעורבות בירי ובהשלכת רימון ביפו",
-        "link": "https://www.walla.co.il/news/breaking-news/383963528",
-        "summary": "מאפרת מוכרת בשנות ה-30 לחייה, תושבת בת ים, תובא הבוקר (ראשון) לדיון בהארכת מעצרה בחשד למעורבות בירי ובהשלכת רימון הלם ביפו. לוואלה נודע כי ברקע לאירוע עומד סכסוך גירושין בינה לבין בעלה לשעבר. באירוע לא היו נפגעים.",
-        "date": "2026-11-29T06:53:32+00:00",
-        "image": null
-      }
-    ],
-    "scraped_at": "2026-12-07T12:27:29.102411+00:00",
-    "error": null
-  },
-  "ספארקס — בינה מלאכותית": {
-    "url": "https://sparks.news/feed/",
-    "category": "AI ישראל",
-    "items": [],
-    "scraped_at": "2026-12-07T12:27:29.569900+00:00",
-    "error": null
-  },
-  "ynet טכנולוגיה — מגזר ציבורי": {
-    "url": "http://www.ynet.co.il/Integration/StoryRss544.xml",
-    "category": "מחשוב וממשל",
-    "items": [
-      {
-        "title": "מרוץ נגד השעון: ה-AI חשף חולשות בהצפנה, ישראל מאיצה את ההיערכות",
-        "link": "https://www.ynet.co.il/digital/technews/article/s1scvjzxxg",
-        "summary": "חולשות בשיטות ההצפנה הקיימות, שהתגלו באמצעות מודלים מתקדמים של OpenAI ואנת'רופיק, מעוררות דאגה בקרב גופי הביטחון וענקיות הטכנולוגיה בעולם. אף שלא מדובר באיום מיידי, החשש מפני פיצוח עתידי של מידע רגיש שכבר נאסף בידי גורמים עוינים מוביל גם את מערך הסייבר הלאומי להאיץ את היערכות המשק הישראלי",
-        "date": "2026-12-06T09:40:58+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/06/H1UQ6ofgmg/H1UQ6ofgmg_0_0_1365_768_0_medium.jpg"
-      },
-      {
-        "title": "חשש בארה\"ב: האקרים סינים עלולים לגנוב את הטכנולוגיה שמאחורי ChatGPT וקלוד",
-        "link": "https://www.ynet.co.il/digital/technews/article/b1pvzsfxml",
-        "summary": "הערכות אבטחה חושפות כי OpenAI ואנת'רופיק אינן מוגנות מספיק מפני מתקפות סייבר מתוחכמות בחסות מדינות. גניבת המודלים שלהן עלולה לאפשר לגורמים עוינים לנצל את יכולותיהם ללא פיקוח ותוך עקיפת מנגנוני בטיחות. אלא שחיזוק האבטחה עלול לגבות מהחברות מחיר כבד",
-        "date": "2026-12-06T09:00:14+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/03/04/SkDFL2Bt11x/SkDFL2Bt11x_0_0_1137_637_0_medium.jpg"
-      },
-      {
-        "title": "לא רק טילים וכטב\"מים: איראן משדרגת את נשק הסייבר שלה באמצעות AI",
-        "link": "https://www.ynet.co.il/digital/technews/article/ryngrn0k7l",
-        "summary": "האקרים המזוהים עם משמרות המהפכה משלבים בינה מלאכותית ישירות במערך מתקפות הסייבר שלהם, וחוקרים חוששים כי הדבר יקל עליהם לפגוע בתשתיות חיוניות במערב. ניסוי שערכה חברת הסייבר הישראלית קלארוטי ממחיש את גודל האיום: באמצעות AI הצליחו החוקרים לשחזר בתוך 28 דקות בלבד עבודה מחקרית שנמשכה כחצי שנה",
-        "date": "2026-12-03T10:59:24+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2021/11/08/rkv48uUwt/rkv48uUwt_0_0_850_479_0_medium.jpg"
-      },
-      {
-        "title": "ה-AI מאיים על ההצפנה של האינטרנט: ארה\"ב יוצאת באזהרה חריגה",
-        "link": "https://www.ynet.co.il/digital/technews/article/skkgtjc1mx",
-        "summary": "גופי הסייבר והמודיעין של ארה\"ב מזהירים כי פריצות דרך מתמטיות שהתגלו באמצעות בינה מלאכותית עלולות להחליש את מנגנוני ההצפנה המגינים על המידע שלנו. אף שהאיום אינו מיידי, ענקיות הטק מצטרפות לקריאת הממשל להאיץ את המעבר לתקני אבטחה המותאמים לעידן המחשוב הקוונטי",
-        "date": "2026-12-03T08:57:58+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/14/rygk611RBKfe/rygk611RBKfe_0_0_850_479_0_medium.jpg"
-      },
-      {
-        "title": "כשהבינה המלאכותית דוהרת קדימה, מהו התפקיד של חברות התקשורת?",
-        "link": "https://www.ynet.co.il/digital/article/gki9qr73u",
-        "summary": "ה-AI משנה את הכלכלה הדיגיטלית ומגדילה את הדרישות מתשתיות האינטרנט, החשמל ומרכזי הנתונים. מדוע תשתיות מקומיות הופכות לחשובות מתמיד ואיך תיראה רשת תקשורת שמסוגלת לזהות תקלות ולתקן את עצמה?",
-        "date": "2026-12-03T04:00:00+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/06/BkscC9cTzx/BkscC9cTzx_0_0_1672_941_0_medium.jpg"
-      },
-      {
-        "title": "כולם חשבו שה-AI פיצח את ההצפנה של האינטרנט. ואז הגיעה האמת",
-        "link": "https://www.ynet.co.il/digital/technews/article/skpntf317x",
-        "summary": "אחרי ימים של בהלה בעולם הסייבר ושמועות שאפילו אילון מאסק הדהד, אנת'רופיק חשפה את המחקר שעורר את הסערה: פריצת דרך תיאורטית שאינה מסכנת את מערכות ההצפנה הקיימות. כעת החברה סופגת ביקורת חריפה על התנהלותה, ובמקביל מודיעה על האטת קצב פיתוח מודלי ה-AI שלה",
-        "date": "2026-12-01T11:03:13+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/08/02/Hy3s7OhrGg/Hy3s7OhrGg_1_18_1227_691_0_medium.jpg"
-      },
-      {
-        "title": "\"מפעלי תקיפה\" במקום האקרים: בכיר מיקרוסופט מזהיר מעידן חדש בסייבר",
-        "link": "https://www.ynet.co.il/digital/technology/article/s1tfklujmx",
-        "summary": "מאז כניסתם של מודלי AI מתקדמים לזירת הסייבר, מספר הדיווחים על חולשות אבטחה זינק, והאקרים מסוגלים לייצר כלי תקיפה ייעודיים במהירות ובעלות נמוכה. בריאיון מיוחד ל-ynet מסביר דיוויד ווסטון, מבכירי מערך האבטחה של מיקרוסופט, כיצד אפשר להפנות את אותה הטכנולוגיה נגד התוקפים, והאם מומחי הסייבר האנושיים עדיין נחוצים",
-        "date": "2026-11-28T13:20:35+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/H1ihOBF1Xx/H1ihOBF1Xx_0_221_1600_901_0_medium.jpg"
-      },
-      {
-        "title": "הולנד מזהירה מפני \"משקפי סוטים\": \"לצילום בציבור אין כמעט הצדקה\"",
-        "link": "https://www.ynet.co.il/digital/technews/article/ryjdk11q1xx",
-        "summary": "הרשות ההולנדית להגנת נתונים קוראת לציבור להימנע מרכישת משקפיים חכמים מבוססי בינה מלאכותית עם מצלמה, לאחר שבדיקות העלו שגיאות בטיחות מסוכנות, פגיעה קשה בפרטיות עוברי אורח ושימוש לרעה להטרדות",
-        "date": "2026-11-24T13:05:04+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/09/18/HkSnrjBtixl/HkSnrjBtixl_0_0_1600_901_0_medium.jpg"
-      }
-    ],
-    "scraped_at": "2026-12-07T12:27:32.518074+00:00",
-    "error": null
-  },
-  "גיקטיים — מגזר ציבורי": {
-    "url": "https://www.geektime.co.il/feed/",
-    "category": "מחשוב וממשל",
-    "items": [
-      {
-        "title": "חוות שרתים על השולחן: כך הופכים ארבעה מחשבי Mac לתשתית AI",
-        "link": "https://www.geektime.co.il/mac-studio-cluster-local-ai-infrastructure/",
-        "summary": "מאת עומר ניניו ארבעה מחשבים קומפקטיים על השולחן במשרד, כמה כבלים ביניהם &#8211; וזהו, יש לכם תשתית AI ארגונית. בלי להקים חדר שרתים, בלי לשלוח כל פיסת קוד לענן (ולשבור את הראש על אבטחה מורכבת) ובלי לחשוש מחשבונית שמנה בסוף החודש. נשמע קצת כמו פנטזיה? אז זהו, שזה בדיוק הרעיון מאחורי ה-Mac Studio Cluster. נניח [&#8230;] The post חוות שרתים על השולחן: כך הופכים ארבעה מחשבי Mac לתשתית AI appeared first",
-        "date": "2026-12-06T09:37:41+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/cluster-4-1024x576.jpg"
-      },
-      {
-        "title": "יום הדין של ההצפנה: המצב כל-כך חמור שאנת'רופיק ו-OpenAI מתריעות ביחד שגילו חולשות קריטיות",
-        "link": "https://www.geektime.co.il/anthropic-openai-joined-statement/",
-        "summary": "בשבוע שעבר התפרסמה הודעה משותפת חריגה מאוד, כאשר אנת'רופיק חברה לגוגל, OpenAI, אפל, Cloudflare, אמזון, מיקרוסופט ואורקל, כדי להזהיר את העולם כולו מפני סכנה הנמצאת בדרכה אלינו. עם זאת, ההצהרה הזאת הייתה מאוד מעורפלת. כעת, OpenAI ואנת'רופיק יוצאות בהצהרה משותפת נוספת &#8211; חריגה שוב &#8211; עם קצת יותר מידע, ובישראל כבר מתחילים להיערך למשבר שעומד [&#8230;] The post יום הדין של ההצפנה: המצב כל-כך ח",
-        "date": "2026-12-06T07:56:35+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/OPENAIANTHROPIC-1024x572.jpg"
-      },
-      {
-        "title": "אקזיט: Zenity הישראלית נמכרת ב-900 מיליון דולר",
-        "link": "https://www.geektime.co.il/f5-acquires-zenity-ai-agent-security-900-million/",
-        "summary": "ענקית הסייבר האמריקאית F5 הודיעה היום (ו') שתרכוש את הסטארטאפ הישראלי Zenity ב-900 מיליון דולר בעסקה שכוללת מזומן, מניות, מענקי שימור ורכיבים נוספים. אם אכן זה יהיה הסכום הסופי מדובר יהיה ברכישה הגדולה ביותר שנרשמה אי פעם בתחום אבטחת ה-AI בישראל. זניטי, שהוקמה ב-2021 על ידי בן קליגר ומיכאל ברגורי, מפתחת פלטפורמה לאבטחת סוכני ה-AI [&#8230;] The post אקזיט: Zenity הישראלית נמכרת ב-900 מיליון דולר ap",
-        "date": "2026-12-04T00:17:25+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/08/zenity-crew-1024x576.jpeg"
-      },
-      {
-        "title": "עצרו הכל וקראו את ההצהרה המשותפת של אפל, גוגל, OpenAI, אנת'רופיק ועוד",
-        "link": "https://www.geektime.co.il/big-tech-nsa-urge-post-quantum-cryptography-migration/",
-        "summary": "רק בתחילת השבוע ניסתה אנת'רופיק להרגיע את עולם הטכנולוגיה ולהבהיר כי הגילויים שלה בתחום ההצפנה לא היו מסוכנים, אלא תיאורטיים בלבד &#8211; אחרי החשש ששברה את ההצפנה שעליה נבנה האינטרנט. הלילה (ה') היא פרסמה יחד עם גוגל, OpenAI, אפל, Cloudflare, אמזון, מיקרוסופט ואורקל קריאה חריגה ביותר לשנות את האופן שבו אנחנו מצפינים מידע. הרבה טיזרים, [&#8230;] The post עצרו הכל וקראו את ההצהרה המשותפת של אפל, גו",
-        "date": "2026-12-03T06:49:22+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/sasun-bughdaryan-WUJmdr8pNwk-unsplash-1024x683.jpg"
-      },
-      {
-        "title": "כל ההרצאות מ-Google Cloud AI Day זמינות עכשיו לצפייה בחינם",
-        "link": "https://www.geektime.co.il/google-cloud-ai-day-2026-vod/",
-        "summary": "כנס Google Cloud AI Day Tel Aviv, שהתקיים ממש בחודש שעבר, הוקדש למעבר של ארגונים ומפתחים משלב הניסויים להרצת סוכני AI בסביבת פרודקשן אמיתית. לא הספקתם להגיע, או שהייתם שם אבל בא לכם להשלים הרצאות שפספסתם? רוצים לשתף דמו ספציפי עם הצוות שלכם? עכשיו אתם יכולים לצפות בהרצאות המלאות מתי שנוח לכם וללא עלות. הסשנים [&#8230;] The post כל ההרצאות מ-Google Cloud AI Day זמינות עכשיו לצפייה בחינם appeared fi",
-        "date": "2026-12-01T10:18:53+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-16-at-10.31.40-1024x543.jpeg"
-      },
-      {
-        "title": "סטארטאפ ישראלי שנחשף עכשיו רוצה לחסוך לצוותי הסייבר הרבה זמן",
-        "link": "https://www.geektime.co.il/rival-security-raises-10m-seed/",
-        "summary": "כלי האבטחה שיש לכם בארגון כבר שלח התראה על חולשה. אבל עכשיו מה? לכו תבינו אם היא בכלל מסכנת את הארגון, מי אחראי על הקוד ואיך מתקנים את הבעיה. בדיוק את העבודה הזאת רוצה הסטארטאפ הישראלי Rival להעביר לסוכני ה-AI, והוא נחשף היום (ב') עם גיוס חדש כדי לעשות זאת. \"יש פער עצום בין בניית [&#8230;] The post סטארטאפ ישראלי שנחשף עכשיו רוצה לחסוך לצוותי הסייבר הרבה זמן appeared first on גיקטיים .",
-        "date": "2026-11-30T13:52:08+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/rival-startup-team-1024x683.jpg"
-      },
-      {
-        "title": "דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI",
-        "link": "https://www.geektime.co.il/ai-impact-israeli-tech-jobs-labor-ministry-report/",
-        "summary": "אם אתם עובדים בפיתוח תוכנה, ברשתות או באבטחת מידע, במשרד העבודה מעריכים שה-AI עלול לפגוע משמעותית בביקוש לתפקידים שלכם. אבל זה לא עוצר רק בהייטק הישראלי, וההשפעה עלולה להתרחב הרבה מעבר לכך. פחות משרות פתוחות, וגם השכר עלול להיפגע דוח חדש של משרד העבודה טוען כי כ-290 אלף מתוך 476 אלף המשרות במקצועות ההייטק בישראל [&#8230;] The post דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI ap",
-        "date": "2026-11-29T10:08:40+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/job-interview-startup-tech-1024x767.jpg"
-      },
-      {
-        "title": "דוח ה-AI של שירות התעסוקה: 211% יותר מתכנתים דורשי עבודה",
-        "link": "https://www.geektime.co.il/israeli-employment-service-ai-replaces-software-developers/",
-        "summary": "פעם אמרו שכלי AI לא יחליפו מתכנתים, אלא רק \"יהפכו אותם ליעילים יותר\" או \"יחליפו את מי שלא משתמש ב-AI\". ובכן, דוח חדש שמפרסם היום (ד') שירות התעסוקה מצייר תמונה קצת יותר מורכבת לעובדים בתעשיית ההייטק המקומית. לפי הנתונים, 56% מהשימוש שנבדק ב-Claude במקצוע \"פיתוח התוכנה וניתוח היישומים\" מוגדר כ\"אוטומציה\", כלומר האצלת ביצוע המשימה למערכת, [&#8230;] The post דוח ה-AI של שירות התעסוקה: 211% יותר מתכנתי",
-        "date": "2026-11-25T09:06:53+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/Laptop-Startup-Tech-Unsplash-1024x767.jpg"
-      },
-      {
-        "title": "\"הסוכן הוא רק הצינור\": יוצאי אימפרבה מגייסים 10 מיליון דולר כדי לשמור על סוכני ה-AI שלכם",
-        "link": "https://www.geektime.co.il/dante-security-thinks-ai-agents-are-no-divine-comedy/",
-        "summary": "לא. אף אחד במשרד לא רוצה לשמוע על האייג'נט שבנית שמכין רשימת קניות בסופר ומתאם לך דייטים עם בן או בת הזוג. הבנו את הקטע. אבל אם בניתם כבר סוכנים שמשמשים אתכם במקום העבודה שלכם, זה כבר יותר מעניין. זה כנראה מספיק מעניין כדי שבכירי אימפרבה לשעבר יציעו פלטפורמה שלמה שתשגיח על הסוכנים שלכם, ויגייסו [&#8230;] The post &quot;הסוכן הוא רק הצינור&quot;: יוצאי אימפרבה מגייסים 10 מיליון דולר כדי לשמור על סו",
-        "date": "2026-11-24T13:10:48+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/Dante-employees.-Photo-credit-Victor-Levi-1-1024x684.jpg"
-      },
-      {
-        "title": "גייסו 53 מיליון דולר כדי שהאייג'נטים יפסיקו לנפח לכם את החשבון",
-        "link": "https://www.geektime.co.il/zipher-comes-out-of-stealth-with-autonomous-data-infrastructure/",
-        "summary": "סוכני AI כבר כותבים ומריצים קוד בארגונים בקצב מסחרר, אבל מישהו צריך לנהל את כל עומס המחשוב הזה בלי לשרוף את התקציב. סטארטאפ ישראלי חדש בשם Zipher (זייפר), שנחשף היום (ג') עם גיוס משמעותי, רוצה לתת לסוכנים שלו לנהל את העבודה מאחורי הקלעים &#8211; ולחתוך בעלויות הענן. אותה משימה, חשבון אחר \"ב-Zipher הלקוח מגדיר יעדי [&#8230;] The post גייסו 53 מיליון דולר כדי שהאייג&#039;נטים יפסיקו לנפח לכם את החשב",
-        "date": "2026-11-24T13:00:14+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/zipher-crew-1024x683.jpeg"
-      },
-      {
-        "title": "נפתחה ההרשמה לתוכנית ה-Deep Tech MBA של אוניברסיטת תל אביב",
-        "link": "https://www.geektime.co.il/tau-coller-deep-tech-mba-2027/",
-        "summary": "אם אתם קוראים את זה, כנראה שיש לכם מומחיות טכנולוגית בעולמות הפיתוח והמחקר. אבל האם אתם יודעים להפוך אותה ליכולת לנהל עסק או יחידה עסקית, או להוביל מיזם המתבסס על טכנולוגיה עמוקה? פיתוח טכנולוגיה פורצת דרך הוא רק חלק מהדרך להפוך רעיון לחברה מצליחה. בתחומים כמו AI, סייבר, רובוטיקה, ביוטכנולוגיה, טכנולוגיות רפואיות, אקלים ו-Deep Tech, [&#8230;] The post נפתחה ההרשמה לתוכנית ה-Deep Tech MBA של אוניבר",
-        "date": "2026-11-24T12:07:35+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/dreamstime_m_221457949-1024x576.jpg"
-      },
-      {
-        "title": "ה-CISO של אמזון: \"חסמנו 2,900 צפון-קוריאנים שניסו להתקבל לעבודה\"",
-        "link": "https://www.geektime.co.il/ai-native-cybersecurity-pod-ep1-amazon/",
-        "summary": "מאת שחר פלד \"חסמנו לפחות 2,900 גורמים מצפון-קוריאה שניסו להתקבל לעבודה באמזון\", סיפר סי-ג'יי מוזס, מנהל אבטחת המידע של ענקית האיקומרס ושירותי הענן האמריקאית. \"הם משתמשים ב-AI כדי לבנות זהויות בדויות שנראות אמינות, ולהתקבל לעבודה בחברות כמו שלנו\", הסביר. \"הכסף שהם מקבלים מהעבודה בחברות האלה חוזר לצפון-קוריאה ומממן את הפעילות הצבאית של המשטר. ה-AI מאפשר [&#8230;] The post ה-CISO של אמזון: &quot;חסמנ",
-        "date": "2026-11-24T09:16:34+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/0940_-_Nordkorea_2015_-_Pjongjang_-_Parade_zum_75._JT_der_Arbeiterpartei_22976923725-1024x678.jpg"
-      }
-    ],
-    "scraped_at": "2026-12-07T12:27:32.415889+00:00",
-    "error": null
-  },
-  "ynet כללי — מגזר ציבורי": {
-    "url": "http://www.ynet.co.il/Integration/StoryRss2.xml",
-    "category": "מחשוב וממשל",
-    "items": [
-      {
-        "title": "\"מקלדת אל מקלדת\": AI שולב לראשונה בתרגיל הסייבר בבסיס ליד וושינגטון",
-        "link": "https://www.ynet.co.il/news/article/h1kf9q2kxx",
-        "summary": "צה\"ל וצבא ארה\"ב קיימו בפעם ה-11 את תרגיל ה\"סייברדום\" המשותף, שבו לקחו חלק יותר מ-100 מומחי סייבר משני הצבאות. צוותים מעורבים תרגלו הגנה על תשתיות ומערכות אמל\"ח מפני מתקפות אויב, בהשראת \"איומים עכשוויים\". גורם בכיר בצה\"ל: \"יש לנו בהחלט במה להתגאות\"",
-        "date": "2026-12-01T12:26:31+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/BJgsIc73yQe/BJgsIc73yQe_1_70_1601_901_0_medium.jpg"
-      },
-      {
-        "title": "פריצות הדרך והחשש הדרמטי: \"מעבדות AI יושבות על פצצה\" שתגרום לכאוס עולמי",
-        "link": "https://www.ynet.co.il/news/article/bk00zjf001ml",
-        "summary": "לפי הגרדיאן הבריטי, ייתכן שבינה מלאכותית פיצחה בעיות מתמטיות בנות עשרות שנים העומדות בבסיס ההצפנה של בנקים וסוכנויות ממשלתיות. מתמטיקאי מוביל הסביר שייתכן ש\"כולם שומרים על שקט\" בגלל ההשלכות העצומות, אחר הוסיף: \"צריכים להיות מוכנים לכך שמשהו יצוץ פתאום\". עד כמה הסכנה מיידית?",
-        "date": "2026-11-28T08:48:41+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/06/BkscC9cTzx/BkscC9cTzx_0_0_1672_941_0_medium.jpg"
-      },
-      {
-        "title": "חשד למתקפת סייבר סינית על ה-CIA: האקרים חדרו למערכות המודיעין בעזרת AI",
-        "link": "https://www.ynet.co.il/news/article/bjp4qsmkme",
-        "summary": "אחרי הפריצה למאגר המידע של ה-FBI וקריסת רשת התקשורת המסווגת של הסוכנות לביטחון לאומי, \"ניו יורק טיימס\" חושף כי האקרים חדרו למערכת שמשמשת לפחות 3 סוכנויות מודיעין אמריקניות. לפי החשד, הפורצים השתמשו בכלי בינה מלאכותית שפיתח מהנדס סיני ושנקשר לעשרות מתקפות ברחבי העולם. מידע מסווג לא נפגע, אך בוושינגטון גוברת הדאגה בצל רצף התקלות",
-        "date": "2026-11-25T01:06:51+00:00",
-        "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/25/H1kHG3myQe/H1kHG3myQe_0_0_850_479_0_medium.jpg"
-      }
-    ],
-    "scraped_at": "2026-12-07T12:27:32.564579+00:00",
-    "error": null
-  },
-  "כלכליסט — מגזר ציבורי": {
-    "url": "https://www.calcalist.co.il/rss/AjaxPage,1342,L-CalculistRssList,00.xml",
-    "category": "מחשוב וממשל",
-    "items": [],
-    "scraped_at": "2026-12-07T12:27:32.470436+00:00",
-    "error": "HTTP Status 404"
   },
   "גיקטיים": {
     "url": "https://www.geektime.co.il/feed/",
     "category": "חדשות טכנולוגיה",
     "items": [
+      {
+        "title": "הסטארטאפ הזה גייס 30 מיליון דולר כדי לפתור את הכאוס בבתי החולים",
+        "link": "https://www.geektime.co.il/opmed-raises-30m-series-b/",
+        "summary": "רבים מכירים את התחושה של המתנה אינסופית במסדרון של בית החולים, בזמן שברקע לוח הזמנים של המחלקה קורס בגלל בלת\"מ של הרגע האחרון או עומס צפוי-לא-צפוי. הסטארטאפ הישראלי Opmed.ai מגייס עכשיו 30 מיליון דולר כדי להכניס סוכני AI למרכז העצבים של בתי החולים &#8211; ולנהל את הכאוס בזמן אמת בלי להחליף את המערכות הקיימות. איש [&#8230;] The post הסטארטאפ הזה גייס 30 מיליון דולר כדי לפתור את הכאוס בבתי החולים ap",
+        "date": "2026-12-08T13:00:05+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/Opmed-Team-Credit-David-Garb-1024x486.jpg"
+      },
+      {
+        "title": "בואו לפגוש את הישראלים שאחראים על הפיתוחים החשובים ביותר של מיקרוסופט",
+        "link": "https://www.geektime.co.il/after-ignite-il-2026/",
+        "summary": "הנה משהו שלא ידעתם: כמה מההכרזות המרכזיות בכנס Ignite האחרון של מיקרוסופט נבנו בישראל: Microsoft IQ, שמעניקה לסוכני AI את ההקשר הארגוני; Perception, מערכת אבטחת סייבר מבוססת סוכני AI; והיכולות החדשות בענן הריבוני, שמאפשרות להריץ מודלי AI וסוכנים גם בלי חיבור לאינטרנט. כולן פותחו במרכז המחקר והפיתוח של מיקרוסופט בישראל, יחד עם צוותי החברה בעולם. [&#8230;] The post בואו לפגוש את הישראלים שאחראים על ",
+        "date": "2026-12-08T12:59:02+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/dreamstime_m_444045866-1024x682.jpg"
+      },
+      {
+        "title": "מהסדנה החדשה של AWS תצאו עם MVP של סוכן המבוסס על הדאטה שלכם",
+        "link": "https://www.geektime.co.il/build-smarter-ai-agents-with-your-data-workshop-22122026/",
+        "summary": "ארגונים רבים גילו בשנה האחרונה מכשול מרכזי בדרך לפרודקשן: הפער בין דמו מוצלח של סוכן AI לבין מערכת שבאמת מחוברת לדאטה העסקי, ופועלת בצורה מאובטחת. זאת כבר לא אפשרות תיאורטית, אלא דרישה עסקית מיידית למערכת סוכנים שמבינה את ההקשר הארגוני, משתמשת בכלים מותאמים אישית ושומרת על חיבוריות מאובטחת. כדי לגשר על הפער הזה, חברת Commit [&#8230;] The post מהסדנה החדשה של AWS תצאו עם MVP של סוכן המבוסס על הדאטה",
+        "date": "2026-12-08T09:38:02+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/WhatsApp-Image-2025-11-18-at-10.10.03-1024x461.jpeg"
+      },
+      {
+        "title": "חצי שנה אחרי שנחשף: A Security רוכש סטארטאפ ישראלי",
+        "link": "https://www.geektime.co.il/a-security-acquires-kritt-ai-vulnerability-research/",
+        "summary": "חברת הסייבר הישראלית A Security, שיצאה מ-Stealth רק ביוני האחרון, מודיעה על רכישת Kritt. סכום העסקה לא פורסם רשמית, אך מוערך במיליוני דולרים בודדים במזומן ובמניות בעסקת acquihire. הטכנולוגיה של Kritt נועדה לפתור בעיה מוכרת בעולמות אבטחת המידע: כלי AI יודעים למצוא המון חולשות בקוד מקור ובקוד בינארי, אבל מציפים את צוותי האבטחה ב-False positives, [&#8230;] The post חצי שנה אחרי שנחשף: A Security רוכש",
+        "date": "2026-12-08T09:12:23+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/06/A-Security-1024x592.jpg"
+      },
+      {
+        "title": "4 מיליון דולר מכירות בלי איש מכירות אחד: Apptor AI נחשף ומגייס 7 מיליון דולר",
+        "link": "https://www.geektime.co.il/apptor-ai-raises-7m-seed/",
+        "summary": "כדי לנהל קשרים עם הלקוחות שלהן, חברות מחזיקות היום ערימה של מערכות נפרדות שלא ממש מדברות אחת עם השנייה &#8211; אחת לניהול הדאטה, כלומר CDP, אחת לבנייה של user journeys, אחת לשליחת מיילים והודעות כמו Klaviyo או Braze, ולאחרונה גם תוספי AI לכתיבת טקסטים או מודעות פרסומת. התוצאה היא צוותים ששורפים זמן על הגדרת חוקים [&#8230;] The post 4 מיליון דולר מכירות בלי איש מכירות אחד: Apptor AI נחשף ומגייס 7 מ",
+        "date": "2026-12-08T07:01:47+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/Apptor-Team-Photo-1024x629.jpg"
+      },
+      {
+        "title": "סטארטאפ ישראלי שעוד לא נחשף נמכר עכשיו ב-100 מיליון דולר",
+        "link": "https://www.geektime.co.il/chainalysis-acquires-israeli-startup-gen-labs/",
+        "summary": "חברת Chainalysis, שמפתחת פלטפורמה למעקב אחרי תנועות כספים בבלוקצ'יין ומניעת הונאות, הודיעה היום (ב') על רכישת Gen Labs, סטארטאפ ישראלי שפעל עד עכשיו מתחת לרדאר, ופיתח תשתיות בלוקצ'יין לתשלומים של סוכני AI. סכום העסקה לא פורסם רשמית, אבל לפי הערכות בשוק מדובר בעסקת מניות שעשויה להגיע לשווי של כ-100 מיליון דולר. \"סוכני AI מתחילים להעביר [&#8230;] The post סטארטאפ ישראלי שעוד לא נחשף נמכר עכשיו ב-100",
+        "date": "2026-12-07T14:00:41+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/Gen-Labs-Anat-Kazula-1024x683.jpeg"
+      },
+      {
+        "title": "האם הסטארטאפ הישראלי הזה ירוויח ממשבר ההצפנה שמפחיד את העולם?",
+        "link": "https://www.geektime.co.il/qiz-security-raises-19m-series-a/",
+        "summary": "האזהרות של ה-NSA, OpenAI ומערך הסייבר הלאומי השבוע הבהירו דבר אחד: שיטות ההצפנה שמגינות על האינטרנט נמצאות על זמן שאול. אבל בזמן שארגונים נכנסים לפאניקה ומנסים להבין מאיפה בכלל מתחילים לעדכן מערכות, סטארטאפ ישראלי שהוקם על ידי יזמים סדרתיים חושף גיוס של 19 מיליון דולר &#8211; ומסביר כיצד ניתן להיערך לתקופה המאתגרת הזו כבר עכשיו. [&#8230;] The post האם הסטארטאפ הישראלי הזה ירוויח ממשבר ההצפנה שמפחי",
+        "date": "2026-12-07T13:05:34+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/dreamstime_l_238478766-1024x671.jpg"
+      },
+      {
+        "title": "גיוס ענק 4 חודשים מההקמה: Kora גורמת לקרנות ולבכירי הסייבר לפתוח את הארנק",
+        "link": "https://www.geektime.co.il/kora-security-raises-20m-seed-ai-cybersecurity-agents/",
+        "summary": "להרים היום דמו לא רע בכלל של אייג'נט AI לסקיוריטי לוקח כמה שעות וקצת קפה. הבעיה מתחילה כשצריך להכניס אותו לפרודקשן בארגון גדול, לחבר אותו למערכות הקיימות ולוודא שהוא לא קורס בעדכון הראשון. על הפער הזה רוצה לענות הסטארטאפ הישראלי Kora Security, שנחשף היום (ב') עם גיוס Seed של 20 מיליון דולר, ארבעה חודשים בלבד [&#8230;] The post גיוס ענק 4 חודשים מההקמה: Kora גורמת לקרנות ולבכירי הסייבר לפתוח את האר",
+        "date": "2026-12-07T13:00:00+00:00",
+        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/KORA-1024x678.jpeg"
+      },
       {
         "title": "חוות שרתים על השולחן: כך הופכים ארבעה מחשבי Mac לתשתית AI",
         "link": "https://www.geektime.co.il/mac-studio-cluster-local-ai-infrastructure/",
@@ -1297,37 +1339,9 @@
         "summary": "ראיתם ביוטיוב את תקציר המשחק של דני אבדיה מהלילה, כשהוא ניצח את לברון ג'יימס? מעולה. כי אם החלום של גוגל יתגשם, הסרטון הבא שיצוף לכם כשתפתחו את אפליקציות יוטיוב בטלוויזיה יהיה בכלל סרטון AI על משחק אחר של הכדורסלן הישראלי הגדול בכל הזמנים, שבו אתם פוגשים את אבדיה על הפרקט במדיסון סקוור גארדן. נשמע מוטרף? [&#8230;] The post גוגל רוצה ליצור לכם ערוץ טלוויזיה. והכוכבים? אתם appeared first on גיקטיים ",
         "date": "2026-11-24T16:31:28+00:00",
         "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/20260370899-figure-sheet02-w800.png"
-      },
-      {
-        "title": "\"הסוכן הוא רק הצינור\": יוצאי אימפרבה מגייסים 10 מיליון דולר כדי לשמור על סוכני ה-AI שלכם",
-        "link": "https://www.geektime.co.il/dante-security-thinks-ai-agents-are-no-divine-comedy/",
-        "summary": "לא. אף אחד במשרד לא רוצה לשמוע על האייג'נט שבנית שמכין רשימת קניות בסופר ומתאם לך דייטים עם בן או בת הזוג. הבנו את הקטע. אבל אם בניתם כבר סוכנים שמשמשים אתכם במקום העבודה שלכם, זה כבר יותר מעניין. זה כנראה מספיק מעניין כדי שבכירי אימפרבה לשעבר יציעו פלטפורמה שלמה שתשגיח על הסוכנים שלכם, ויגייסו [&#8230;] The post &quot;הסוכן הוא רק הצינור&quot;: יוצאי אימפרבה מגייסים 10 מיליון דולר כדי לשמור על סו",
-        "date": "2026-11-24T13:10:48+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/Dante-employees.-Photo-credit-Victor-Levi-1-1024x684.jpg"
-      },
-      {
-        "title": "גייסו 53 מיליון דולר כדי שהאייג'נטים יפסיקו לנפח לכם את החשבון",
-        "link": "https://www.geektime.co.il/zipher-comes-out-of-stealth-with-autonomous-data-infrastructure/",
-        "summary": "סוכני AI כבר כותבים ומריצים קוד בארגונים בקצב מסחרר, אבל מישהו צריך לנהל את כל עומס המחשוב הזה בלי לשרוף את התקציב. סטארטאפ ישראלי חדש בשם Zipher (זייפר), שנחשף היום (ג') עם גיוס משמעותי, רוצה לתת לסוכנים שלו לנהל את העבודה מאחורי הקלעים &#8211; ולחתוך בעלויות הענן. אותה משימה, חשבון אחר \"ב-Zipher הלקוח מגדיר יעדי [&#8230;] The post גייסו 53 מיליון דולר כדי שהאייג&#039;נטים יפסיקו לנפח לכם את החשב",
-        "date": "2026-11-24T13:00:14+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/zipher-crew-1024x683.jpeg"
-      },
-      {
-        "title": "נפתחה ההרשמה לתוכנית ה-Deep Tech MBA של אוניברסיטת תל אביב",
-        "link": "https://www.geektime.co.il/tau-coller-deep-tech-mba-2027/",
-        "summary": "אם אתם קוראים את זה, כנראה שיש לכם מומחיות טכנולוגית בעולמות הפיתוח והמחקר. אבל האם אתם יודעים להפוך אותה ליכולת לנהל עסק או יחידה עסקית, או להוביל מיזם המתבסס על טכנולוגיה עמוקה? פיתוח טכנולוגיה פורצת דרך הוא רק חלק מהדרך להפוך רעיון לחברה מצליחה. בתחומים כמו AI, סייבר, רובוטיקה, ביוטכנולוגיה, טכנולוגיות רפואיות, אקלים ו-Deep Tech, [&#8230;] The post נפתחה ההרשמה לתוכנית ה-Deep Tech MBA של אוניבר",
-        "date": "2026-11-24T12:07:35+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/dreamstime_m_221457949-1024x576.jpg"
-      },
-      {
-        "title": "ה-CISO של אמזון: \"חסמנו 2,900 צפון-קוריאנים שניסו להתקבל לעבודה\"",
-        "link": "https://www.geektime.co.il/ai-native-cybersecurity-pod-ep1-amazon/",
-        "summary": "מאת שחר פלד \"חסמנו לפחות 2,900 גורמים מצפון-קוריאה שניסו להתקבל לעבודה באמזון\", סיפר סי-ג'יי מוזס, מנהל אבטחת המידע של ענקית האיקומרס ושירותי הענן האמריקאית. \"הם משתמשים ב-AI כדי לבנות זהויות בדויות שנראות אמינות, ולהתקבל לעבודה בחברות כמו שלנו\", הסביר. \"הכסף שהם מקבלים מהעבודה בחברות האלה חוזר לצפון-קוריאה ומממן את הפעילות הצבאית של המשטר. ה-AI מאפשר [&#8230;] The post ה-CISO של אמזון: &quot;חסמנ",
-        "date": "2026-11-24T09:16:34+00:00",
-        "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/11/0940_-_Nordkorea_2015_-_Pjongjang_-_Parade_zum_75._JT_der_Arbeiterpartei_22976923725-1024x678.jpg"
       }
     ],
-    "scraped_at": "2026-12-07T12:27:26.739292+00:00",
+    "scraped_at": "2026-12-08T13:50:32.719427+00:00",
     "error": null
   }
 }
