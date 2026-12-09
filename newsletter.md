@@ -1,24 +1,24 @@
-# 🤖 עדכוני AI Pulse — 08/12/2026
+# 🤖 עדכוני AI Pulse — 09/12/2026
 
 הנה 5 הכתבות החמות של היום בבינה מלאכותית:
 
-### 1. [למה רוב העסקים תקועים עם AI](https://www.youtube.com/watch?v=MfvazF6yOC8)
+### 1. [סדרת המודלים Gemini 4: Hydrogen, Neon ו-Carbon](https://www.youtube.com/watch?v=mk8HcFK1-to)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 2. [מי אנחנו: בני פרבר ודניאל נחמיה](https://www.youtube.com/watch?v=-Z9DP6eF9kw)
+### 2. [פתיחה: Gemini Academy לסטודנטים](https://www.youtube.com/watch?v=XmRi_4XhRB4)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 3. [שאלון האבחון: איפה אתם עומדים עם AI?](https://www.youtube.com/watch?v=BQpnumFXCyo)
+### 3. [שיעור 5: איזה מסלול לבחור - חינמי, Go, Plus או Pro](https://www.youtube.com/watch?v=X8YeJjaqsuI)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 4. [פתיחה: על מה הוובינר ואיך זה יעבוד](https://www.youtube.com/watch?v=JDuRdEEvHlk)
+### 4. [שיעור 3: שלושת המצבים באפליקציה - צ'אט, Work וקודקס](https://www.youtube.com/watch?v=1wqmo0D6XWc)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 5. [מצב קודקס](https://www.youtube.com/watch?v=QLsumfMB3Bs)
+### 5. [שיעור 1: מה זה ChatGPT למחשב, ולמה להשתמש בו](https://www.youtube.com/watch?v=CRR5QGpcsgE)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
