@@ -1,4 +1,4 @@
-# 🤖 עדכוני AI Pulse — 10/12/2026
+# 🤖 עדכוני AI Pulse — 11/12/2026
 
 הנה 5 הכתבות החמות של היום בבינה מלאכותית:
 
@@ -10,15 +10,15 @@
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 3. [שיעור 4: סיור במסך הראשי - מה עושה כל כפתור](https://www.youtube.com/watch?v=8m5LbJ8Nnaw)
+### 3. [שיעור 5: איזה מסלול לבחור - חינמי, Go, Plus או Pro](https://www.youtube.com/watch?v=p8cOboW8Zv4)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 4. [שיעור 3: שלושת המצבים באפליקציה - צ'אט, Work וקודקס](https://www.youtube.com/watch?v=GtO_16oQG_I)
+### 4. [שיעור 1: מה זה ChatGPT למחשב, ולמה להשתמש בו](https://www.youtube.com/watch?v=CRR5QGpcsgE)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 5. [Not a tool](https://www.youtube.com/watch?v=vWSkr3Q78IQ)
+### 5. [איך לא לפספס את הקורס הבא](https://www.youtube.com/watch?v=kLCwzx-Rev4)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
