@@ -1,16 +1,16 @@
-# 🤖 עדכוני AI Pulse — 11/12/2026
+# 🤖 עדכוני AI Pulse — 12/12/2026
 
 הנה 5 הכתבות החמות של היום בבינה מלאכותית:
 
-### 1. [סדרת המודלים Gemini 4: Hydrogen, Neon ו-Carbon](https://www.youtube.com/watch?v=79S33NKY-gw)
+### 1. [פתיחה: Gemini Academy לסטודנטים](https://www.youtube.com/watch?v=h1Y0yeHJNyc)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 2. [פתיחה: Gemini Academy לסטודנטים](https://www.youtube.com/watch?v=GZIGwEOG3uw)
+### 2. [שיעור 3: שלושת המצבים באפליקציה - צ'אט, Work וקודקס](https://www.youtube.com/watch?v=84mfBELynEU)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 3. [שיעור 5: איזה מסלול לבחור - חינמי, Go, Plus או Pro](https://www.youtube.com/watch?v=p8cOboW8Zv4)
+### 3. [שיעור 2: התקנה, ולמה יש שתי אפליקציות באותו שם](https://www.youtube.com/watch?v=bpew_kwpy9c)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
@@ -18,7 +18,7 @@
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 5. [איך לא לפספס את הקורס הבא](https://www.youtube.com/watch?v=kLCwzx-Rev4)
+### 5. [איך לא לפספס את הקורס הבא](https://www.youtube.com/watch?v=vWSkr3Q78IQ)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
