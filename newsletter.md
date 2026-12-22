@@ -1,24 +1,24 @@
-# 🤖 עדכוני AI Pulse — 21/12/2026
+# 🤖 עדכוני AI Pulse — 22/12/2026
 
 הנה 5 הכתבות החמות של היום בבינה מלאכותית:
 
-### 1. [השפעת הבינה המלאכותית על שוק העבודה](https://www.youtube.com/watch?v=mBuUesZkWiA)
+### 1. [פתיחה: Gemini Academy לסטודנטים](https://www.youtube.com/watch?v=p1ezpfgpS3Q)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 2. [פתיח](https://www.youtube.com/watch?v=IAc14_hZXIM)
+### 2. [משימת כתיבה ראשונה: כתיבת ברכה מקורית וניסוח הנחיות (פרומפט)](https://www.youtube.com/watch?v=MTP6LmmB2yk)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 3. [ארבעה דברים שהסוכן יודע לעשות](https://www.youtube.com/watch?v=LxxXChpp9ww)
+### 3. [היכרות עם ממשק המשתמש של הצ'אט](https://www.youtube.com/watch?v=GdiAWbVzt-k)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 4. [יועץ בחדר סגור מול עובד עם מפתחות](https://www.youtube.com/watch?v=q_r7yV4S00c)
+### 4. [כניסה ראשונית והרשמה לאתר ChatGPT](https://www.youtube.com/watch?v=T3nTsbJLZJE)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 5. [מורה פרטי AI - הסוד ללמידה מהירה](https://www.youtube.com/watch?v=qFFrDVqCAF0)
+### 5. [פתיחה, הנחיות טכניות לזום והסבר על המועדון](https://www.youtube.com/watch?v=aBb6MT0p-Nk)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
