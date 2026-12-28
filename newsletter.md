@@ -1,24 +1,24 @@
-# 🤖 עדכוני AI Pulse — 27/12/2026
+# 🤖 עדכוני AI Pulse — 28/12/2026
 
 הנה 5 הכתבות החמות של היום בבינה מלאכותית:
 
-### 1. [חדש: משימות ברקע ב-Gemini](https://www.youtube.com/watch?v=q9NRIgfBIEs)
+### 1. [זיהוי חריגות ומגמות – Qlik Alerts ו-Discovery Agent](https://www.youtube.com/watch?v=g2OyuGPUaDc)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 2. [סדרת המודלים Gemini 4: Hydrogen, Neon ו-Carbon](https://www.youtube.com/watch?v=COnBXqs0aKc)
+### 2. [האם AI מחליף את האנליטיקה וה-BI?](https://www.youtube.com/watch?v=RKuWj_t8BWE)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 3. [פתיחה: Gemini Academy לסטודנטים](https://www.youtube.com/watch?v=MfvazF6yOC8)
+### 3. [ארבעת השלבים בתהליך עסקי מבוסס AI](https://www.youtube.com/watch?v=fIOh2s33P74)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 4. [Codex והמחשב שלכם](https://www.youtube.com/watch?v=MTP6LmmB2yk)
+### 4. [פתיחה – חוויית ה-Agentic AI ב-Qlik Cloud](https://www.youtube.com/watch?v=GZIGwEOG3uw)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 5. [איפה AI כבר משנה את עולם העבודה](https://www.youtube.com/watch?v=UccTxbzYnd8)
+### 5. [שיעור 1: מה זה ChatGPT למחשב, ולמה להשתמש בו](https://www.youtube.com/watch?v=_z60sWsd0WQ)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
