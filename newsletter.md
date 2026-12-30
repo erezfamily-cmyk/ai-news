@@ -1,12 +1,12 @@
-# 🤖 עדכוני AI Pulse — 29/12/2026
+# 🤖 עדכוני AI Pulse — 30/12/2026
 
 הנה 5 הכתבות החמות של היום בבינה מלאכותית:
 
-### 1. [האם AI מחליף את האנליטיקה וה-BI?](https://www.youtube.com/watch?v=oXUJDw-7sWc)
+### 1. [האם AI מחליף את האנליטיקה וה-BI?](https://www.youtube.com/watch?v=Yl8BAZ6OCWs)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 2. [ארבעת השלבים בתהליך עסקי מבוסס AI](https://www.youtube.com/watch?v=c0ZAVSm-06w)
+### 2. [ארבעת השלבים בתהליך עסקי מבוסס AI](https://www.youtube.com/watch?v=k4T7jme36Ok)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
@@ -14,11 +14,11 @@
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 4. [איזה מודל לבחור: Luna, Sol או Astra](https://www.youtube.com/watch?v=FtHwET0q6RY)
+### 4. [Codex והמחשב שלכם](https://www.youtube.com/watch?v=CRR5QGpcsgE)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 5. [איזה כלי לכל דבר: מודעות, Gemini, Flow ומחקר מתחרים](https://www.youtube.com/watch?v=LGuhC2s6D5o)
+### 5. [איפה AI כבר משנה את עולם העבודה](https://www.youtube.com/watch?v=qFFrDVqCAF0)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
