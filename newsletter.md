@@ -1,24 +1,24 @@
-# 🤖 עדכוני AI Pulse — 30/12/2026
+# 🤖 עדכוני AI Pulse — 31/12/2026
 
 הנה 5 הכתבות החמות של היום בבינה מלאכותית:
 
-### 1. [האם AI מחליף את האנליטיקה וה-BI?](https://www.youtube.com/watch?v=Yl8BAZ6OCWs)
+### 1. [פרטיות ב-Gemini ושאלות נפוצות על ההטבה](https://www.youtube.com/watch?v=h4CLUZIGR2Q)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 2. [ארבעת השלבים בתהליך עסקי מבוסס AI](https://www.youtube.com/watch?v=k4T7jme36Ok)
+### 2. [הטבת Google AI לסטודנטים והשוואת מסלולים](https://www.youtube.com/watch?v=BQpnumFXCyo)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 3. [פתיחה – חוויית ה-Agentic AI ב-Qlik Cloud](https://www.youtube.com/watch?v=GZIGwEOG3uw)
+### 3. [חדש: משימות ברקע ב-Gemini](https://www.youtube.com/watch?v=P8tMikKaO6g)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 4. [Codex והמחשב שלכם](https://www.youtube.com/watch?v=CRR5QGpcsgE)
+### 4. [סדרת המודלים Gemini 4: Hydrogen, Neon ו-Carbon](https://www.youtube.com/watch?v=MfvazF6yOC8)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 5. [איפה AI כבר משנה את עולם העבודה](https://www.youtube.com/watch?v=qFFrDVqCAF0)
+### 5. [פתיחה: Gemini Academy לסטודנטים](https://www.youtube.com/watch?v=1SAaDPEMpUc)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
