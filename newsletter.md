@@ -1,16 +1,16 @@
-# 🤖 עדכוני AI Pulse — 01/01/2027
+# 🤖 עדכוני AI Pulse — 02/01/2027
 
 הנה 5 הכתבות החמות של היום בבינה מלאכותית:
 
-### 1. [פתיחה – חוויית ה-Agentic AI ב-Qlik Cloud](https://www.youtube.com/watch?v=GZIGwEOG3uw)
+### 1. [ארבעת השלבים בתהליך עסקי מבוסס AI](https://www.youtube.com/watch?v=K3fuKg2Fyus)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 2. [איזה מודל לבחור: Luna, Sol או Astra](https://www.youtube.com/watch?v=LGuhC2s6D5o)
+### 2. [פתיחה – חוויית ה-Agentic AI ב-Qlik Cloud](https://www.youtube.com/watch?v=GZIGwEOG3uw)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
-### 3. [Codex והמחשב שלכם](https://www.youtube.com/watch?v=CRR5QGpcsgE)
+### 3. [איזה כלי לכל דבר: מודעות, Gemini, Flow ומחקר מתחרים](https://www.youtube.com/watch?v=LGuhC2s6D5o)
 - **קטגוריה:** הדרכות
 - **מקור:** YouTube — הדרכות
 
